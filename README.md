@@ -30,8 +30,8 @@ ISO MD5: `BD6E1501E67429622D9C99A0BB45B317`
 sha1sum -c checksums.sha1
 ```
 
-## Tooling (planned)
+## Tooling
 
-- Split/disassemble the PSP ELF (Allegrex, MIPS32 little-endian) with [splat](https://github.com/ethteck/splat).
-- Match C against the original compiler (SN Systems / psp-gcc era toolchain - to be identified).
+- Split and rebuild with the tools in this repo: see [docs/pipeline.md](docs/pipeline.md).
+- Match C with SN Systems SNC. The build and flags are still being settled.
 - Ghidra / PPSSPP debugger for reversing.

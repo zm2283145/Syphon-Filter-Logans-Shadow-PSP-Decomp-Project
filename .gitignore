@@ -1,4 +1,4 @@
-# Game data - never commit (copyrighted). Keep your own dump here locally.
+# Game data and anything generated from it - never commit.
 *.iso
 *.cso
 *.pbp
@@ -9,8 +9,11 @@
 *.BIN
 *.bin
 *.SFO
+*.o
 /disc/
 /extracted/
 /baserom/
+/asm/
 /build/
+/local/
 __pycache__/
