@@ -52,6 +52,53 @@ cHogFile   0x1CC bytes: name at +0, mode at +0x1A0,
            "do not close" flag at +0x1C8
 ```
 
+## Names for 415 functions
+
+`config/ls/tos_names.tsv` lists TOS names for 415 functions of `LS.PRX`, with
+the kind of evidence:
+
+| `evidence` | Functions | Meaning |
+|---|---:|---|
+| `strings` | 161 | both functions use text that hardly any other function uses |
+| `type data` | 240 | destructor of a class with the same name |
+| `read` | 14 | code compared by hand |
+
+69 of them are start-up functions such as `__sinit_bullet.cc`. Their names
+give the original source file of the code around them.
+
+The names are in the notation of the TOS compiler. `Get__8cHogListFPCc` means
+`cHogList::Get(const char *)`. The table was made by a script. Only names in
+`config/ls/symbols.txt` are used in the sources.
+
+The script also proposed names from the call graph alone. They are left out,
+because at least one was wrong: `0x3775F0` is the destructor of a light, not
+`cLightMan::RemoveLight`.
+
+## scriptManager.cc: seven functions matched
+
+These were written as new C++ from the PSP code, with TOS as a guide for names
+and logic:
+
+| `LS.PRX` | Function |
+|---|---|
+| `0x3B0618` | `cScriptInterpreter::getObjPtr` |
+| `0x3B0688` | `cGroup::Get` |
+| `0x3B09E0` | `cScriptInterpreter::getEnumValString` |
+| `0x3B23D4` | `cScriptInterpreter::ExecClientScripts` |
+| `0x3B249C` | `cScriptInterpreter::ExecInitScript` |
+| `0x3B25B0` | `cScriptInterpreter::StartLevel` |
+| `0x3B26CC` | `cScriptInterpreter::ReloadScript` |
+
+`StartLevel` and `ReloadScript` matched at the first attempt. The others needed
+these forms, which should help elsewhere:
+
+- `if (!(ok = Call() != 0))` with a byte variable gives the extra `andi 0xFF`.
+- Passing a small class with a copy constructor leaves a store to the stack.
+- Reading a loop limit into its own variable first swaps two registers.
+
+`LS_PVP.PRX` has a different version of this file, so these matches do not
+carry over.
+
 ## `cHogList::Get` does not match yet
 
 **Correction:** an earlier version of this page said that only the size of the
@@ -85,7 +132,9 @@ above the local variables: 0x40 in `Get`, 0x58 in `Close` and 0x78 in
 
 About 80 iterator designs were compiled, varying the copy constructor, the loop
 test (`operator bool` or a comparison with `end()`), `++it` or `it++`, and up to
-three levels of base classes. None gives the original code.
+three levels of base classes. None gives the original code. The unused stack may have the same cause as in
+`cLoader`: see "Unused stack slots" in
+[compiler-evidence.md](compiler-evidence.md).
 
 This matters beyond one function: many engine files name `linklist.hh`.
 

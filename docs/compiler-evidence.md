@@ -5,10 +5,46 @@ Logan's Shadow shows. Addresses are in `LS.PRX`.
 
 ## What matches
 
-SNC 1.2.7503.0 with `-O2 -Xreg=2 -Xretpts=1` reproduces all 11,645 functions in
+SNC 1.2.7503.0 with `-O2 -Xreg=2 -Xretpts=1` reproduces all 11,652 functions in
 `config/ls/matched.tsv`. Nearly all are under 100 bytes, so they say little
-about settings that only matter in larger code. That this is the exact original
-build is not proven.
+about larger code. The next section shows that this is probably **not** the
+exact original build.
+
+## Unused stack slots: 1.2.7503.0 removes them, the game keeps them
+
+When a small helper is inlined, its local variables often end up in registers.
+SNC 1.2.7503.0 then removes their stack slots. The game's code keeps them.
+
+`cLoader::LoadCameras` (`0x134FE0`) shows it well. It reads one integer through
+an inlined helper. A draft gives the right size and the right instructions in
+the right order. All 14 differences are stack offsets, because the original
+leaves 4 unused bytes below its saved registers. `LoadFireObjs` (`0x138D08`)
+behaves the same.
+
+| Function | Integers read | Unused bytes in the game |
+|---|---:|---:|
+| `LoadCameras`, `LoadFireObjs` | 1 | 4 |
+| `LoadNILights` (`0x137528`) | 2 | 8 |
+| `PreAllocLights` (`0x1378B8`) | 5 | 20 |
+
+`LoadGenerators` (`0x1381A4`) reads two integers and also has a real local
+variable. The game keeps an unused slot on each side of that variable. The
+draft has none, so this is not only about functions without live locals.
+
+What was tried on `LoadCameras`:
+
+- 11 ways to write the helper: none keeps the slot and the code.
+- Every accepted value of about 50 `-X` controls, `-O1` to `-O5`, and `-g`: none
+  keeps the slot.
+
+At least 744 functions in `LS.PRX` (268,216 bytes) and 714 in `LS_PVP.PRX`
+(257,604 bytes) have saved registers above a local area that they never touch.
+None of them is matched. Functions that keep unused slots next to live
+variables are not in this count.
+
+This fits what the Dark Mirror project found in another part of the stack
+frame. A different build of SNC is the likely explanation, but that is not
+proven. The drafts are not counted as matches.
 
 ## `-Xreg=2` is needed
 

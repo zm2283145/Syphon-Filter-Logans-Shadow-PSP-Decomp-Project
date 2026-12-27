@@ -10,7 +10,7 @@ Written 2026-12-27.
 
 | Module | Functions | Bytes |
 |---|---:|---:|
-| `ls` | 11,645 of 28,848 | 270,616 of 5,955,228 (4.54%) |
+| `ls` | 11,652 of 28,848 | 271,656 of 5,955,228 (4.56%) |
 | `ls_pvp` | 4,839 of 31,405 | 81,524 of 6,179,676 (1.32%) |
 
 - Most matches are very small functions. A script proposed their C from a few
@@ -51,6 +51,11 @@ python3 tools/progress.py --verify
 
 ## Next steps
 
+0. Settle the compiler build. 744 or more functions (268 KB) in `LS.PRX` have
+   unused stack slots that SNC 1.2.7503.0 always removes:
+   [compiler-evidence.md](compiler-evidence.md). Choose functions without such
+   slots until then.
+
 1. Find the cause of the unreachable `b .`. See
    [compiler-evidence.md](compiler-evidence.md).
 2. Support C++ names in `match.py`, so that real classes and destructors can be
@@ -62,11 +67,12 @@ python3 tools/progress.py --verify
    on `cHogList::Get` is in [tos-comparison.md](tos-comparison.md).
 5. Support constants and strings that the compiler places in its own data
    section.
-6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,100 of
-   the 16,094 names used in `src/`.
+6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,101 of
+   the 16,128 names used in `src/`.
 
 ## Open decisions
 
-- The exact SNC build and flags. The Dark Mirror project tracks this.
+- The exact SNC build. 1.2.7503.0 is probably not it. The Dark Mirror project
+  tracks this.
 - Whether original class and script names may be used as function names where
   only the class and slot are known.

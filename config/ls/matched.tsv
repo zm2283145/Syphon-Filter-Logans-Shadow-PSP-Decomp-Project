@@ -8029,6 +8029,13 @@ address	size	name
 3ad1ac	c	func_003AD1AC
 3ade3c	3c	func_003ADE3C
 3ade84	c	func_003ADE84
+3b0618	70	cScriptInterpreter_getObjPtr
+3b0688	64	cGroup_Get
+3b09e0	7c	cScriptInterpreter_getEnumValString
+3b23d4	c8	cScriptInterpreter_ExecClientScripts
+3b249c	114	cScriptInterpreter_ExecInitScript
+3b25b0	50	cScriptInterpreter_StartLevel
+3b26cc	94	cScriptInterpreter_ReloadScript
 3b3294	8	func_003B3294
 3b3be4	8	func_003B3BE4
 3b470c	8	func_003B470C

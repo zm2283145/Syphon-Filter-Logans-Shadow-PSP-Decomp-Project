@@ -2,10 +2,51 @@
    See docs/report-units.md for how certain that is. */
 #include "script.h"
 
+struct cObjectId {
+    u32 value;
+    cObjectId() {}
+    cObjectId(const cObjectId &other) : value(other.value) {}
+    operator u32() const { return value; }
+};
+struct cGOBJ;
+
+struct cScriptInterpreter {
+    PAD(0, 4);
+    u8 enabled;
+    PAD(5, 7);
+    u8 unk7;
+    PAD(8, 0x14);
+    s32 unk14;
+    PAD(0x18, 0x20);
+    s32 unk20;
+    PAD(0x24, 0x4E70);
+    s32 unk4E70;
+    s32 unk4E74;
+    PAD(0x4E78, 0x4EA0);
+    void *hog;
+    PAD(0x4EA4, 0x4EB0);
+    s32 reloads;
+};
+
+struct cGroup {
+    cObjectId *items;
+    u16 capacity;
+    u16 count;
+};
+
+struct EnumMember { s32 value; char *name; s32 unk8; };
+struct EnumType { s32 unk0; EnumMember *members; u16 capacity; u16 count; };
+struct EnumTable {
+    EnumType **types;
+    EnumType *&operator[](s32 index) { return types[index]; }
+};
+
 extern "C" {
 
+extern cScriptInterpreter *D_00628A7C;
+
+
 extern char D_00663EA4[];
-extern void *D_00628A7C;
 void func_003844E4(void *);
 struct S3ADE3C { void *unk0; };
 void func_003ADE3C(S3ADE3C *self, s32 flags) {
@@ -120,6 +161,144 @@ struct S3B51C8 { void *unk0; };
 s32 func_003B51C8(S3B51C8 *self) {
     func_003B0134(func_003B4754(self->unk0));
     return 0;
+}
+
+/* The functions below were identified through their messages and the Omega
+   Strain sources: see docs/tos-comparison.md. */
+
+extern u8 D_00622D28;
+extern EnumTable *D_006ABF64;
+extern char D_005EB09C[]; /* "client" */
+extern char D_005EB0A4[]; /* "client::Init" */
+extern char D_005EB0B4[]; /* "script client::Init() failed" */
+extern char D_005EB0D4[]; /* "client init reference check failed..." */
+extern char D_005EB0FC[]; /* "init::Init" */
+extern char D_005EB108[]; /* "init" */
+extern char D_005EB110[]; /* "utils" */
+extern char D_005EB118[]; /* "init::ClientStartLevel" */
+extern char D_005EB130[]; /* "init::StartLevel" */
+extern char D_005EB154[];
+extern char D_005EB184[]; /* "reloading %s..." */
+extern char D_005EB250[]; /* "ERROR: invalid enum Id" */
+extern char D_005EB268[]; /* "ERROR: invalid value" */
+extern char D_005EB328[]; /* "gobj (%d/%d) not found" */
+extern char D_005EB3A4[]; /* "group index out of range" */
+
+void cScriptBase_sm_printf(const char *format, ...);
+void cScriptBase_SetGameSymsAdded(void);
+cGOBJ *nGobjManager_LookupGOBJ(const cObjectId &id);
+void *cScriptInterpreter_findContext(cScriptInterpreter *self, const char *path);
+void cScriptInterpreter_scriptFileName(cScriptInterpreter *self, char *path, const char *name, const char *extension, s32);
+u8 cScriptInterpreter_LoadScript(cScriptInterpreter *self, const char *name, bool client);
+void cScriptInterpreter_ExecuteInitCode(cScriptInterpreter *self);
+s32 cScriptInterpreter_CallFunction(cScriptInterpreter *self, const char *name, s32 count, ...);
+u8 cScriptInterpreter_CheckAllReferences(cScriptInterpreter *self);
+u8 SymbolTable_loadScript(void *self, void *hog, const char *path);
+
+cGOBJ *cScriptInterpreter_getObjPtr(cScriptInterpreter *self, u32 id) {
+    if (id == 0xFFFFFFFF) {
+        id = 0;
+    }
+    cGOBJ *object = 0;
+    if (id) {
+        cObjectId key;
+        key.value = id;
+        object = nGobjManager_LookupGOBJ(key);
+        if (!object) {
+            cScriptBase_sm_printf(D_005EB328, 0, key.value & 0xFFFFFF);
+        }
+    }
+    return object;
+}
+
+cGOBJ *cGroup_Get(cGroup *self, s32 index) {
+    if (index < 0 || index >= self->count) {
+        cScriptBase_sm_printf(D_005EB3A4);
+        return 0;
+    }
+    cObjectId id = self->items[index];
+    return cScriptInterpreter_getObjPtr(D_00628A7C, id);
+}
+
+const char *cScriptInterpreter_getEnumValString(cScriptInterpreter *self, s32 id, s32 value) {
+    if (id < 10) {
+        return D_005EB250;
+    }
+    EnumType *type = (*D_006ABF64)[id - 10];
+    s32 count = type->count;
+    for (s32 i = 0; i < count; i++) {
+        if (type->members[i].value == value) {
+            return type->members[i].name;
+        }
+    }
+    return D_005EB268;
+}
+
+u8 cScriptInterpreter_ExecClientScripts(cScriptInterpreter *self) {
+    u8 ok = 0;
+    if (self->enabled && cScriptInterpreter_LoadScript(self, D_005EB09C, true)) {
+        cScriptInterpreter_ExecuteInitCode(self);
+        if (!(ok = cScriptInterpreter_CallFunction(self, D_005EB0A4, 0) != 0)) {
+            cScriptBase_sm_printf(D_005EB0B4);
+        } else if (!(ok = cScriptInterpreter_CheckAllReferences(self))) {
+            cScriptBase_sm_printf(D_005EB0D4);
+        }
+        cScriptBase_SetGameSymsAdded();
+        self->unk4E70 = self->unk14;
+        self->unk4E74 = self->unk20;
+    }
+    return ok;
+}
+
+u8 cScriptInterpreter_ExecInitScript(cScriptInterpreter *self) {
+    u8 ok = 0;
+    D_00622D28 = 1;
+    if (self->enabled) {
+        if (self->unk7) {
+            if (cScriptInterpreter_CheckAllReferences(self)) {
+                cScriptInterpreter_ExecuteInitCode(self);
+                cScriptInterpreter_CallFunction(self, D_005EB0FC, 0);
+            } else {
+                self->enabled = 0;
+            }
+            ok = self->enabled;
+        } else {
+            if (cScriptInterpreter_LoadScript(self, D_005EB108, false) &&
+                cScriptInterpreter_LoadScript(self, D_005EB110, false)) {
+                cScriptInterpreter_ExecuteInitCode(self);
+                if ((ok = cScriptInterpreter_CallFunction(self, D_005EB0FC, 0) != 0)) {
+                    ok = cScriptInterpreter_CheckAllReferences(self);
+                }
+            }
+            if (!ok) {
+                self->enabled = 0;
+            }
+        }
+    }
+    D_00622D28 = 0;
+    return ok;
+}
+
+void cScriptInterpreter_StartLevel(cScriptInterpreter *self) {
+    if (self->enabled) {
+        cScriptInterpreter_CallFunction(self, D_005EB118, 0);
+        cScriptInterpreter_CallFunction(self, D_005EB130, 0);
+    }
+}
+
+u8 cScriptInterpreter_ReloadScript(cScriptInterpreter *self, const char *name) {
+    char path[128];
+    cScriptInterpreter_scriptFileName(self, path, name, D_005EB154, 0);
+    cScriptBase_sm_printf(D_005EB184, path);
+    u8 ok = 0;
+    void *context = cScriptInterpreter_findContext(self, path);
+    if (context) {
+        ok = SymbolTable_loadScript(context, self->hog, 0);
+    }
+    if (ok) {
+        self->reloads++;
+    }
+    return ok;
 }
 
 }

@@ -113,12 +113,16 @@ def main():
     pairs = pair(one, two)
     print(f'{sum(x in one.funcs for x in pairs)} of {len(one.funcs)} functions '
           f'and {sum(x not in one.funcs for x in pairs)} data addresses paired')
+    known = {n: a for a, (n, _) in one.m.load_symbols().items()}
     names = set()
     for top, _, files in os.walk(path('src')):
         for f in files:
             with open(os.path.join(top, f)) as fh:
-                names |= set(re.findall(r'\b(?:func|D)_[0-9A-F]{8}\b', fh.read()))
-    rows = sorted((int(AUTO_NAME.match(n)[1], 16), n) for n in names)
+                text = fh.read()
+            names |= set(re.findall(r'\b(?:func|D)_[0-9A-F]{8}\b', text))
+            names |= known.keys() & set(re.findall(r'\w+', text))
+    rows = sorted((known[n] if n in known else
+                   int(AUTO_NAME.match(n)[1], 16), n) for n in names)
     rows = [(n, pairs[a]) for a, n in rows if a in pairs]
     print(f'{len(rows)} of {len(names)} names used in src/ have an address')
     with open(path('config', two.m.name, two.m.cfg['c_symbols']), 'w',
