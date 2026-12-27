@@ -13,9 +13,15 @@ Written 2026-12-27.
 | `ls` | 11,645 of 28,848 | 270,616 of 5,955,228 (4.54%) |
 | `ls_pvp` | 4,839 of 31,405 | 81,524 of 6,179,676 (1.32%) |
 
-- Most matches are very small functions in `src/unsorted/common_*.cpp`. A
-  script proposed their C from a few shapes. Parameter and return types are
-  guesses wherever the code does not show them.
+- Most matches are very small functions. A script proposed their C from a few
+  shapes. Parameter and return types are guesses wherever the code does not
+  show them.
+- 4,878 of them are in 164 files with original names, such as
+  `src/SFGame/npc.cc`, because error messages in the game place that part of
+  the code there ([report-units.md](report-units.md)). The rest are in
+  `src/unsorted/`.
+- Omega Strain, an older game on the same engine, gives method names and logic:
+  [tos-comparison.md](tos-comparison.md).
 - Class names, virtual functions, script function names and object file
   boundaries are recovered: [classes.md](classes.md),
   [functions.md](functions.md).
@@ -52,11 +58,12 @@ python3 tools/progress.py --verify
 3. Rebuild whole source files. `config/ls/objects.tsv` lists the functions of
    each original object. Functions that only match together with their callers
    need this.
-4. Move functions from `src/unsorted/` into files named after their classes.
+4. Find out how the engine's list iterators were written. `cHogList::Get` is
+   one frame size away from matching: [tos-comparison.md](tos-comparison.md).
 5. Support constants and strings that the compiler places in its own data
    section.
-6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,171 of
-   the 16,637 names used in `src/`.
+6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,100 of
+   the 16,094 names used in `src/`.
 
 ## Open decisions
 

@@ -16,15 +16,667 @@
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
+    "source": "src/CosmosLib/BloodModelPSP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/CollisionModel.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/CsvTemplate.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/FileHalPSP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/GamePlayMessenger.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/GobjMan.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/Hgz.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/Ini.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/ManParts_PSP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/ManSKL.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/Man_PSP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/SkinModel.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/WeatherFX.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/XModel.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/character.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/collision.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/currentSphere.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/fluidObj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/fluidSurfaceRenderer.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/gameobj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/globalization.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/gobj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/gui.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/guiMLTextWidget.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/guiTextArrayWidget.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/guiWidget.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/hog.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/hoglist.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/humanBase.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/humanCollision.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/humanGeometricContextDetection.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/humanIk_Lib.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/humanRagDoll.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/inputsys.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/lightman.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/lights.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/motionManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/particle.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/particleGroup.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/performActionLookup.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/physics.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/physicsFluidWater.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/pspmovie_display.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/pspmovie_sound.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/scriptBase.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/scriptManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/scriptSymbolTable.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/ska.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/skeleton.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/skmGobj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/specfx.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/system.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/texture.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/volatileMemMan.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/xform.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/xlib.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/Havok/hkError.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/Havok/hkObjectInspector.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/Havok/hkStructureLayout.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/Havok/hkWorld.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/AgentProfile.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Checkpoint.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/DU_Container.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Darts.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Elevator.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GameDataGraph.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GameGOBJ.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GamePlayManagerSinglePlayer.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Generator.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiCareerRating.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiCredits.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiDudeDisplay.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiEquipmentModify.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiGameScreen.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiItemSelect.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiKeyboard.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiKeypad.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiPattern.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/GuiScoresEquip.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/IniUtil.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/InteractManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Loader.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/MaterialTemplate.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NIEvent.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NIFXKeys.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NpcGoal.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NpcInteraction.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NpcQuip.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/NpcState.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Objective.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/PlayerController.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SKATcinematic.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SKATgame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SKATlevel.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SKATmusic.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SKATnpc.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SaveData.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/Searchlight.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SpecFxDefs.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/SpectatorCamera.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/UiLighting.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WaterFx.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WeaponDatabase.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WeaponManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WeatherFXGame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnDTU.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnGun.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnMine.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnMineBB.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnMineClay.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnMineTrip.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnRTL.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnRadarSensor.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnSoundDecoy.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/WpnZipline.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/actor.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/ai.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/areaEffect.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/backpack.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/bullet.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/callouts.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/camMgrGame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/carryBomb.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/cinemaCamera.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/cinematicSystem.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/decals.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/escalator.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/flashlight.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/game.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/gameFrontEnd.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/gameGobjController.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/gameSound.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/grenade.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/heavyObject.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/hotbox.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/hud.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/hudTargets.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/human.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/humanCombat.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/humanGadgets.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/humanMelee.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/humanMines.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/inventory.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/itemSelect.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/machine.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/meleeData.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/npc.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/npcTemplate.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/path.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/player.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/playerControls.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/population.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/scriptUtils.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/tank.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/targetManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/taser.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/team.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/turret.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/turretData.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/weaponData.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/weaponSelect.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/wpnFlameThrower.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/wpnSpeargun.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/SFGame/wpnUberRifle.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
     "source": "src/unsorted/common_calls0_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls0_2.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/common_calls1.cpp",
+    "source": "src/unsorted/common_calls1_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
@@ -36,67 +688,59 @@
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls2_3.cpp",
+    "source": "src/unsorted/common_calls3_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls3.cpp",
+    "source": "src/unsorted/common_calls4_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls4.cpp",
+    "source": "src/unsorted/common_calls5_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls5.cpp",
+    "source": "src/unsorted/common_calls6_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls6.cpp",
+    "source": "src/unsorted/common_calls7_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls7.cpp",
+    "source": "src/unsorted/common_calls8_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_calls8.cpp",
+    "source": "src/unsorted/common_constant_calls1_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls1.cpp",
+    "source": "src/unsorted/common_constant_calls2_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls2.cpp",
+    "source": "src/unsorted/common_constant_calls4_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls3.cpp",
+    "source": "src/unsorted/common_constant_calls5_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls4.cpp",
+    "source": "src/unsorted/common_constant_calls6_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls5.cpp",
+    "source": "src/unsorted/common_constant_calls7_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls6.cpp",
+    "source": "src/unsorted/common_constant_calls8_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_constant_calls7.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/common_constant_calls8.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/common_destroy.cpp",
+    "source": "src/unsorted/common_destroy_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
@@ -108,35 +752,39 @@
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_destroy_havok.cpp",
+    "source": "src/unsorted/common_destroy_base_3.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_fields.cpp",
+    "source": "src/unsorted/common_destroy_havok_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_globals.cpp",
+    "source": "src/unsorted/common_fields_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_methods.cpp",
+    "source": "src/unsorted/common_globals_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_scripts.cpp",
+    "source": "src/unsorted/common_methods_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_strings.cpp",
+    "source": "src/unsorted/common_scripts_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_trivial.cpp",
+    "source": "src/unsorted/common_strings_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/common_virtual_calls.cpp",
+    "source": "src/unsorted/common_trivial_1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_virtual_calls_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]
