@@ -75,7 +75,7 @@ def c_functions(m, layout, objs):
     from snc import read_object, unit_object, units
     need = {a: n for n, a in layout['matched'].items()}
     labels = {int(a): n for a, n in layout['labels'].items()}
-    todo = []
+    todo, where = [], {}
     for unit in units(m.name) if need else []:
         obj = unit_object(m.name, unit)
         text = ''
@@ -84,6 +84,7 @@ def c_functions(m, layout, objs):
             if addr not in need:
                 continue
             label = need.pop(addr)
+            where[addr] = 'c_' + os.path.basename(obj)
             text += f'.section .c.{addr:08X},"ax",@progbits\n' \
                     f'.type {label}, @function\n.globl {label}\n{label}:\n'
             for i, w in enumerate(f.words):
@@ -107,6 +108,7 @@ def c_functions(m, layout, objs):
         sys.exit('no C source defines ' + ', '.join(need.values()))
     if layout['matched']:
         print(f'{len(layout["matched"])} functions come from C')
+    layout['c_objects'] = where
     return todo
 
 
@@ -149,7 +151,8 @@ def link(m, layout):
         for rel, *parts in s['pieces']:
             for part in parts:
                 if isinstance(part, dict):
-                    lines.append(f'    *(.c.{part["c"]:08X})')
+                    lines.append(f'    objects.a:{layout["c_objects"][part["c"]]}'
+                                 f'(.c.{part["c"]:08X})')
                 else:
                     lines.append(f'    objects.a:{member(rel)}({part})')
         lines.append('  }')
