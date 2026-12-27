@@ -1,0 +1,1668 @@
+type	name	destructor	bases	tables
+663858	cActivateBodyTossMsg	0008f0	cNetMsg@0	663820
+663990	cSplinedMotion<cVector>	001288		663870
+6639a4	cSplinedMotion<cQuaternion>	001598		6638d0
+6639b8	cSplinedMotion<float>	001880		663930
+663ab8	cAgentProfile	00245c	cIni@0,cSingleton<cAgentProfile>@74	663a78,663aa8
+663dcc	cAreaEffect	0047a8	cGOBJ@0	663afc
+6640d0	cBackObj	006568	cGOBJ@0	663e00
+6644a0	cBackpack	008b30	cPopGOBJ@0	6640f8
+6644b4	cCrateRespawnMsg	00c01c	cNetMsg@0	6643d0
+6644c8	cCrateInteractMsg	00d244	cNetMsg@0	664408
+6644dc	cInventoryMsg	00d654	cNetMsg@0	664440
+6644f0	cBackpackListener	5a82f8	cInputListener@0	664478
+664560	cBeamMsg	00fe6c	cNetMsg@0	664528
+6645b0	cCreateBlastMsg	5a83e4	cNetMsg@0	664578
+6646d4	cBonusSystemPvP	012b54	cBonusSystem@0,SVO::cEventHandler@4	6645d4,66469c
+664a2c	cBullet	016010	cGOBJ@0	66470c
+664d68	cBaseCallout	01abc8		664a50
+664d7c	cCallout	01c1e0	cBaseCallout@0	664a98
+664d90	cYellowTCallout	01c82c	cBaseCallout@0	664ae0
+664da4	cPlayerNameCallout	01cbc4	cBaseCallout@0	664b28
+664db8	cSDDCallout	01d1a0	cBaseCallout@0	664b70
+664dcc	cObjectiveCallout	01d674	cBaseCallout@0	664bb8
+664de0	cWoundedCallout	01dad0	cBaseCallout@0	664c00
+664df4	cDartCallout	01ded8	cBaseCallout@0	664c48
+664e08	cEdgeSnapCallout	01e014	cBaseCallout@0	664c90
+664e1c	cDTUCallout	01e38c	cBaseCallout@0	664cd8
+664e30	cMapProjectedCallout	01e984	cBaseCallout@0	664d20
+66514c	cMeleeCam	020fac	cPopCamera@0	664e54
+6651ec	cCamMgrGame	021a78	cCamMgr@0	665164
+665524	cCarryBomb	023cb0	cHeavyObject@0	66520c
+6658b8	cAddCheckpointMsg	5a8964	cNetMsg@0	665540
+6658cc	cReviveMsg	0248a8	cNetMsg@0	665578
+6658e0	cRespawnMsg	5a8a1c	cNetMsg@0	6655b0
+6658f4	cCheckpoint	024ef8	cGOBJ@0	6655e8
+665c00	cClimbBoxGOBJ	02578c	cGameGOBJ@0	665918
+665c28	cCrossFader	025c48	cSingleton<cCrossFader>@0	665c18
+665f14	cDamageObj	026364	cGOBJ@0	665c44
+6672bc	cDart	0279c0	cBullet@0	665f2c
+6672d0	cReconDart	5a8a78	cDart@0	66626c
+6672e4	cExploDart	5a8ad4	cDart@0	6665ac
+6672f8	cDormaDart	5a8b30	cDart@0	6668ec
+66730c	cTaserDart	5a8b8c	cDart@0	666c2c
+667320	cDecoyDart	5a8cc0	cDart@0	666f6c
+667334	cDartMgr	02a5f0	cSingleton<cDartMgr>@0	6672ac
+66736c	cDecalMan	02dfd8	cSingleton<cDecalMan>@0	66735c
+6676ac	cDU_Container	0313a0	cHeavyObject@0	667394
+66799c	cEditorNode	032140	cNode@0	6676c4
+667f2c	cFloor	5a92d4	cSystem@0	6679bc
+667f40	cState	034418		667a24
+667f54	ElevatorReady_DoorsOpen	5a9458	cState@0	667a6c
+667f68	ElevatorReady_DoorsClosed	5a94c0	cState@0	667ab4
+667f7c	ElevatorSeekingFloor	5a9550	cState@0	667afc
+667f90	ElevatorDoorsOpening	5a9584	cState@0	667b44
+667fa4	ElevatorDoorsClosing	5a95b8	cState@0	667b8c
+667fb8	ElevatorReachedFloor	5a95ec	cState@0	667bd4
+667fcc	cElevatorGOBJ	035298	cGameGOBJ@0	667c1c
+667fe0	cNetLockElevatorMsg	5a9278	cMessage@0	667f04
+668038	cElevatorQueue	0378c0		668000
+66804c	cElevatorQueueMsg	5a9dac	cMessage@0	668010
+66809c	cEnableSuperJumpMsg	037fd8	cNetMsg@0	668064
+6683e4	cEnvSettings	0387d8	cGOBJ@0	6680b4
+6683f8	cEnvManBase			668384
+66840c	cEnvMan	038bd0	cEnvManBase@0	6683b4
+66872c	cEnvironmentEffectTriggerObj	03a758	cGOBJ@0	668424
+668a64	cEscalator	03bc90	cGameGOBJ@0	66877c
+668a78	cEscalatorMsg	5a9e08	cNetMsg@0	668744
+668d60	cFireObj	03cb48	cGOBJ@0	668a90
+669080	cFireEffectTriggerObj	5a9e64	cEnvironmentEffectTriggerObj@0	668d78
+669140	cProjectedFlashlight	5a9f1c	cSpotLight@0	669098
+669168	cFrontendCharacterMan	04110c	cSingleton<cFrontendCharacterMan>@0	669158
+669200	cGadgetSelect	5aa078	cItemSelect@0	6691d8
+669214	cGadgetSelectObj	5aa0d4	cItemSelectObj@0	669190
+6692a4	cGameSystem	0465a0	cSystem@0,cSingleton<cGameSystem>@18	66922c,669294
+669344	nMSGGAME::cEndLevelMsg	04aef0	cNetMsg@0	66930c
+6696ac	cGameCamera	04d130	cPopCamera@0	66935c
+6696c0	cHumanSeenMsg	04d670	cNetMsg@0	669674
+669a38	Gui::GuiCommonCanvas	04f42c	Gui::GuiCanvas@0	6696d8
+669a4c	Gui::GuiFrontendCanvas	5ab468	Gui::GuiCommonCanvas@0	6697f8
+669a60	Gui::GuiGameCanvas	5ab4c4	Gui::GuiCommonCanvas@0	669918
+669ab4	cCollisionModelList_Game	050684	cCollisionModelList@0	669a84
+669ae0	cGameFrontEnd	05137c	cSingleton<cGameFrontEnd>@0	669ad0
+66b564	cGOBJTriggerEventMsg	056af0	cNetMsg@0	669b14
+66b578	cGameGOBJ	057888	cPGOBJ@0	669b4c
+66b58c	cFacingGOBJ	059800	cGameGOBJ@0	669e34
+66b5a0	cPathedGOBJ	059a74	cGameGOBJ@0	66a11c
+66b5b4	cInteractGOBJ	05ad7c	cGameGOBJ@0	66a404
+66b5c8	cExplodableGOBJ	5abc28	cGameGOBJ@0	66a6ec
+66b5dc	cZipInteractGOBJ	05b5e8	cGameGOBJ@0	66a9dc
+66b5f0	cRTLInteractGOBJ	05bdf8	cGameGOBJ@0	66acc4
+66b604	cSoundGOBJ	05cb3c	cGOBJ@0	66afac
+66b618	cGlassGOBJ	5abce0	cGameGOBJ@0	66b27c
+66b818	cGameGobjController	05fce8	cGobjController@0	66b638
+66b82c	cTimerExpiredMsg	0600bc	cNetMsg@0	66b7a8
+66b840	cGlobalTimeEventMessage	060478	cNetMsg@0	66b7e0
+66bea8	cLightManGame	5abee8	cLightMan@0	66b860,66b8b8
+66bebc	cGameLight	06223c	cPopGOBJ@0	66b8c8
+66bed0	cGameDirectionalLight	5abfac	cGameLight@0	66bbb8
+66c1bc	cGameParticle	064908	cPARTICLE_GOBJ@0	66beec
+66c204	cGamePlayJournal	067a84	cJournal@0,cSingleton<cGamePlayJournal>@1e0	66c1d4,66c1f4
+66c664	cGamePlayManager	069204	cGamePlayMessenger@0,cSingleton<cGamePlayManager>@0	66c21c,66c654
+66cb48	cGamePlayManagerMultiPlayer	06cc1c	cGamePlayManager@0,cNetGameManagerListener@8c	66c680,66caf8,66cb08
+66d028	cGamePlayManagerPvP	06f3c0	cGamePlayManagerMultiPlayer@0	66cb60,66cfd8,66cfe8
+66d1c4	cGameModeMessage	073970	cNetMsg@0	66d04c
+66d1d8	cGamePlayMode	073bc4	cSingleton<cGamePlayMode>@0,cSystem@4	66d094,66d15c
+66d4d0	Magma::cDetailGObjListNode	5ac7e8	Magma::cGObjListNode@0	66d290
+66d4e4	Magma::cIrNode	5ac914	Magma::cRNodeComposite@0	66d2e0
+66d4f8	Magma::cEdsuNode	5acab8	Magma::cRNodeComposite@0	66d350
+66d50c	Magma::cColorizationListNode	5acc5c	Magma::cGObjListNode@0	66d1f0
+66d520	Magma::cScreenFiltersNode	5acd88	Magma::cRNodeComposite@0	66d3c0
+66d534	Magma::cSpecFxListNode	5acf2c	Magma::cRNode@0	66d240
+66d548	Magma::cWaterNode	5ad000	Magma::cRNode@0	66d430
+66d55c	Magma::cWaterTransNode	5ad05c	Magma::cRNode@0	66d480
+66d610	nMSGGAME::cPlaySoundMsg	079018	cNetMsg@0	66d578
+66d624	nMSGGAME::cPlayVAGMsg	5ad0b8	cMessage@0	66d5b0
+66d638	nMSGGAME::cStopSoundMsg	5a8c4c	cNetMsg@0	66d5d8
+66d708	cGameSound	5ad170	cSystem@0,cSingleton<cGameSound>@18	66d650,66d6b8
+66d71c	cStopVagCB	5ad218	cCBData@0	66d6c8
+66d730	cPauseMusicCB	5ad24c	cCBData@0	66d6e8
+66da34	cGrateGOBJ	0812f0	cGameGOBJ@0	66d74c
+66dd6c	cGrenade	0818e8	cBullet@0	66da4c
+66de94	Gui::GuiAdHocGameList	0850b0	Gui::GuiWidget@0,cTimeBase@4c	66dd84,66de7c
+66dfa4	Gui::GuiBonusPopup	5ad3ac	Gui::GuiWidget@0	66deac
+66e0b4	Gui::GuiCharacterDisplay	5ad4cc	Gui::GuiWidget@0	66dfbc
+66e1c4	Gui::GuiCompletedMission	5ad584	Gui::GuiWidget@0	66e0cc
+66e2d4	Gui::GuiConceptArt	5ad5e0	Gui::GuiWidget@0	66e1dc
+66e3e4	Gui::GuiControlSelect	5ad63c	Gui::GuiWidget@0	66e2ec
+66e4f4	Gui::GuiDudeDisplay	08b99c	Gui::GuiWidget@0	66e3fc
+66e604	Gui::GuiEquipmentModify	08d474	Gui::GuiWidget@0	66e50c
+66e714	Gui::GuiFailedMission	5adac4	Gui::GuiWidget@0	66e61c
+66e824	Gui::GuiGameManual	5adb20	Gui::GuiWidget@0	66e72c
+66e93c	Gui::GuiGameOptions	5adb7c	Gui::GuiWidget@0	66e83c
+66ea4c	Gui::GuiGameProfileMenu	5adc64	Gui::GuiWidget@0	66e954
+66eba4	cChooseMenuListener	095464	cInputListener@0	66ea64
+66ebb8	Gui::GuiGameScreen	5add1c	Gui::GuiWidget@0	66ea8c
+66ecf4	cItemSelectListener	5addc0	cInputListener@0	66eccc
+66ed08	Gui::GuiItemSelect	5ade1c	Gui::GuiWidget@0	66ebd4
+66ef20	Gui::GuiMLEditBox	5ae2dc	Gui::GuiCommandConsoleWidget@0	66ee18
+66ef34	Gui::GuiKeyboard	5ade78	Gui::GuiWidget@0	66ed20
+66f044	Gui::GuiKeypad	09f894	Gui::GuiWidget@0	66ef4c
+66f154	Gui::GuiLanguageSelect	5ae45c	Gui::GuiWidget@0	66f05c
+66f264	Gui::GuiLoadingScreen	5ae4b8	Gui::GuiWidget@0	66f16c
+66f4d0	GuiLobbyState	0a3174	nLobbyEvent::Callbacks@0,LobbyEngineChatCallbacks@4,cSingleton<GuiLobbyState>@8	66f280,66f490,66f4c0
+66f5e4	Gui::GuiMainMenu	5aed88	Gui::GuiWidget@0	66f4ec
+66f7ec	Gui::GuiCreditRoll	0a89a0	Gui::GuiWidget@0	66f5fc
+66f800	Gui::GuiCredits	5aede4	Gui::GuiWidget@0	66f6f4
+66f910	Gui::GuiMessageBox	5aee40	Gui::GuiWidget@0	66f818
+66fa20	Gui::GuiNetDisconnect	0aa074	Gui::GuiWidget@0	66f928
+66fb30	Gui::GuiNetIssue	0aa71c	Gui::GuiWidget@0	66fa38
+66fc40	Gui::GuiObjectives	5aee9c	Gui::GuiWidget@0	66fb48
+66ffb0	Gui::GuiOnlineAccount	5af028	Gui::GuiOnlineBase@0,nLobbyEvent::Callbacks@4c,SVO::cEventHandler@50	66fc58,66fd78,66ff78
+6703a0	Gui::GuiOnlineAgencyCell	0ae7d0	Gui::GuiOnlineGameBase@0	66ffc8,670160,670360,670390
+6704b8	Gui::GuiOnlineBase	5aeef8	Gui::GuiWidget@0	6703b8
+6708a8	Gui::GuiOnlineBuddyList	0b0568	Gui::GuiOnlineGameBase@0	6704d0,670668,670868,670898
+670bc0	Gui::GuiOnlineCellCreate	0b228c	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c	6708c0,6709c0
+670ef8	Gui::GuiOnlineCellOpsMenu	0b3610	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c	670bd8,670cf8
+671218	Gui::GuiOnlineCellProfile	0b4fd8	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c	670f10,671018
+6715d8	Gui::GuiOnlineConnectBase	5af75c	Gui::GuiWidget@0,SVO::cEventHandler@4c	671230,671330
+6715ec	Gui::GuiOnlineConnect	5af7d0	Gui::GuiOnlineConnectBase@0	671368,671468
+671600	Gui::GuiOnlineUniverseSelect	5af844	Gui::GuiOnlineConnectBase@0	6714a0,6715a0
+6719f4	Gui::GuiOnlineGameBase	5af25c	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c,LobbyEngineChatCallbacks@50,LobbyEngineMessageCallbacks@54	67161c,6717b4,6719b4,6719e4
+671d24	Gui::GuiOnlineHostGame	5af974	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c	671a0c,671b24
+67212c	Gui::GuiOnlineJoinGame	5afa00	Gui::GuiOnlineGameBase@0	671d3c,671eec,6720ec,67211c
+672464	Gui::GuiOnlineNav	5afc58	Gui::GuiOnlineBase@0,nLobbyEvent::Callbacks@4c,cSingleton<Gui::GuiOnlineNav>@50	672144,672254,672454
+67278c	Gui::GuiOnlinePolicy	5afe94	Gui::GuiOnlineBase@0,nLobbyEvent::Callbacks@4c	67247c,67258c
+67289c	Gui::GuiOnlineProfile	5aff14	Gui::GuiWidget@0	6727a4
+672bcc	Gui::GuiOnlineQuickPlay	5aff7c	Gui::GuiWidget@0,nLobbyEvent::Callbacks@4c,cSingleton<Gui::GuiOnlineQuickPlay>@50	6728b4,6729bc,672bbc
+672ce0	Gui::GuiOnlineRewards	5b0028	Gui::GuiWidget@0	672be8
+672df0	Gui::GuiOnlineSplash	5b009c	Gui::GuiWidget@0	672cf8
+672f00	Gui::GuiOnlineType	5b00f8	Gui::GuiWidget@0	672e08
+673010	Gui::GuiOnlineSlot	5b01c8	Gui::GuiWidget@0	672f18
+673048	Gui::GuiGridController			673028
+6731c8	cPatternMsg	0cafc4	cNetMsg@0	673060
+6731dc	cCreatePatternMsg	0cb934	cNetMsg@0	673190
+6731f0	Gui::GuiPattern	0cc6ac	Gui::GuiWidget@0	673098
+673300	Gui::GuiPlayerStats	5b0224	Gui::GuiWidget@0	673208
+673410	Gui::GuiPlaySelect	5b0280	Gui::GuiWidget@0	673318
+673520	Gui::GuiPostLoad	0cfb18	Gui::GuiWidget@0	673428
+673630	Gui::GuiQuickChat	5b02dc	Gui::GuiWidget@0	673538
+673858	Gui::GuiReadyScreen	0d11e8	Gui::GuiWidget@0	673648
+67386c	Gui::GuiReadyScreen::GuiReadyScreenPlayerGridController		Gui::GuiGridController@0	673838
+673880	Gui::GuiReadyScreenPopup	5b069c	Gui::GuiWidget@0	673740
+673994	Gui::GuiReadyScreenCharacter	0d5524	Gui::GuiWidget@0	67389c
+673aa4	Gui::GuiRedHealth	5b06f8	Gui::GuiWidget@0	6739ac
+673bb4	Gui::GuiScoresEquip	0d6cd8	Gui::GuiWidget@0	673abc
+673dbc	Gui::GuiSplashScreen	5b0754	Gui::GuiWidget@0	673bcc
+673dd0	Gui::GuiMemcardPop	5b07b0	Gui::GuiWidget@0	673cc4
+674048	Gui::GuiStagingArea	0db194	Gui::GuiWidget@0,Gui::GuiGridController@4c,LobbyEngineChatCallbacks@5c,SVO::cEventHandler@60,cNetFileTransferListener@64,LobbyEngineMessageCallbacks@68	673e58,673f80,673fa0,673fd0,674008,674018
+67405c	cStagingOptionMsg	0d9c28	cNetMsg@0	673de8
+674070	cStagingScreenMsg	0daa4c	cNetMsg@0	673e20
+674084	Gui::GuiStagingArea::GuiStagingAreaColumnGridController		Gui::GuiGridController@0	674028
+6744b4	Gui::GuiWeaponStats	5b0920	Gui::GuiTextArrayWidget@0	674294
+6744c8	Gui::GuiStartMenu	5b0868	Gui::GuiWidget@0	6740a4
+6744dc	Gui::GuiBriefingPane	5b08c4	Gui::GuiWidget@0	67419c
+6744f0	Gui::GuiEquipmentPane	5b097c	Gui::GuiWidget@0	6743bc
+674608	Gui::GuiSubTitleDisplay	0e7638	Gui::GuiWidget@0	674510
+674728	Gui::GuiSvoWidget	5b09d8	Gui::GuiWidget@0,cSingleton<Gui::GuiSvoWidget>@4c	674620,674718
+6747f4	Gui::TableElement	0e8508		674744
+674808	Gui::CheckmarkTableElement	5b0a60	Gui::TableElement@0	67476c
+67481c	Gui::IconTableElement	5b0a94	Gui::TableElement@0	674794
+674830	Gui::TextTableElement	0e8e24	Gui::TableElement@0	6747cc
+674844	Gui::GuiTable	0e9070		6747bc
+674958	Gui::GuiTextSystem	0e9f18	Gui::GuiWidget@0	674860
+674a68	Gui::GuiThrobberWidget	5b0ac8	Gui::GuiWidget@0	674970
+674b78	Gui::GuiWeaponDisplay	5b0b24	Gui::GuiWidget@0	674a80
+674bb8	cHeadSetListener	0eb5b8	cInputListener@0	674b90
+674f20	cHeavyObject	0ec2f4	cGOBJ@0	674bd0
+674f34	cNetDUMsg	0ecd5c	cNetMsg@0	674ee8
+6755ec	cHotbox	0efeb8	cGOBJ@0	674f94
+675600	cHotboxMsg	5b0c50	cGameModeMessage@0	674f4c
+675614	cBuddyHotbox	0f16e4	cHotbox@0	675284
+675628	cHotboxMan	0f1d44	cSystem@0,cSingleton<cHotboxMan>@18	675574,6755dc
+67572c	cStartMenuListener	0f585c	cInputListener@0	675644
+675740	cMissionModListener	0f59a0	cInputListener@0	675704
+675754	cHud	0ff25c	cSingleton<cHud>@0,cSystem@4	67566c,67569c
+6759b0	cHudGameType	102884		675770
+6759c4	cHudSingleType	10296c	cHudGameType@0	675800
+6759d8	cHudMisModType	102b40	cHudGameType@0	675890
+6759ec	cHudPVPType	102de8	cHudGameType@0	675920
+675e7c	cHudRadar	106f18	cHudTargetsObserver@0	675a04
+675e90	cHudRadarSingle	1073f0	cHudRadar@0	675a7c
+675ea4	cHudRadarPVP	10860c	cHudRadar@0	675af4
+675eb8	cNetRadarObjectsMsg	109034	cNetMsg@0	675b6c
+675ecc	cRADAR_GOBJ	109670	cIE_GOBJ@0	675ba4
+6761b8	cHudWeapon	10b5d4	cGOBJ@0	675ee8
+676208	nMSGGAME::cHudIconUpdateMsg	10b9bc	cNetMsg@0	6761d0
+676290	cNetSetCurObjectiveMsg	10eaac	cNetMsg@0	676220
+6762a4	nHudTargets::cAddHudObjectiveMsg	10f230	cNetMsg@0	676258
+677134	cHuman	11eeb0	cSafeObj@3a4,cSafeObj@3b0,cHumanBase@0,cWeaponOwner@820	6762bc,676c8c,676d04,676d74,676d8c,676f04,676f3c,676f54,676f84,676fbc,676ffc,67703c,677054
+67719c	nProjectSpecific::cHumanCollisionRoutine	13189c	cHumanCollisionRoutine@0	677154
+678044	Human	5b1d90	cSafeObj@3a4,cSafeObj@3b0,cHuman@0	6771bc,677b9c,677c14,677c84,677c9c,677e14,677e4c,677e64,677e94,677ecc,677f0c,677f4c,677f64
+67806c	cInputMap	15b734	cBaseInputMap@0	67805c
+6780bc	cInputMapLoadMsg	15c220	cNetMsg@0	678084
+67810c	cInteractListener	5b1f18	cInputListener@0	6780e4
+678120	cInteractManager	15cad4	cSingleton<cInteractManager>@0	6780d4
+678160	cItemSelect	15e890		678138
+678460	cLadderGOBJ	15ef90	cGameGOBJ@0	678178
+678488	cLicenseManager	15f6ac	cSingleton<cLicenseManager>@0	678478
+678514	cLifeTimeStatsMsg	15f848	cNetMsg@0	6784a4
+678528	cReqLifeTimeStatsMsg	161358	cNetMsg@0	6784dc
+6785a0	cLifeTimeStatsPvP	161cd0	cLifeTimeStats@0	678540
+678608	cLineBase	16270c		6785b8
+678634	cLoader	163dcc	cSingleton<cLoader>@0	678624
+67865c	cMachine	16a980	cSingleton<cMachine>@0	67864c
+678b84	cMachineState	16bcd8		678674
+678b98	cMachineState_GsInitFrontEnd	5b2554	cMachineState@0	6786a4
+678bac	cMachineState_GsShutdownFrontEnd	5b25b0	cMachineState@0	6786d4
+678bc0	cMachineState_GsFrontEnd	5b260c	cMachineState@0	678704
+678bd4	cMachineState_GsMovie	5b2668	cMachineState@0	678734
+678be8	cMachineState_GsSuspendFrontEndPlayMovie	5b26c4	cMachineState@0	678764
+678bfc	cMachineState_GsStartLevelLoadMan	5b2720	cMachineState@0	678794
+678c10	cMachineState_GsStartLevelFrontEnd	5b277c	cMachineState@0	6787c4
+678c24	cMachineState_GsStartLevel	5b2834	cMachineState@0	6787f4
+678c38	cMachineState_GsInitGame	5b2890	cMachineState@0	678824
+678c4c	cMachineState_GsConnectGame	5b28ec	cMachineState@0	678854
+678c60	cMachineState_GsChooseNetServer	5b2948	cMachineState@0	678884
+678c74	cMachineState_GsMovieBaseState	5aa5d8	cMachineState@0	6788b4
+678c88	cMachineState_GsInitFirstMovie	5b29a4	cMachineState_GsMovieBaseState@0	6788e4
+678c9c	cMachineState_GsGameBaseState	5b2a00	cMachineState@0	678914
+678cb0	cMachineState_GsGame	5b2a5c	cMachineState_GsGameBaseState@0	678944
+678cc4	cMachineState_GsFadeout	5b2ab8	cMachineState_GsGameBaseState@0	678974
+678cd8	cMachineState_GsEndLevel	5b2b14	cMachineState@0	6789a4
+678cec	cMachineState_GsHiResScrnShot	5b2b70	cMachineState@0	6789d4
+678d00	cMachineState_GsStagingArea	5b2bcc	cMachineState@0	678a04
+678d14	cMachineState_GsCinematicHUDFadeStart	5b2c28	cMachineState@0	678a34
+678d28	cMachineState_GsCinematicHUDFading	5b2c84	cMachineState_GsGameBaseState@0	678a64
+678d3c	cMachineState_GsCinematicHUDFadeFinish	5b2ce0	cMachineState@0	678a94
+678d50	cMachineState_GsCinematicPlaying	5b2d3c	cMachineState_GsGameBaseState@0	678ac4
+678d64	cMachineState_GsCinematicStop	5b2d98	cMachineState@0	678af4
+678d78	cMachineState_GsCinematicFading	5b2df4	cMachineState_GsGameBaseState@0	678b24
+678d8c	cMachineState_GsCinematicFinish	5b2e50	cMachineState@0	678b54
+678dd0	cMaterialTemplate	5b2f50	cTemplate@0	678dc0
+678df8	cMeleeTemplate	5b2fac	cTemplate@0	678de8
+678eb8	cMeleeContextMsg	5b1cd8	cNetMsg@0	678e10
+678ecc	cNetMeleeMsg	5b1d34	cNetMsg@0	678e48
+678ee0	cNetMeleeTieMsg	5b1c7c	cNetMsg@0	678e80
+678f08	cMissionInfo		cMultiplayerLevelInfo@0	678ef8
+678fc8	cMissionServer	173274	SVTagModule@0,SVO::FileUploadCallback@8	678f20,678f98
+6790a0	cMissionServerProxy	5b33a4	cMissionServer::cCallback@0,cSingleton<cMissionServerProxy>@4,SVO::cEventHandler@8	678fe0,679058,679068
+679100	cMultiplayerLevelInfo			6790b8
+679114	cNetLevelAndThemeMsg	17a7ac	cNetMsg@0	6790c8
+67913c	cMultiplayerLevelManager	17aab0	cSingleton<cMultiplayerLevelManager>@0	67912c
+67918c	cNetBackpackMsg	17d900	cNetMsg@0	679154
+6791dc	cNetCalloutMsg	17e4b4	cNetMsg@0	6791a4
+67921c	cNetCopyMsg	17f020	cMessage@0	6791f4
+67926c	cNetDeployMsg	17fbcc	cNetMsg@0	679234
+6792bc	cNetDTUMsg	183e20	cNetMsg@0	679284
+679344	cNetFireWeaponMsg	5b381c	cNetMsg@0	6792d4
+679358	cNetAimWeaponMsg	5b3878	cNetMsg@0	67930c
+6793a8	cNetGrenadeMsg	5b1984	cNetMsg@0	679370
+6793f8	cNetLabelMsg	186850	cNetMsg@0	6793c0
+6794b8	cNetMineMsg	18724c	cNetMsg@0	679410
+6794cc	cNetDeploySensorMsg	1879d0	cNetMsg@0	679448
+6794e0	cNetCreateSensorMsg	187cc4	cNetMsg@0	679480
+679530	nMSGGAME::cNetObjectiveMsg	189348	cNetMsg@0	6794f8
+6796b8	cNetPlayer	189c60	cGameGobjController@0	679548
+679708	cNetQuickChatMsg	18a4c0	cNetMsg@0	6796d0
+679758	cNetRemoveHudObjectiveMsg	18a9b8	cNetMsg@0	679720
+679798	cNetScoreMsg	18ad38	cMessage@0	679770
+6797e8	cNetTaserMsg	18b460	cNetMsg@0	6797b0
+679838	nMSGGAME::cNetWeaponMsg	18baac	cNetMsg@0	679800
+67a358	cNIEventOBJ	18fcc4	cNIEventBase@0	679c20
+67a36c	cNIShuttle	18cb6c	cNetMsg@0	679850
+67a380	cNIEventBase	18de9c	cPGOBJ@0	679888
+67a394	cNIEventLight	19370c	cNIEventBase@0	679fc0
+67a614	cFXKey	199d64		67a3ac
+67a628	cSoundFXKey	199fc8	cFXKey@0	67a454
+67a63c	cStopSndFXKey	19a23c	cFXKey@0	67a48c
+67a650	cBlastFXKey	5b3e70	cFXKey@0	67a41c
+67a664	cPlayNIKey	5b3ea4	cFXKey@0	67a4c4
+67a678	cStreamSndKey	5b3ed8	cFXKey@0	67a5a4
+67a68c	cTriggerScriptKey	5b3f0c	cFXKey@0	67a4fc
+67a6a0	cActivateCameraKey	5b3f40	cFXKey@0	67a534
+67a6b4	cRBActivateKey	5b3f74	cFXKey@0	67a56c
+67a6c8	cScreenEffectKey	19ab0c	cFXKey@0	67a3e4
+67a6dc	cEventCallKey	5b3fa8	cFXKey@0	67a5dc
+67a9d4	cNode	19b438	cPopGOBJ@0	67a6fc
+67aa9c	cFormattedLabelMsg	19c2a0	cNetMsg@0	67a9ec
+67aab0	cObjectiveMan	19ce58	cSystem@0,cSingleton<cObjectiveMan>@18	67aa24,67aa8c
+67ada0	cPGOBJ	19f424	cPopGOBJ@0	67aac8
+67bca0	cPlayer	1a1ac8	cSafeObj@3a4,cSafeObj@3b0,Human@0	67ade0,67b7d8,67b850,67b8c0,67b8d8,67ba50,67ba88,67baa0,67bad0,67bb08,67bb48,67bb88,67bba0
+67bcb4	cPlayerFreezeListener	1a15e0	cInputListener@0	67adb8
+67bcc8	cHumanInvulCB	5b40f0	cCBData@0	67bc80
+67bd90	cMaxActiveNpcCountMsg	1a5b54	cNetMsg@0	67bce8
+67bda4	cAtmosphericEffectMsg	1a5df8	cNetMsg@0	67bd20
+67bdb8	cSpawnGOBJMsg	5b4094	cNetMsg@0	67bd58
+67c0e0	cPlayerCamera	1a6df0	cCAMERA_GOBJ@0	67bdd0
+67c0f8	cCameraPoseSpecs_Template<cCameraPose_Default, cCameraPoseSpecs_Default>	5b51dc	cCameraPoseSpecs@0	
+67c2a8	cPlayerController	1cc728	cGameGobjController@0	67c130
+67c328	cPlayerControls	1cf28c	cSystem@0	67c2c0
+67c388	cPlayerControlsBaseListener	5b6ed4	cInputListener@0	67c340
+67c8b0	cPlayerControlsListener	1e0b48	cPlayerControlsBaseListener@0	67c3a0
+67c8c4	cPlayerControlsClassicListener	5b7418	cPlayerControlsListener@0	67c6a0
+67c8d8	cTargetLockListener	1e39a0	cPlayerControlsBaseListener@0	67c3f0
+67c8ec	cTargetLockClassicListener	5b7474	cTargetLockListener@0	67c6f0
+67c900	cManualAimListener	1e4824	cPlayerControlsBaseListener@0	67c438
+67c914	cManualAimClassicListener	5b74d0	cManualAimListener@0	67c738
+67c928	cTurretListener	1e5c20	cPlayerControlsBaseListener@0	67c480
+67c93c	cSnapToLedgeListener	1e60bc	cPlayerControlsBaseListener@0	67c780
+67c950	cSnapToLedgeClassicListener	5b75c8	cSnapToLedgeListener@0	67c7c8
+67c964	cLadderListener	1e72b0	cPlayerControlsBaseListener@0	67c4c8
+67c978	cLadderClassicListener	5b7624	cLadderListener@0	67c518
+67c98c	cHangListener	1e7c24	cPlayerControlsBaseListener@0	67c568
+67c9a0	cHangClassicListener	5b7680	cHangListener@0	67c5b8
+67c9b4	cSwimListener	5b76dc	cPlayerControlsListener@0	67c608
+67c9c8	cSwimClassicListener	5b7738	cSwimListener@0	67c810
+67c9dc	cSwimSurfaceClassicListener	5b7794	cPlayerControlsClassicListener@0	67c860
+67c9f0	cModifierEventsListener	1e96a0	cPlayerControlsBaseListener@0	67c658
+67ca50	cPlayerDeathMsg	5b788c	cNetMsg@0	67ca18
+67d908	cPlayerMultiPlayer	1ec818	cSafeObj@3a4,cSafeObj@3b0,cPlayer@0	67ca68,67d460,67d4d8,67d548,67d560,67d6d8,67d710,67d728,67d758,67d790,67d7d0,67d810,67d828
+67e7f8	cPlayerPvP	1efcc8	cSafeObj@3a4,cSafeObj@3b0,cPlayerMultiPlayer@0	67d920,67e318,67e390,67e400,67e418,67e590,67e5c8,67e5e0,67e610,67e648,67e688,67e6c8,67e6e0
+67e80c	cRelinquishCommandMsg	1f02bc	cNetMsg@0	67e7c0
+67eb1c	cPopCamera	1f2c48	cCAMERA_GOBJ@0	67e824
+67eeac	cPopFluidObj	1f3aa4	cGameGOBJ@0,cFluidObjOwner@8c	67eb34,67ee54
+67f19c	cPopGOBJ	1f4030	cGOBJ@0	67eec4
+67f1dc	cPopIDMgr			67f1b4
+67f234	cPopulationIDMgr	5b82f8	cPopIDMgr@0,cSingleton<cPopulationIDMgr>@c	67f1f4,67f224
+67f2bc	cRemotePropertyStore	5b85c4	cPropertyStore@0,cSingleton<cRemotePropertyStore>@c	67f24c,67f2ac
+67f324	cRemotePropertyTagModule	1f5a30	SVTagModule@0	67f2d4
+67f374	nMSGGAME::cRestoreBodyMsg	5b4038	cNetMsg@0	67f33c
+67f39c	cSaveData	1f6754	cSingleton<cSaveData>@0	67f38c
+67f424	cScene	1f89d4	Magma::cRNodeComposite@0	67f3b4
+67f47c	cScriptMineMsg	1fe1d4	cNetMsg@0	67f444
+67f51c	cSKATgame	1fed90	cSingleton<cSKATgame>@0	67f494
+67f530	cNetSendSKATEventMsg	1ffa44	cNetMsg@0	67f4a4
+67f544	cHashTableBase<cSKATgame::_SKAT_Hash_Table_Data, char *>	5b8d7c		67f4dc
+67f558	cHashTable<cSKATgame::_SKAT_Hash_Table_Data, char *>	5b8ecc	cHashTableBase<cSKATgame::_SKAT_Hash_Table_Data, char *>@0	67f4fc
+67f674	cSKATlevel	2011e8	SKAT989Sync@0	67f574
+67f75c	cSnapToWallListener	202e78	cPlayerControlsBaseListener@0	67f68c
+67f770	cSnapToWallClassicListener	5b9400	cSnapToWallListener@0	67f6f4
+67fdf0	cParticleFx	2083c8	cSpecFx@0	67f788
+67fe04	cHumanParticleGroup	208af4	cPARTICLE_GOBJ@0	67f7e0
+67fe18	cHumanContaminatedEffect	208e3c	cPARTICLE_GOBJ@0	67fab0
+67fe2c	<unnamed>::cNetSpawnParticleMsg	209278	cNetMsg@0	67fd80
+67fe40	<unnamed>::cNetSpawnLightMsg	209538	cNetMsg@0	67fdb8
+6801d4	cSpectatorRespawnMsg	20bff8	cNetMsg@0	67fe5c
+6801e8	cSpectatorCameraListener	20c378	cInputListener@0	67fe94
+6801fc	cSpectatorCamera	20c6c8	cGameCamera@0	67febc
+6804ec	cStartRespawnNode	20f390	cNode@0	680214
+680824	cStickyGrenade	20fee4	cGrenade@0	680504
+680858	SVO::cAudioContext	5b94ec	CAudioContextBase@0	680840
+6808b8	SVO::cBaseContext	5b9548	IBaseContext@0,cSingleton<SVO::cBaseContext>@4	680870,6808a8
+6809ec	SVO::cDrawContext	5b9710	CDrawContextBase@0	6808dc
+680a94	SVO::cInputContext	5b97f8	CInputContextBase@0	680a04
+680b6c	SVO::LobbyNotifyTag	5b9950	SVO::LobbyPluginTag@0	680aac
+680c74	SVO::LobbyEnginePlugin	5b9aa4	SVO::SFPluginBase@0	680b84
+680ccc	SVO::LobbyPluginTagModule	218798	SVO::SFPluginTagModule@0	680c8c
+680fac	SVO::LobbyViewPlayerTag	5b9c10	SVO::LobbyPluginTag@0,nLobbyEvent::Callbacks@13c	680ce4,680dac
+681284	SVO::LobbyViewCellTag	5b9c90	SVO::LobbyPluginTag@0,nLobbyEvent::Callbacks@13c	680fc4,681084
+68135c	SVO::LobbyPatchTag	21a95c	SVO::LobbyPluginTag@0	68129c
+6813bc	SVO::cMemoryContext	5b960c	CMemoryContextBase@0,cSingleton<SVO::cMemoryContext>@14	681374,6813ac
+6815c4	SVO::SFPluginTagModule	5b9bb4	SVTagModule@0	6813d4
+6815d8	SVO::SFPluginTag	21b5b8	SVTag@0	681414
+6815ec	SVO::SFPluginBase	5b99ac	CPluginBase@0	6814d4
+6816f8	SVO::StylePlugin	21e19c	SVO::SFPluginBase@0	681608
+681810	SVO::StylePluginTagModule	21e6e0	SVO::SFPluginTagModule@0	681710
+681824	SVO::StylePluginTag	5b9de0	SVO::SFPluginTag@0	681750
+681924	SVO::cSystemContext	5b9e3c	CSystemContextBase@0,SVO::FileUploadCallback@4	68183c,6818f4
+6819e4	SVO::cEventHandler	21f5a0		68197c
+6819f8	SVO::cTaskManager	21f78c	cSingleton<SVO::cTaskManager>@0	6819b4
+681a0c	SVO::cConnectTask		SVO::cTask@0	6819c4
+681a20	SVO::cLoginTask		SVO::cTask@0	68193c
+681a34	SVO::cCreateGameTask		SVO::cTask@0	68195c
+681aa0	TdxImageTagModule	2202d0	SVTagModule@0	681a50
+681b60	TdxImageTag	220568	SVTag@0,IBinaryDownloadListener@128	681ab8,681b48
+681bc8	cAirTaser	225bdc	cLineBase@0	681b78
+681bf0	cTeam	22a850	cSingleton<cTeam>@0	681be0
+681c18	cTrailMan	22c18c	cSingleton<cTrailMan>@0	681c08
+681c40	cTremorManager	22df80	cSingleton<cTremorManager>@0	681c30
+682440	cTurretPlayer	2313b0	cTurret@0	681db0
+682454	cTurret	230008	cWeaponOwner@0	681c58
+682468	cTurretAuto	231ee0	cTurret@0	681f08
+68247c	cTurretBase	233524	cMountableObj@0	682060
+682490	cNetMoveTurretMsg	231208	cNetMsg@0	682398
+6824a4	cNetMountTurretMsg	234178	cNetMsg@0	6823d0
+6824b8	cNetUpdateTurretBaseMsg	233be4	cNetMsg@0	682408
+6824e8	cTurretTemplate	5ba1f4	cTemplate@0	6824d8
+6825b0	cSyncBar	239edc	Magma::cRNode@0	682500
+6825c4	cScreenTile	23a4d8	Magma::cRNode@0	682550
+6825d8	cVisionFxMan	23ad24	cSingleton<cVisionFxMan>@0	6825a0
+682640	cVirtualMissionServer	5ba3c0	cSingleton<cVirtualMissionServer>@0,SVO::cEventHandler@4	6825f0,682608
+6826e8	cWaterFx	2420fc	cWaterFxBase@0	682658
+682714	cWpnTemplate	5ba66c	cTemplate@0	682704
+68275c	cFlakJacketTemplate	5ba6c8	cTemplate@0	68273c
+682770	cHelmetTemplate	5ba724	cTemplate@0	68274c
+682784	cWeaponDB	246240	cSingleton<cWeaponDB>@0	68272c
+682854	cWeaponManager	249500	cWeaponManagerBase@0	68279c
+6828dc	cWeaponSelectObj	5baa44	cItemSelectObj@0	68286c
+6828f0	cWeaponSelect	5ba9e8	cItemSelect@0	6828b4
+682ea8	cCameraAtmosphericEffect	2512c0	cPARTICLE_GOBJ@0	682908
+682ebc	cSnowEffect	2514d0	cPARTICLE_GOBJ@0	682bd8
+6830dc	cWpnBase	252364		682ed4
+683384	cWpnCombo	252b40	cWpnGun@0	6830f4
+683398	cNetSelectAmmoMsg	253074	cNetMsg@0	68334c
+683608	cDTU	254d50	cLineBase@0	6833b0
+68361c	cWpnDTU	258c6c	cWpnBase@0	683400
+683b94	cWpnFlamethrower	5ba930	cWpnGun@0	683634
+683ba8	cFlameBullet	5baa78	cBullet@0	683874
+684b50	cWpnGun	25aa78	cWpnBase@0	683bc0
+684b64	cWpnShotgun	5baad4	cWpnGun@0	683e00
+684b78	cWpnGrenadeLauncher	5bab30	cWpnGun@0	684040
+684b8c	cWpnFlameBlaster	5bab8c	cWpnGun@0	684280
+684ba0	cLaserSight	5babe8	cLineBase@0	6844c0
+684bb4	cShotgunBullet	25c894	cBullet@0	684510
+684bc8	cFlameBlasterBullet	5bac44	cBullet@0	684830
+684e5c	cWpnMedKit	25fa2c	cWpnBase@0	684be4
+684e70	cMedKitMsg	2600d0	cNetMsg@0	684dec
+684e84	cMedKitTriggerEventMsg	260d70	cNetMsg@0	684e24
+6850a4	cWpnTorch	261cac	cWpnMelee@0	684e9c
+685bbc	cMine	263024	cDeployable@0	685414
+685bd0	cDeployable	2628e8	cGameGOBJ@0	6850bc
+685be4	cWpnDeployable	2631b0	cWpnBase@0	68576c
+685bf8	cMineTrigger	263734	cWpnBase@0	6859b4
+6861b0	cMineAP	265018	cMine@0	685c10
+6861c4	cWpnMineAP	265934	cWpnDeployable@0	685f68
+68677c	cMineBB	2693dc	cMine@0	6861dc
+686790	cWpnMineBB	26a098	cWpnDeployable@0	686534
+686d48	cMineClaymore	26ca24	cMine@0	6867a8
+686d5c	cWpnMineClaymore	26ce10	cWpnDeployable@0	686b00
+6870cc	cStickyMine	270568	cMine@0	686d74
+6876d4	cLaser	272d1c	cLineBase@0	687684
+6876e8	cMineTripwire	272f18	cMine@0	6870e4
+6876fc	cWpnMineTripwire	273f20	cWpnDeployable@0	68743c
+68796c	cWpnOverUnder	278de0	cWpnCombo@0	687714
+687fc4	cRSListener	5baca0	cInputListener@0,cSystem@c	687f2c,687f5c
+687fd8	cRadarSensor	27a018	cDeployable@0	687984
+687fec	cWpnRadarSensor	27b090	cWpnDeployable@0	687ce4
+6882ac	cRTL	28275c	cLineBase@0	688004
+6882c0	cWpnRTL	28338c	cWpnBase@0	688054
+6882d4	cRTLListener	5bad14	cInputListener@0	68825c
+6882e8	cRTLClassicListener	5bad70	cRTLListener@0	688284
+6888a8	cSoundDecoy	2875e4	cDeployable@0	688300
+6888bc	cWpnSoundDecoy	287cb4	cWpnDeployable@0	688660
+688e34	cWpnSpeargun	5badcc	cWpnGun@0	6888d4
+688e48	cSpear	28dd0c	cBullet@0	688b14
+689068	cWpnTaser	28f448	cWpnBase@0	688e60
+6898c0	cWpnThrown	5baef8	cWpnBase@0	689080
+6898d4	cWpnGrenade	5baf2c	cWpnThrown@0	689290
+6898e8	cWpnStickyGrenade	5baf60	cWpnGrenade@0	6894a0
+6898fc	cWpnShuriken	5baf94	cWpnGrenade@0	6896b0
+689ba4	cWpnUberRifle	2921d8	cWpnCombo@0	689914
+689bb8	cNetDartMsg	2926d8	cNetMsg@0	689b6c
+689e50	cZipline	29492c	cLineBase@0	689bd0
+689e64	cWpnZipline	295e64	cWpnBase@0	689c20
+689e78	cZipListener	5bafc8	cInputListener@0	689e28
+68a178	cSpawnObject	296c6c	cGameGOBJ@0	689e90
+68a5e0	cBeacon	5bb080	cCarryObject@0	68a1d8
+68a5f4	cRetrievalMsg	5bb024	cGameModeMessage@0	68a190
+68a9d4	cBombSite	299124	cObjectiveSite@0	68a60c
+68a9e8	cBombSiteMsg	5bb0dc	cGameModeMessage@0	68a98c
+68adf0	cCarryObject	29a754	cGameModeGOBJ@0	68aa00
+68ae40	cNetCarryObjMsg	29d100	cNetMsg@0	68ae08
+68b140	cConnectorGOBJ	29e108	cGameGOBJ@0	68ae58
+68b5e0	cDetCode	5bb258	cCarryObject@0	68b1e8
+68b5f4	cDetCodeMsg	5bb1fc	cGameModeMessage@0	68b158
+68b608	cSabotageMsg	5bb138	cGameModeMessage@0	68b1a0
+68b918	cEditorHotbox	29fcbc	cHotbox@0	68b620
+68b968	cFeedbackHandler_Deathmatch	2a39e4	cFeedbackHandler_Multiplayer@0	68b930
+68b9b8	cFeedbackHandler_Multiplayer	2a3e7c		68b980
+68ba08	cFeedbackHandler_TeamDeathmatch	2a48c0	cFeedbackHandler_Multiplayer@0	68b9d0
+68ba58	cFeedbackHandler_Retrieval	2a4db0	cFeedbackHandler_Multiplayer@0	68ba20
+68baa8	cFeedbackHandler_RogueAgent	2a5264	cFeedbackHandler_Multiplayer@0	68ba70
+68baf8	cFeedbackHandler_Sabotage	2a58e0	cFeedbackHandler_Multiplayer@0	68bac0
+68bb28	cFeedbackTemplate	2a62a8	cTemplate@0	68bb10
+68bc90	cGamePlayMode_Deathmatch	2a6c90	cGamePlayMode_Multiplayer@0	68bb40,68bc28
+68bdc8	cClientJoinMsg	2a78cc	cGameModeMessage@0	68bca8
+68bddc	cPvPEndLevelMsg	2a7b0c	cGameModeMessage@0	68bcf0
+68bdf0	cClientDisconnectMsg	2a7ed0	cGameModeMessage@0	68bd38
+68be04	cScoreMsg	2a8160	cGameModeMessage@0	68bd80
+68bf5c	cGamePlayMode_Multiplayer	2a8a90	cGamePlayMode@0	68be1c,68bef4
+68c0cc	cGamePlayMode_Retrieval	2aab30	cGamePlayMode_Multiplayer@0	68bf7c,68c064
+68c24c	cGamePlayMode_RogueAgent	2ac1cc	cGamePlayMode_Multiplayer@0	68c0e4,68c1e4
+68c3b4	cGamePlayMode_Sabotage	2ad480	cGamePlayMode_Multiplayer@0	68c264,68c34c
+68c51c	cGamePlayMode_TeamDeathmatch	2af080	cGamePlayMode_Multiplayer@0	68c3cc,68c4b4
+68c864	cNetSharedLock	2afccc	cGOBJ@0	68c534
+68c878	cNetLockMsg	2afef4	cNetMsg@0	68c82c
+68cc00	cObjectiveSite	2b1050	cGameModeGOBJ@0	68c890
+68cc50	cNetObjSiteMsg	2b22c0	cNetMsg@0	68cc18
+68db08	cPlayerEditor	2b4c5c	cSafeObj@3a4,cSafeObj@3b0,cPlayer@0	68cc68,68d660,68d6d8,68d748,68d760,68d8d8,68d910,68d928,68d958,68d990,68d9d0,68da10,68da28
+68db80	cPVPPopulationManager	5bb4bc	cSingleton<cPVPPopulationManager>@0	68db20
+68db94	cNetGmGOBJCreateMsg	2b9064	cNetMsg@0	68db48
+68dfe4	cRogueCredentials	5bbae4	cCarryObject@0	68dbf4
+68dff8	cRogueAgentMsg	5bba88	cGameModeMessage@0	68dbac
+68e028	cScoringTemplate	2bbaec	cTemplate@0	68e010
+68e340	cTeamBase	2bc3e0	cGameModeGOBJ@0	68e040
+68e640	cVantageGOBJ	2bca90	cGameGOBJ@0	68e358
+68e770	Gui::GuiGameScreenEditor	2bcb30	Gui::GuiGameScreen@0	68e658
+68e880	Gui::GuiMisModConfirm	5bbb40	Gui::GuiWidget@0	68e788
+68e990	Gui::GuiMisModEnviro	5bbb9c	Gui::GuiWidget@0	68e898
+68eab8	Gui::GuiMisModIGGameObj	2c12d0	Gui::GuiMisModInGame@0	68e9a8
+68ebc8	Gui::GuiMisModIGGameType	5bbd88	Gui::GuiWidget@0	68ead0
+68ecd8	Gui::GuiMisModIGInteractList	5bbeb0	Gui::GuiWidget@0	68ebe0
+68ee00	Gui::GuiMisModIGLevelObj	2c58dc	Gui::GuiMisModInGame@0	68ecf0
+68ef10	Gui::GuiMisModIGMapStats	2c5b38	Gui::GuiWidget@0	68ee18
+68f020	Gui::GuiMisModIGMissionReview	5bbf2c	Gui::GuiWidget@0	68ef28
+68f148	Gui::GuiMisModIGObjective	2c77cc	Gui::GuiMisModInGame@0	68f038
+68f258	Gui::GuiMisModIGOverviewMap	2c7b54	Gui::GuiWidget@0	68f160
+68f368	Gui::GuiMisModIGSaveMap	5bbf88	Gui::GuiWidget@0	68f270
+68f490	Gui::GuiMisModIGSpawn	2ca1b8	Gui::GuiMisModInGame@0	68f380
+68f5a0	Gui::GuiMisModIGStartMenu	5bbfe4	Gui::GuiWidget@0	68f4a8
+68f6b0	Gui::GuiMisModIGWelcome	5bc040	Gui::GuiWidget@0	68f5b8
+68f7d8	Gui::GuiMisModInGame	5bbc8c	Gui::GuiWidget@0	68f6c8
+68f8e8	Gui::GuiMisModSlot	5bc110	Gui::GuiWidget@0	68f7f0
+68f9f8	Gui::GuiMisModIGSlot	5bc1e0	Gui::GuiWidget@0	68f900
+68fb08	Gui::GuiMisModMapBuilder	5bc28c	Gui::GuiWidget@0	68fa10
+68fc18	Gui::GuiMisModTeam	5bc3a8	Gui::GuiWidget@0	68fb20
+68fd28	Gui::GuiMisModTheme	5bc4c4	Gui::GuiWidget@0	68fc30
+68fe38	Gui::GuiMModSplash	5bc520	Gui::GuiWidget@0	68fd40
+68ff48	Gui::GuiMModNew	5bc57c	Gui::GuiWidget@0	68fe50
+690058	Gui::GuiOnlineFavorites	5bc5d8	Gui::GuiWidget@0	68ff60
+690168	Gui::GuiOnlineMapProfile	5bc634	Gui::GuiWidget@0	690070
+690278	Gui::GuiOnlineMissionList	5bc72c	Gui::GuiWidget@0	690180
+690388	Gui::GuiOnlineMemstickProfile	5bc7a8	Gui::GuiWidget@0	690290
+690780	Gui::GuiOnlinePlayerList	5bc804	Gui::GuiOnlineGameBase@0	6903a0,690540,690740,690770
+690890	Gui::GuiOnlineScores	5bc884	Gui::GuiWidget@0	690798
+6909a0	Gui::GuiOnlineSearch	5bc8e0	Gui::GuiWidget@0	6908a8
+690ab0	Gui::GuiOnlineVoting	2e1a48	Gui::GuiWidget@0	6909b8
+690bc0	Gui::GuiOnlineEndGame	5bc93c	Gui::GuiWidget@0	690ac8
+690c58	SKAT	2e30e0		690bd8
+690d60	SKAT989	5b8f28	SKAT@0	690c70
+690e78	SKAT989Sync	5b8f84	SKAT989@0	690d78
+690ec8	cActivateMsg	2e9780	cNetMsg@0	690e90
+690ef0	cAdHocGameManager	2ea090	cSingleton<cAdHocGameManager>@0	690ee0
+690f34	cAnimSoundCsv	5bd100	cTemplate@0,cSingleton<cAnimSoundCsv>@48	690f0c,690f24
+690f5c	cBBoxMan	2ec04c	cSingleton<cBBoxMan>@0	690f4c
+690fd4	cBone::cIkStack	5bd188	cBlendingStack<cBone::cIkTarget, cHash>@0	690f74
+691074	cBpmModel	2f0458	cXModel@0	690fec
+69137c	cCAMERA_GOBJ	2f3148	cGOBJ@0	69108c
+69148c	cCameraPose	2f3bc8		691394
+6914a0	cCameraPoseBlendingStack	5b41b4	cBlendingStack<cRefCountPtr<cCameraPose>, cCameraPose::cInt>@0,cSystem@14	6913c4,691424
+6917ac	cTransitionCam	30437c	cCAMERA_GOBJ@0	6914bc
+691954	nMSGLIB::cCharActionMsg_Int	5a8d1c	nMSGLIB::cCharActionMsg@0	6917c4
+691968	nMSGLIB::cCharActionMsg_Scalar	5b18cc	nMSGLIB::cCharActionMsg@0	6917ec
+69197c	nMSGLIB::cCharActionMsg_Vector	5abc84	nMSGLIB::cCharActionMsg@0	691814
+691990	nMSGLIB::cCharActionMsg_VectorVector	5be5b4	nMSGLIB::cCharActionMsg@0	69183c
+6919a4	nMSGLIB::cCharActionMsg_ObjectId	5a8240	nMSGLIB::cCharActionMsg@0	691864
+6919b8	nMSGLIB::cCharActionMsg_ObjectId_Int	5b73bc	nMSGLIB::cCharActionMsg@0	69188c
+6919cc	nMSGLIB::cCharActionMsg_TargetInfo	5b1928	nMSGLIB::cCharActionMsg@0	6918b4
+6919e0	nMSGLIB::cCharActionMsg_MotionParams	5be610	nMSGLIB::cCharActionMsg@0,nCAS::cMotionParams@40	6918dc
+6919f4	nMSGLIB::cCharActionMsg_DestinationParams	5b5690	nMSGLIB::cCharActionMsg@0,nCAS::cDestinationParams@40	691904
+691a08	nMSGLIB::cCharActionMsg_InteractParams	5be66c	nMSGLIB::cCharActionMsg@0,nCAS::cInteractParams@40	69192c
+691b3c	cCharacterProxy_Owner	3087f8		691a2c
+691b50	cCharacterProxy	308d04	cCharacterProxyPointMass_Owner@0,cHavokProxyListenerOwner@4	691a9c,691b24
+691c40	cCharacterProxyPointMass	5be6c8	cPointMass@0	691b68
+691c80	nMSGLIB::cCharActionMsg	5a8064	cMessage@0	691c58
+691dd0	cCollectorProbe			691cb0
+691de4	cCollectorBoxProbe		cCollectorProbe@0	691d10
+691df8	cCollectorRayMatrixProbe		cCollectorProbe@0	691d70
+691e78	cCollisionOctree	3139c8	cOctree@0	691e10
+691ea0	cCollisionProbe_SphereSweptRay	3162a4		691e90
+691f28	nMSGLIB::cDamageMsg	5c0860	cNetMsg@0	691eb8
+691f3c	nMSGLIB::cDestroyedMsg	5c08bc	cNetMsg@0	691ef0
+691f74	cDebug	31b3f8	cJournal@0	691f54
+691fc4	nMSGLIB::cDisableMsg	31b498	cNetMsg@0	691f8c
+692054	cDummyMessageTarget	31c4e4	cSystem@0,cSingleton<cDummyMessageTarget>@18	691fdc,692044
+6920a8	nMSGLIB::cEnableMsg	31e970	cNetMsg@0	692070
+6920f8	cFlashlightMsg	3215dc	cNetMsg@0	6920c0
+6921e0	cFluidObj	321944	cPhysicsFluidPiece@0,cFluidSurfaceRenderer_Owner@14	692110,6921b8
+692208	cFont	32bc94		6921f8
+692260	cGameCameraCollisionRoutine	32e3c0	cCollisionRoutine@0	692220
+692820	cVUM_GOBJ	32fa20	cGOBJ@0	692278
+692834	cPARTICLE_GOBJ	3309f4	cGOBJ@0	692550
+69285c	cCircleQueue<_sQueuedMessage>	5c0c20		69284c
+692b44	cGOBJ	333c24	cSystem@0	692874
+692cbc	cGobjController	336b58	cSystem@0	692b5c
+692dfc	Gui::GuiArrayWidget	5c1510	Gui::GuiWidget@0	692cd4
+692f0c	Gui::GuiBitmapWidget	5c1628	Gui::GuiWidget@0	692e14
+693024	Gui::GuiButtonWidget	5c1690	Gui::GuiTextWidget@0	692f24
+69315c	Gui::GuiCanvas	33c7e8	Gui::GuiWidget@0	69303c
+69327c	Gui::GuiCommandConsoleWidget	5ae15c	Gui::GuiMLTextWidget@0	693174
+693314	Gui::GuiInterfaceDecorator	33f6e0	Gui::GuiDecorator@0	693294
+69342c	Gui::GuiMLTextWidget	341fdc	Gui::GuiWidget@0	69332c
+69353c	Gui::GuiScrollBarWidget	5c1b0c	Gui::GuiWidget@0	693444
+69364c	Gui::GuiSliderWidget	5c1b68	Gui::GuiWidget@0	693554
+69378c	Gui::GuiTextArrayWidget	343a40	Gui::GuiArrayWidget@0	693664
+6938a4	Gui::GuiTextEditWidget	5c1bc4	Gui::GuiTextWidget@0	6937a4
+6939e4	Gui::GuiTextListWidget	345090	Gui::GuiArrayWidget@0	6938bc
+693afc	Gui::GuiTextWidget	345ac8	Gui::GuiWidget@0	6939fc
+693c0c	Gui::GuiWidget	3469a4	Gui::GuiAbstractInterface@0	693b14
+693c5c	cHeadset	349b44	cSingleton<cHeadset>@0	693c24
+693c70	cHeadset::cDecoder	3498d8	cTimeBase@0	693c44
+693c84	cCircularBuff	34afcc		693c34
+69488c	cInteractionTracker	5c2904	cInteractionTracker_Entry::cOwner@0	693c9c
+6948a0	cHumanBase	368cfc	cSKM_GOBJ@0,cAnimStateMachine::cUser@390,cCharacterActionSystem::cOwner@394,cUpdateScheduler::cOwner@398,nGeometricContextDetection::cTestResultReceiver@39c,cHumanCollisionRoutine_cOwner@3a0,cSafeObj@3a4,cCameraTrackableObj@3a4,cInteractionTracker::cOwner@3ac,cSafeObj@3b0,cFluidPerturber@3b0,nLib::nHumanIk::cHumanIkRoutine_Owner@3b8	693cc4,6944c4,69453c,6945ac,6945c4,69473c,694774,69478c,6947bc,6947f4,694834,694874
+69498c	cHumanCollision_DeltaPosModificationFunction_Floor	5b177c	cSkaAnimAnchor::cDeltaPosModificationFunction@0	694904
+6949a0	cHumanCollision_DeltaPosModificationFunction_Ledge	5b17b0	cSkaAnimAnchor::cDeltaPosModificationFunction@0	694924
+6949b4	cHumanCollisionRoutine_cOwner	386514		6948d4
+6949c8	cHumanCollisionRoutine	386570	cCollisionRoutine@0	694944
+694a1c	cHumanDeathMsg	5c2b2c	cNetMsg@0	6949e4
+694a4c	nLib::nHumanIk::cHumanIkRoutine	3a0850	cIkRoutine@0	694a34
+694a7c	cHumanRagDoll::cIngredients	3bd53c		694a6c
+694b0c	cHashTableBase<cIni::sKeyValueData, char *>	5c498c		694a9c
+694b20	cHashTable<cIni::sKeyValueData, char *>	5c4a08	cHashTableBase<cIni::sKeyValueData, char *>@0	694abc
+694b34	cIni	3c2718		694adc
+694b74	cInputListener	3c3940		694b4c
+69513c	cIE_GOBJ	3c8374	cGOBJ@0	694b8c
+695150	cMAP_PROJECTED_GOBJ	5c4f94	cIE_GOBJ@0	694e64
+695178	cInterfaceManager	3c8fd8	cSingleton<cInterfaceManager>@0	695168
+6951b0	cJournal	3ccf1c		695190
+695218	cLightMan	3cf2e0	cLightManBase@0,cPseudoSingleton<cLightMan>@14a0	6951c8,695208
+6954d0	cLightSrc	3d04fc	cSpecFx@0	695230
+6954e4	cParallelLight	3d0bc0	cLightSrc@0	6952d8
+6954f8	cOmniLight	5a9ec0	cLightSrc@0	695380
+69550c	cSpotLight	3d11f8	cOmniLight@0	695428
+69559c	cLosManager	3d208c	cSystem@0,cSingleton<cLosManager>@18	695524,69558c
+6955c4	cCharacterManager	3d2ba0	cSingleton<cCharacterManager>@0	6955b4
+6955ec	cMonster	3d3cec	cSingleton<cMonster>@0	6955dc
+695614	cGunBase	3d4a08		695604
+69563c	cGunShape	3d5278	cGunBase@0	69562c
+695664	cCharacterPart	3d5c50	cCharacterPartBase@0	695654
+6956d4	cCharacterBase	3d681c		69567c
+6956fc	cMaterialPropertiesTable	3d8cf8	cSingleton<cMaterialPropertiesTable>@0	6956ec
+695740	cMessage	3dd71c		695718
+695768	cMotionManager	3ddea8	cSingleton<cMotionManager>@0	695758
+695ab8	cMountableObj	3de288	cGOBJ@0	695780
+695ae0	cMoviePlayer	3de768	cSingleton<cMoviePlayer>@0	695ad0
+695b30	cNetCharActionEventMsg	3e0d04	cNetMsg@0	695af8
+695da8	cNetFileTransferManager	3e1aa8	cSingleton<cNetFileTransferManager>@0,cNetFileTransferListener@4,cLiveLinkListener@8	695b80,695b98
+695dbc	cNetFileTransfer	3e21f0	nLobbyEvent::Callbacks@0	695ba8
+695dd0	cNetFileTransferMsg	3e27cc	cNetMsg@0	695b48
+696174	cHeartbeatMsg	3e4054	cNetMsg@0	695dec
+696188	cStagingMsg	3e42a8	cNetMsg@0	695e24
+69619c	cStagingChatMsg	3e4ce4	cNetMsg@0	695e5c
+6961b0	cNetAutoConnectParams	3e4fa0	cSingleton<cNetAutoConnectParams>@0	696164
+6961c4	cNetGameManager	3e5564	swCallbacksDME@0,nLobbyEvent::Callbacks@4	695e94,695f2c
+6961d8	cVisitorMsg	5c6194	cNetMsg@0	69612c
+69622c	cNetMsg	3ead20	cMessage@0	6961f4
+696278	cNetPlayGameMsg	3f05d8	cMessage@0	696250
+6962c8	cNetSetGobjMsg	3f0848	cNetMsg@0	696290
+696318	cNetTeleportMsg	5b4124	cNetMsg@0	6962e0
+696360	cTimeBase	3f3dc8		696330
+696374	cNetTime	5c582c	cTimeBase@0	696348
+6963b4	cNetTransferRecvMsg	3f3fb0	cMessage@0	69638c
+696404	cNetWaterActivateMsg	5ba558	cNetMsg@0	6963cc
+696454	cNetWaterHeightMsg	5ba610	cNetMsg@0	69641c
+6964a4	cNetWaterShowMsg	5ba5b4	cNetMsg@0	69646c
+6964cc	cNetworkEncryption	3f4cb4	cSingleton<cNetworkEncryption>@0	6964bc
+6964f8	cNetworkLayer	3f55c4	cSingleton<cNetworkLayer>@0	6964e8
+696870	cNonPopFluidObj	5c7dcc	cGOBJ@0,cFluidObjOwner@48	696510,696818
+6968d0	cOctree	3f8f54		696888
+696930	cParticleSphere	3fb8d0	cParticleBase@0	6968e8
+696970	cPerformActionMsg	5c25e4	nMSGLIB::cCharActionMsg@0	696948
+696ec8	cPhysicsFxSurfaceGravity	5c8280	cPhysicsFx@0	696d50
+696edc	cPhysicsFx	4002ac		696988
+696ef0	cPointMass	400cec	cPhysicsObject@0	6969c8
+696f04	cPointMass_UnderPersistentForce	5ad280	cPointMass@0	696aa0
+696f18	cConstraint	40297c		696b78
+696f2c	cConstraint_Linear_Base	5c4594	cConstraint@0	696ba8
+696f40	cConstraint_Linear	5c4310	cConstraint_Linear_Base@0	696bd8
+696f54	cConstraint_Angular_CircularNoTwist	5c464c	cConstraint_Angular@0	696c08
+696f68	cConstraint_Angular_XZBoxNoTwist	5c46a8	cConstraint_Angular@0	696c40
+696f7c	cCollidingPointMass	403ccc	cPointMass@0	696c78
+696f90	cPhysicsFxBuoyancy	5c85f8	cPhysicsFx@0	696d90
+696fa4	cPhysicsFxDrag_Base	5c86f8	cPhysicsFx@0	696dd0
+696fb8	cPhysicsFxDrag	5c8ac0	cPhysicsFxDrag_Base@0	696e10
+696fcc	cPhysicsFxCurrent	5c8b80	cPhysicsFxDrag_Base@0	
+696fe0	cPhysicsManager	40d694	cSingleton<cPhysicsManager>@0,cPhysicsBatch::cBatchOwner@4	696e50,696e70
+6970dc	cPhysicsFluid	40ea98		69706c
+69716c	cPhysicsFluidMultiPiece	5cbcdc	cPhysicsFluid@0	6970f4
+697204	cPhysicsFluidPiece	410618	cSafeObj@0	697184
+697294	nPhysicsFxDefs::cMyPhysicsFluidWater	411ccc	cPhysicsFluidMultiPiece@0	69721c
+697344	cPropertyStore	4130fc		6972ec
+69736c	PROPERTY_TWEAKER::PropertyManager	413698	cSingleton<PROPERTY_TWEAKER::PropertyManager>@0	69735c
+6973b8	cPropertyTweakerIni	5cee3c	cIni@0	697388
+697558	Magma::cRNodeComposite	5ac518	Magma::cNodeComposite<Magma::cRNode>@0	6973d0
+69756c	Magma::cGObjListNode	5ac6bc	Magma::cRNode@0	697440
+697580	Magma::cClearScreenNode	5ba364	Magma::cRNode@0	697490
+697594	Magma::cDNodeComposite	5b2188	Magma::cNodeComposite<Magma::cDNode>@0	6974e0
+697b30	tSkaAnimAnchorNameList	5cf57c	cSkaExportImportArray<cString4>@0	6975b0
+697b44	cSkaAnimationSet::tSkaNodeLookupTable_ByName	5cfeac	cSkaExportImportAssocArray<tSkaNodeName::tHash, int>@0	697638
+697b58	cSkaAnimationSet::tSkaNodeLookupTable_ByIndex	5d0010	cSkaExportImportArray<tSkaNodePointer>@0	697610
+697b6c	cSkaAnimationSet::tSkaAnimationBlendLookupTable	5d0134	cSkaExportImportAssocArray<tSkaAnimationBlendName, cSkaAnimationBlend *>@0	6975d8
+697b80	cSkaAnimationSet_LookupTable	423594	cSingleton<cSkaAnimationSet_LookupTable>@0	697670
+697b94	cSkaAnimationSet_LookupTable::tTable	5d1310	cSkaExportImportAssocArray<cString, cSkaAnimationSet *>@0	697680
+697ba8	cSkaNode	4201cc		6976b8
+697bbc	cSkaAnim	42029c	cSkaNode@0	6976f8
+697bd0	cSkaFixedBlend	5d1aac	cSkaNode@0	697ab0
+697be4	cSkaRotatableAnim	42798c	cSkaAnim@0	697738
+697bf8	cSkaAnimAnchor_TreeNode::cMyXform	5d25f8	cXform_FasterButBulkierIfNotAttachedToTree@0	697778
+697c0c	cSkaAnimAnchor	5d2868	cSkaAnimAnchor_TreeNode::cOwner@0	697790
+697c20	tSkaBlendSequence	5d3008	cSkaExportImportArray<cSkaBlendSequenceItem>@0	6977a8
+697c34	cSkaSlider	42ebd4	cSkaNode@0	6977d0
+697c48	tSkaTransBLENDList	5d3948	cSkaExportImportArray<cSkaTransBLEND>@0	697810
+697c5c	tSkaSwitchItemList	5d4238	cSkaExportImportArray<cSkaSwitchItem>@0	697838
+697c70	cSkaSwitch	42f858	cSkaNode@0	697860
+697c84	cSkaMotionRestriction	430980		697a90
+697c98	cSkaMotionRestriction_Scale	5c1e30	cSkaMotionRestriction@0	697af0
+697cac	cSkaMotionRestriction_Dir	5c1e8c	cSkaMotionRestriction@0	697b10
+697cc0	cSkaRequestStream_LayerBlendingStack	434648	cBlendingStack<cSkaRequestStream_Layer *, int>@0,cSkaRequestStream_Layer::cOwner@14	6978a0,697920
+697cd4	cSkaRequestStream	5d4988	cSkaRequestStream_Base@0,cSkaRequestStream_LayerBlendingStack_cOwner@0	697950,6979a0
+697ce8	cSkaParams	436c90	cSkaRequestStream_cOwner@0	6979f0
+697cfc	cSkaSystem	4381a8	cSkaParams_cOwner@0	697a38
+697e84	cSkeleton	43f234	cSkaSystem_cOwner@0,cPhysicsBatch::cBatchOwner@4	697d84,697e2c
+697fe4	cSkinBoneManager	443c88		697eb4
+697ff8	cSkpModel	5d5c54	cXModel@0	697ec4
+69800c	cSkinModel	443fb4	cSkpModel@0	697f54
+698474	cSKM_GOBJ	446044	cGOBJ@0,cSkeleton::cSkeletonOwner@48,cCharacterProxy_Owner@4c	698024,69838c,698404
+69879c	cSLayer	447034	cSkyPart@0	69848c
+6987b0	cSParticle	447ca8	cSkyPart@0	69877c
+6987c4	cSKYBOX_GOBJ	44806c	cGOBJ@0	6984ac
+69887c	cSnapToWall_RoomToMove_Detector	5c33a0	cGeometricContextDetector@0	6987dc
+698890	cSnapToWall_SingleSlice_Detector	5c34c0	cGeometricContextDetector@0	698804
+6988a4	cSnapToWallDetector	5c361c	cGeometricContextDetector@0	69882c
+6988b8	cSnapToWallDetector_AllDirections	5c3754	cGeometricContextDetector@0	698854
+698910	cSfxScheduler	44bae4		6988d0
+698924	cSfxBundle	44bd8c	cSfxScheduler@0	6988f0
+69899c	cSplinedMotion_Vector	5aabb8	cSplinedMotion<cVector>@0	69893c
+698b1c	cStream	44c72c		6989b4
+698b30	cMemoryStream	5b7fd8	cStream@0	698a2c
+698b44	cAlignedMemoryStream	5c16ec	cStream@0	698aa4
+698be4	cSystem	44dff4		698b5c
+698bf8	cDeleteCallback	5d5cec	cCBData@0	698bc4
+698c70	cTextureHal	44e6c0	cTexture@0	698c10
+698ce0	cTexture	4536dc		698c88
+698d30	cTransparencyMsg	45404c	cNetMsg@0	698cf8
+698d58	cUiFrameMan	4553a8	cSingleton<cUiFrameMan>@0	698d48
+698d80	cVBlankThreadHandler	456e9c	cSingleton<cVBlankThreadHandler>@0	698d70
+698e30	cWaterFxBase	458454	cSingleton<cWaterFxBase>@0	698da0
+698e78	cXform	4598a8		698e48
+698e8c	cXform_FasterButBulkierIfNotAttachedToTree	45a494	cXform@0	698e60
+698f2c	cXModel	461f2c		698ea4
+698fb4	nCrypt::cCipher	5d6b20	nCrypt::cNonCopyable@0	698f44
+698fc8	nCrypt::cXTea	5d6b54	nCrypt::cCipher@0	698f7c
+699050	cAnimTexMan	46614c		698fe0
+699064	cAnimTexture	4663ec		698ff0
+699078	cScrollAnimTexture	4664f4	cAnimTexture@0	699010
+69908c	cCellAnimTexture	466798	cAnimTexture@0	699030
+699134	cBloodModel	4678b0	cSkpModel@0	6990a4
+69915c	cCollisionInsertionHeuristicProbe		cOctInsertionHeuristicProbe@0	69914c
+699294	cCurrent_Sphere	5d6e48	cCurrent@0	6991a4
+699304	cMonochromeFilter	46c760	cScreenFilter@0	6992ac
+699424	cZoomBlurFilter	5d69b0	cScreenFilter@0	69931c
+699438	cBlurFilter	5d6a0c	cScreenFilter@0	6993cc
+69944c	cLightHazeFilter	5d6a68	cScreenFilter@0	699374
+6994dc	cPolygonDetector_UsingSphereSweptRay	5c3044	cGeometricContextDetector@0	69948c
+6994f0	cPolygonCoverageDetector	5c3148	cGeometricContextDetector@0	699464
+699504	cSingleEdgeDetector	5c32b0	cGeometricContextDetector@0	6994b4
+69959c	Gui::GuiDecorator	472a28	Gui::GuiAbstractInterface@0	69951c
+6996d4	nHumanActionSystem::cCrouch	5d8d70	cCharacterActionSystem::cEventHandlerMaster@0	6995b4
+6996e8	nHumanActionSystem::cCornerShimmy	5d8da4	cCharacterActionSystem::cEventHandlerMaster@0	6995cc
+6996fc	nHumanActionSystem::cSnapToWall	5d8dd8	cCharacterActionSystem::cEventHandlerMaster@0	6995e4
+699710	nHumanActionSystem::cLadder	5d8e0c	cCharacterActionSystem::cEventHandlerMaster@0	6995fc
+699724	nHumanActionSystem::cFalling	5d8e40	cCharacterActionSystem::cEventHandlerMaster@0	699614
+699738	nHumanActionSystem::cFeetNearGround	5d8e74	cCharacterActionSystem::cEventHandlerMaster@0	69962c
+69974c	nHumanActionSystem::cHitNonHumanBarrier	5d8ea8	cCharacterActionSystem::cEventHandlerMaster@0	699644
+699760	nHumanActionSystem::cKnockDown	5d8edc	cCharacterActionSystem::cEventHandlerMaster@0	69965c
+699774	nHumanActionSystem::cSnapToLedge	5d8f10	cCharacterActionSystem::cEventHandlerMaster@0	699674
+699788	nHumanActionSystem::cRunningDiveRoll	5d8f44	cCharacterActionSystem::cEventHandlerMaster@0	69968c
+69979c	nHumanActionSystem::cVault	5d8f78	cCharacterActionSystem::cEventHandlerMaster@0	6996a4
+6997b0	nHumanActionSystem::cSwim	5d8fac	cCharacterActionSystem::cEventHandlerMaster@0	6996bc
+6997e4	cCharacterPartBase	48b0c0		6997d4
+699854	cCharacter	48b174	cCharacterBase@0	6997fc
+699894	nMSGLIB::cNetActivateAndControlMsg	48d33c	cMessage@0	69986c
+6998e4	cNetPhysicsBatchMsg	5c8c40	cNetMsg@0	6998ac
+699a7c	cParticleDefinition	48f08c		6998fc
+699a90	cSplineDefinition	48f114	cParticleDefinition@0	69991c
+699aa4	cSprayDefinition	48f1c4	cParticleDefinition@0	69993c
+699ab8	cParticleBase	48f42c	cParticleListItem<cParticleBase>@0	69995c
+699acc	cParticleShatter	48f6e0	cParticleBase@0	6999a4
+699ae0	cParticleSpline	48f7d0	cParticleBase@0	6999ec
+699af4	cParticleSpray	48fe64	cParticleBase@0	699a34
+699c00	cCurrent_Tube	5d6d88	cCurrent@0	699b10
+699c28	std::type_info	49b698		699c18
+699c70	std::exception	49bf58		699c40
+699c84	std::bad_exception	49c088	std::exception@0	699c58
+699d34	swCallbacksDME	4c3d00		699c9c
+699d64	swGameInfo	4c4008		699d4c
+699d8c	swRsaKeys	4c4334		699d7c
+699ddc	swSession	4c47f8	swtPollable@0	699da4
+699df0	swSession::InitParams	4c5768		699dbc
+699e04	swSession::ConnectParams	4c57f0		699dcc
+699e34	swSessionMLS	4c5ca0	swtPollable@0	699e1c
+699e94	swTokenRegistryStub	4c6d1c	swTokenRegistry@0	699e4c
+699ebc	cLobbyDataCache	4c77f4	cSingleton<cLobbyDataCache>@0	699eac
+69ac2c	LobbyEvent	4c7f38	swToken@0,swCallbacksMedius@c,swCallbacksMAS@10,swCallbacksMLS@14,swCallbacksClan@18,swCallbacksBuddyList@1c,swCallbacksIgnoreList@20,swCallbacksLadder@24,swCallbacksMFS@28	699ed4,69a2b4,69a324,69a374,69a40c,69a4b4,69a4f4,69a514,69a544
+69ac40	nLobbyEvent::LookupAccountID	4ca664	LobbyEvent@0	69a57c,69a964,69a9d4,69aa24,69aabc,69ab64,69aba4,69abc4,69abf4
+69cdc8	nLobbyEvent::GetBuddyListExtra	4cc9ac	LobbyEvent@0	69ac58,69b040,69b0b0,69b100,69b198,69b240,69b280,69b2a0,69b2d0
+69cddc	nLobbyEvent::GetBuddyInvitations	4cd140	LobbyEvent@0	69b308,69b6f0,69b760,69b7b0,69b848,69b8f0,69b930,69b950,69b980
+69cdf0	nLobbyEvent::RemoveBuddy	5ae7b0	LobbyEvent@0	69b9b8,69bda0,69be10,69be60,69bef8,69bfa0,69bfe0,69c000,69c030
+69ce04	nLobbyEvent::GetBuddyPermission	5ae6f4	LobbyEvent@0	69c068,69c450,69c4c0,69c510,69c5a8,69c650,69c690,69c6b0,69c6e0
+69ce18	nLobbyEvent::SendBuddyConfirmation	5afb9c	LobbyEvent@0	69c718,69cb00,69cb70,69cbc0,69cc58,69cd00,69cd40,69cd60,69cd90
+69d034	nLobbyEvent::Callbacks	4ce328		69ce34
+6a2d54	nLobbyEvent::CreateCell	5af448	LobbyEvent@0	69d04c,69d434,69d4a4,69d4f4,69d58c,69d634,69d674,69d694,69d6c4
+6a2d68	nLobbyEvent::DisbandCell	5af6a0	LobbyEvent@0	69d6fc,69dae4,69db54,69dba4,69dc3c,69dce4,69dd24,69dd44,69dd74
+6a2d7c	nLobbyEvent::SendCellMessage	5af510	LobbyEvent@0	69ddac,69e194,69e204,69e254,69e2ec,69e394,69e3d4,69e3f4,69e424
+6a2d90	nLobbyEvent::ModifyCellMessage	5af5d8	LobbyEvent@0	69e45c,69e844,69e8b4,69e904,69e99c,69ea44,69ea84,69eaa4,69ead4
+6a2da4	nLobbyEvent::GetMyCellMessages	5ae9e4	LobbyEvent@0,nLobbyEvent::Callbacks@54	69eb0c,69eefc,69ef6c,69efbc,69f054,69f0fc,69f13c,69f15c,69f18c,69f1c4
+6a2db8	nLobbyEvent::GetMyCells	4d1b20	LobbyEvent@0,nLobbyEvent::Callbacks@54	69f3c4,69f7b4,69f824,69f874,69f90c,69f9b4,69f9f4,69fa14,69fa44,69fa7c
+6a2dcc	nLobbyEvent::GetCellByID	5aec10	LobbyEvent@0	69fc7c,6a0064,6a00d4,6a0124,6a01bc,6a0264,6a02a4,6a02c4,6a02f4
+6a2de0	nLobbyEvent::UpdateCellStats	5aeb54	LobbyEvent@0	6a032c,6a0714,6a0784,6a07d4,6a086c,6a0914,6a0954,6a0974,6a09a4
+6a2df4	nLobbyEvent::RemovePlayer	5ae638	LobbyEvent@0	6a09dc,6a0dc4,6a0e34,6a0e84,6a0f1c,6a0fc4,6a1004,6a1024,6a1054
+6a2e08	nLobbyEvent::InvitePlayer	5ae570	LobbyEvent@0	6a108c,6a1474,6a14e4,6a1534,6a15cc,6a1674,6a16b4,6a16d4,6a1704
+6a2e1c	nLobbyEvent::RespondToInvitation	5aeccc	LobbyEvent@0	6a173c,6a1b24,6a1b94,6a1be4,6a1c7c,6a1d24,6a1d64,6a1d84,6a1db4
+6a2e30	nLobbyEvent::CheckMyInvitations	4d37d4	LobbyEvent@0,nLobbyEvent::Callbacks@54	6a1dec,6a21dc,6a224c,6a229c,6a2334,6a23dc,6a241c,6a243c,6a246c,6a24a4
+6a2e44	nLobbyEvent::GetCellMemberList	4d4048	LobbyEvent@0	6a26a4,6a2a8c,6a2afc,6a2b4c,6a2be4,6a2c8c,6a2ccc,6a2cec,6a2d1c
+6a53e0	nLobbyEvent::GetLobbyPlayers	4d66d4	LobbyEvent@0,nLobbyEvent::Callbacks@54	6a2e68,6a3250,6a32c0,6a3310,6a33a8,6a3450,6a3490,6a34b0,6a34e0,6a3518
+6a53f4	nLobbyEvent::GetChannelsExtra	4d6f84	LobbyEvent@0,nLobbyEvent::Callbacks@54	6a3718,6a3b08,6a3b78,6a3bc8,6a3c60,6a3d08,6a3d48,6a3d68,6a3d98,6a3dd0
+6a5408	nLobbyEvent::JoinChannel	4d79b4	LobbyEvent@0	6a3fd0,6a43b8,6a4428,6a4478,6a4510,6a45b8,6a45f8,6a4618,6a4648
+6a541c	nLobbyEvent::SendChatMessage	5af194	LobbyEvent@0	6a4680,6a4a68,6a4ad8,6a4b28,6a4bc0,6a4c68,6a4ca8,6a4cc8,6a4cf8
+6a5430	nLobbyEvent::SendBinaryMessage	4d8420	LobbyEvent@0	6a4d30,6a5118,6a5188,6a51d8,6a5270,6a5318,6a5358,6a5378,6a53a8
+6a7c5c	nLobbyEvent::Startup	5da008	LobbyEvent@0	6a6f0c,6a72ec,6a735c,6a73ac,6a7444,6a74ec,6a752c,6a754c,6a757c
+6a7c70	nLobbyEvent::Shutdown	5da0c4	LobbyEvent@0	6a75b4,6a7994,6a7a04,6a7a54,6a7aec,6a7b94,6a7bd4,6a7bf4,6a7c24
+6a7c84	nLobbyEvent::AccountRegister	5af0c0	LobbyEvent@0	6a544c,6a5834,6a58a4,6a58f4,6a598c,6a5a34,6a5a74,6a5a94,6a5ac4
+6a7c98	nLobbyEvent::AccountLogin	5aef54	LobbyEvent@0	6a5afc,6a5ee4,6a5f54,6a5fa4,6a603c,6a60e4,6a6124,6a6144,6a6174
+6a7cac	nLobbyEvent::UsagePolicy	5afdcc	LobbyEvent@0	6a61ac,6a6594,6a6604,6a6654,6a66ec,6a6794,6a67d4,6a67f4,6a6824
+6a7cc0	nLobbyEvent::PrivacyPolicy	5afd04	LobbyEvent@0	6a685c,6a6c44,6a6cb4,6a6d04,6a6d9c,6a6e44,6a6e84,6a6ea4,6a6ed4
+6a8a3c	nLobbyEvent::LoadOnlineFile	4debc4	LobbyEvent@0	6a7cdc,6a80c4,6a8134,6a8184,6a821c,6a82c4,6a8304,6a8324,6a8354
+6a8a50	nLobbyEvent::SaveOnlineFile	4df054	LobbyEvent@0	6a838c,6a8774,6a87e4,6a8834,6a88cc,6a8974,6a89b4,6a89d4,6a8a04
+6aade0	nLobbyEvent::CreateGame	4e1974	LobbyEvent@0	6a8a68,6a8e50,6a8ec0,6a8f10,6a8fa8,6a9050,6a9090,6a90b0,6a90e0
+6aadf4	nLobbyEvent::JoinGame	4e21d4	LobbyEvent@0	6a9118,6a9500,6a9570,6a95c0,6a9658,6a9700,6a9740,6a9760,6a9790
+6aae08	nLobbyEvent::GetGameListExtra	4e28e4	LobbyEvent@0,nLobbyEvent::Callbacks@54	6a97c8,6a9bb8,6a9c28,6a9c78,6a9d10,6a9db8,6a9df8,6a9e18,6a9e48,6a9e80
+6aae1c	nLobbyEvent::GetGameInfo	4e2e10	LobbyEvent@0	6aa080,6aa468,6aa4d8,6aa528,6aa5c0,6aa668,6aa6a8,6aa6c8,6aa6f8
+6aae30	nLobbyEvent::GameChannelFilter	4e3434	LobbyEvent@0	6aa730,6aab18,6aab88,6aabd8,6aac70,6aad18,6aad58,6aad78,6aada8
+6ac25c	nLobbyEvent::AddIgnore	5ae928	LobbyEvent@0	6aae4c,6ab234,6ab2a4,6ab2f4,6ab38c,6ab434,6ab474,6ab494,6ab4c4
+6ac270	nLobbyEvent::RemoveIgnore	5ae86c	LobbyEvent@0	6ab4fc,6ab8e4,6ab954,6ab9a4,6aba3c,6abae4,6abb24,6abb44,6abb74
+6ac284	nLobbyEvent::GetIgnoreList	4e6450	LobbyEvent@0	6abbac,6abf94,6ac004,6ac054,6ac0ec,6ac194,6ac1d4,6ac1f4,6ac224
+6ac94c	nLobbyEvent::Sleep	5af8b8	LobbyEvent@0	6ac29c,6ac684,6ac6f4,6ac744,6ac7dc,6ac884,6ac8c4,6ac8e4,6ac914
+6aca84	LobbyEngineChatCallbacks	4ea4b0		6ac964
+6aca98	LobbyEngineMessageCallbacks	4ea648		6ac994
+6acaac	LobbyEngine	4ea774	cSingleton<LobbyEngine>@0,LobbyEngineChatCallbacks@4,LobbyEngineMessageCallbacks@8,swtMemory@c	6ac9a4,6ac9fc,6aca2c,6aca3c
+6acad4	swtBoolLock	4eb7e4		6acac4
+6acb04	swtPollable	4eb840		6acaec
+6acb2c	swtTimer	4eb988		6acb1c
+6acb94	swCallbacksMAS	4ec0cc		6acb44
+6acc1c	swCallbacksMedius	4ec140		6acbac
+6acccc	swCallbacksMLS	4ec1d4		6acc34
+6acd0c	swDME	4ec34c	swtPollable@0	6acce4
+6acd20	swDME::InitParams	4eca3c		6accfc
+6acd50	swPlayerInfo	4ecc6c	swtPollable@0	6acd38
+6acd80	swSessionMAS	4ecf50	swtPollable@0	6acd68
+6acda8	swToken	4edef4		6acd98
+6ace08	swTokenRegistry	4edf3c		6acdc0
+6ace58	swCallbacksMFS	4edf70		6ace20
+6ace88	swSessionMFS	4ee4e4	swtPollable@0	6ace70
+6aceb8	swBuddyList	4ef070	swtPollable@0	6acea0
+6acf10	swCallbacksBuddyList	4ef898		6aced0
+6acf48	swCallbacksIgnoreList			6acf28
+6acf90	swCallbacksLadder	4ef914		6acf60
+6acfc0	swIgnoreList	4ef9f4	swtPollable@0	6acfa8
+6acff0	swLadder	4eff9c	swtPollable@0	6acfd8
+6ad020	swClan	4f0080	swtPollable@0	6ad008
+6ad0e0	swCallbacksClan			6ad038
+6ad140	swtAudioCodecPCM	4f185c	swtAudioCodec@0	6ad0f8
+6ad168	swtAudioFormat	4f199c		6ad158
+6ad1c0	swtHeadset	4f1a0c		6ad180
+6ad218	swtHeadsetStub	4f1ad8	swtHeadset@0	6ad1d8
+6ad278	swtAudioCodec	4f1b48		6ad230
+6ad2c8	CMemoryContextBase	564500		6ad290
+6ad318	IBaseContext	56591c		6ad2e0
+6ad370	IURISchemeProvider	5671e4		6ad330
+6ad410	CPage	56913c	IPageInterface@0	6ad388
+6ad538	CDrawContextBase	56c9c0		6ad428
+6ad608	CSystemContextBase	56ca30		6ad550
+6ad638	CAudioContextBase	56cc04		6ad620
+6ad660	CTagLinkData	56fea4		6ad650
+6ad6b8	SVTagModule	570d04		6ad678
+6ad7e0	IPageInterface	571184		6ad758
+6ad7f4	SVTag	5711b8		6ad6d0
+6ad854	ButtonTagModule	572c0c	SVTagModule@0	6ad80c
+6ad8ac	LineTagModule	572e44	SVTagModule@0	6ad86c
+6ad904	SetVariableTagModule	573074	SVTagModule@0	6ad8c4
+6ad95c	RectangleTagModule	5732a4	SVTagModule@0	6ad91c
+6ad9fc	LineTag	57357c	SVTagWithColors@0	6ad974
+6ada54	QuickLinkTagModule	57369c	SVTagModule@0	6ada14
+6adaac	SelectTagModule	5738cc	SVTagModule@0	6ada6c
+6adb14	ImageTagModule	573b0c	SVTagModule@0	6adac4
+6adbd4	ImageTag	573d8c	SVTag@0,IBinaryDownloadListener@128	6adb2c,6adbbc
+6adc34	StaticImageTagModule	574678	SVTagModule@0	6adbec
+6adcd4	StaticImageTag	57497c	SVTag@0	6adc4c
+6add2c	TextAreaTagModule	574e20	SVTagModule@0	6adcec
+6add84	TextInputTagModule	575060	SVTagModule@0	6add44
+6adddc	PasswordInputTagModule	57594c	SVTagModule@0	6add9c
+6ade34	RadioInputTagModule	575be0	SVTagModule@0	6addf4
+6ade94	CheckboxInputTagModule	575e74	SVTagModule@0	6ade4c
+6adef4	FormTagModule	576108	SVTagModule@0	6adeac
+6adf4c	SubmitInputTagModule	576464	SVTagModule@0	6adf0c
+6adfa4	LogoutTagModule	5766f8	SVTagModule@0	6adf64
+6ae004	GridTagModule	576928	SVTagModule@0	6adfbc
+6ae064	URLListTagModule	576b60	SVTagModule@0	6ae01c
+6ae0bc	GroupTagModule	576e70	SVTagModule@0	6ae07c
+6ae114	PopupTagModule	57718c	SVTagModule@0	6ae0d4
+6ae16c	HiddenInputTagModule	5773bc	SVTagModule@0	6ae12c
+6ae184	TextEditableTag	5da494	SVTagWithColors@0	
+6ae1dc	RedirectTagModule	577784	SVTagModule@0	6ae19c
+6ae234	DataTagModule	578440	SVTagModule@0	6ae1f4
+6ae2a4	CPluginBase	5787a8		6ae24c
+6ae2fc	ListBoxTagModule	5792b4	SVTagModule@0	6ae2bc
+6ae354	PageIDTagModule	5794e4	SVTagModule@0	6ae314
+6ae3f4	PageIDTag	57980c	SVTag@0	6ae36c
+6ae44c	LoginTagModule	579e00	SVTagModule@0	6ae40c
+6ae4a4	TicketUpdateModule	57a2e4	SVTagModule@0	6ae464
+6ae5ac	ParseXML	57a604		6ae4bc
+6ae5c0	ParseSVMLToBackBuffer	57a66c	ParseXML@0	6ae4e4
+6ae5d4	ParseSVMLToFrontBuffer	57a734	ParseXML@0	6ae50c
+6ae5e8	ParseSVMLDestroyObjects	57a83c	ParseXML@0	6ae534
+6ae5fc	ScanSVMLForDownloadableObjects	57a934	ParseXML@0	6ae55c
+6ae610	ParseXMLInfo	57a9f4	ParseXML@0	6ae584
+6ae63c	DownloadBinary	57aaec		6ae62c
+6ae6bc	SVDownloadManager	57ae04	IURISchemeProvider::IRequestListener@0	6ae654
+6ae714	CreateGameTagModule	57c788	SVTagModule@0	6ae6d4
+6ae774	GenericListBoxTagModule	57da9c	SVTagModule@0	6ae72c
+6ae7d4	TickerTagModule	57dcd4	SVTagModule@0	6ae78c
+6ae874	TickerTag	57dff8	SVTagWithColors@0	6ae7ec
+6ae8d4	BrowserInitTagModule	57e250	SVTagModule@0	6ae88c
+6ae954	PageRequestListener	57e4d0	IURISchemeProvider::IRequestListener@0	6ae8ec
+6ae9c4	FormDataPlugin	5da4f0	CPluginBase@0	6ae96c
+6aea1c	FormDataPluginTagModule	580af0	SVTagModule@0	6ae9dc
+6aea7c	MultiScreenPluginTagModule	580d5c	SVTagModule@0	6aea34
+6aeb1c	MultiScreenPluginTag	5810fc	SVTag@0	6aea94
+6aeb8c	MultiScreenPlugin	5da54c	CPluginBase@0	6aeb34
+6aebec	ErrorResourceURIProvider	582800	IURISchemeProvider@0	6aeba4
+6aec4c	BuddyIgnoreListTagModule	582dec	SVTagModule@0	6aec04
+6aeca4	TextTagModule	58310c	SVTagModule@0	6aec64
+6aed44	ButtonTag	5834a8	SVTagWithColors@0	6aecbc
+6aede4	RectangleTag	5839ec	SVTagWithColors@0	6aed5c
+6aee84	SetVariableTag	583c90	SVTag@0	6aedfc
+6aef24	QuickLinkTag	583fcc	SVTag@0	6aee9c
+6aefc4	SelectTag	5844e0	SVTagWithColors@0	6aef3c
+6af0b4	TextAreaTag	584fbc	TextEditableTag@0	6aefdc
+6af204	TextInputTag	5874f4	TextEditableTag@0	6af0cc
+6af354	PasswordInputTag	588964	TextInputTag@0	6af21c
+6af3f4	RadioInputTag	588cc0	SVTagWithColors@0	6af36c
+6af494	CheckboxInputTag	589168	SVTagWithColors@0	6af40c
+6af534	FormTag	58969c	SVTag@0	6af4ac
+6af5dc	SubmitInputTag	58ac54	SVTagWithColors@0	6af54c
+6af67c	LogoutTag	58b060	SVTag@0	6af5f4
+6af71c	GridTag	58b194	SVTagWithColors@0	6af694
+6af7bc	GroupTag	58eb7c	SVTag@0	6af734
+6af85c	PopupTag	58f430	SVTagWithColors@0	6af7d4
+6af8fc	HiddenInputTag	58f674	SVTag@0	6af874
+6af99c	RedirectTag	58f860	SVTag@0	6af914
+6afa3c	DataTag	5900c8	SVTag@0	6af9b4
+6afb74	ListBoxTag	5907c8	SVTagWithColors@0	6afa54
+6afc74	GenericListBoxTag	5915b4	SVTagWithColors@0	6afb8c
+6afd14	BrowserInitTag	591f0c	SVTag@0	6afc8c
+6afdb4	FormDataPluginTag	5920d4	SVTag@0	6afd2c
+6afe54	TextTag	59233c	SVTagWithColors@0	6afdcc
+6afe8c	ScorePost::FinishScoreFormat	592784	ScoreFormatBase@0	6afe6c
+6aff0c	SVOInGame	592d58	IURISchemeProvider::IRequestListener@0	6afea4
+6aff7c	Http	5932ac	IURISchemeProvider@0	6aff24
+6affcc	RTCommSock	595b54		6aff94
+6b001c	SSLSocket	596468	RTCommSock@0	6affe4
+6b0094	HostURIProvider	597204	IURISchemeProvider@0	6b0054
+6b00a8	HostRequestThread	5da5a8	IWorkerThread@0	6b0034
+6b0108	IWorkerThread	597a08		6b00c0
+6b011c	PSWorkerThreadMgr	597adc	IWorkerThreadMgr@0	6b00e0
+6b1010	cSingleton<cGOBJActivationMan>	000c70		6b0fb0
+6b1024	cGOBJActivationMan	000cac	cSingleton<cGOBJActivationMan>@0	6b0fc0
+6b1038	cArray_FixedSize<cVector, 3U>	001054		6b0fd0
+6b104c	cArray_FixedSize<cHermiteSplineControlPoint<cVector>, 2U>	001254		6b0fe0
+6b1060	cArray_FixedSize<cHermiteSplineControlPoint<cQuaternion>, 2U>	001564		6b0ff0
+6b1074	cArray_FixedSize<cHermiteSplineControlPoint<float>, 2U>	00184c		6b1000
+6b1098	cSingleton<cAgentProfile>	0022cc		6b1088
+6b115c	cCBData	004e8c		6b10ac
+6b1170	DeafCallback	5a8030	cCBData@0	6b1104
+6b1184	PROPERTY_TWEAKER::AbstractProperty			6b10cc
+6b1198	PROPERTY_TWEAKER::Property<float>		PROPERTY_TWEAKER::AbstractProperty@0	6b1124
+6b12b4	cLosRequestMessage	5a8188	cMessage@0	6b11ac
+6b12c8	cInteractMsg	5a829c	cMessage@0	6b11d4
+6b12dc	cNetInventoryTakenMsg	00be1c	cNetMsg@0	6b11fc
+6b12f0	cBackPackMsg	5a8354	cMessage@0	6b1234
+6b1304	DeathMsgCallback	5a83b0	cCBData@0	6b125c
+6b1318	cNetBackpackRelocateMsg	5a81e4	cNetMsg@0	6b127c
+6b134c	cSingleton<cBlastMgr>	0113a8		6b132c
+6b1360	cBlastMgr	0113e4	cSingleton<cBlastMgr>@0	6b133c
+6b1494	cBonusSystem	012a88		6b1374
+6b14a8	cRankStringMsg	5a8440	cNetMsg@0	6b1424
+6b14bc	PROPERTY_TWEAKER::Property<int>		PROPERTY_TWEAKER::AbstractProperty@0	6b145c
+6b17d0	cCollideContinueCallback			
+6b17e4	cSingleton<cBulletManager>	017ac0		6b14d0
+6b17f8	cBulletManager	5a8564	cSingleton<cBulletManager>@0	6b14e0
+6b180c	<unnamed>::cWaterGOBJ	5a8634	cGOBJ@0	6b14f0
+6b1820	<unnamed>::cBulletCollideContinueCallback		cCollideContinueCallback@0	6b17c0
+6b1844	cSingleton<cCamMgr>	0219a0		6b1834
+6b1858	cCamMgr	0219dc	cSingleton<cCamMgr>@0	
+6b18a4	cCarryBombEventMsg	023fcc	cNetMsg@0	6b186c
+6b18f0	cNotifyCheckpointMsg	5a89c0	cNetMsg@0	6b18b8
+6b1934	cUtilityBase			
+6b1948	cInstallUtility		cUtilityBase@0	6b1904
+6b196c	cSingleton<cCrossFader>	025bc0		6b195c
+6b19f0	cSingleton<cDartMgr>	02a5b4		6b1980
+6b1a04	cDartScriptMsg	0280fc	cMessage@0	6b1990
+6b1a18	PROPERTY_TWEAKER::Property<bool>		PROPERTY_TWEAKER::AbstractProperty@0	6b19b8
+6b1a3c	cSingleton<cDecalMan>	02db3c		6b1a2c
+6b1a70	cSingleton<cDialogBox>	02fea0		6b1a50
+6b1a84	cDialogBox	5a9114	cSingleton<cDialogBox>@0	6b1a60
+6b1ad0	cDUEventMsg	031800	cNetMsg@0	6b1a98
+6b1db4	cEdgeBoxGOBJ	5a921c	cGOBJ@0	6b1ae4
+6b1e28	cAssocArray<int, cFloor *>	0351d0		6b1e18
+6b1e3c	cElevatorNotice	5a94f4	cMessage@0	6b1df0
+6b1e50	nMSGLIB::cMoveMsg_Template<true>	5a9d50	cMessage@0	6b1dc8
+6b1f2c	cAmbientLight	038748	cLightSrc@0	6b1e64
+6b1f40	cSingleton<cEnvData>	0392cc		6b1f0c
+6b1f54	cEnvData	039308	cSingleton<cEnvData>@0	6b1f1c
+6b2010	cDazzleLight	5a9f7c	cOmniLight@0	6b1f68
+6b2034	cSingleton<cFrontendCharacterMan>	040f14		6b2024
+6b2090	cItemSelectObj	041b2c		6b2048
+6b2324	cSingleton<cGameSystem>	0431c4		6b20a4
+6b2338	cBaseInputMap	045474		6b20b4
+6b234c	cArray_FixedCapacity<const cGOBJ *, 2U>	045530		6b20f4
+6b2360	cCollisionModelList	045564		6b20c4
+6b2374	cSingleton<cLosManager>	045644		6b2104
+6b2388	cLosManager_Game	5aa320	cLosManager@0	6b223c,6b22a4
+6b239c	cSingleton<cTremorManager>	04594c		6b222c
+6b23b0	cPlayerToggleRightStickMsg	5aa57c	cMessage@0	6b2114
+6b23c4	cMachineState_GsInitFinalMovie	5aa634	cMachineState_GsMovieBaseState@0	6b213c
+6b23d8	cMachineState_GsInitStartLevelMovie	5aa690	cMachineState_GsMovieBaseState@0	6b216c
+6b23ec	cMachineState_GsInitEndLevelMovie	5aa6ec	cMachineState_GsMovieBaseState@0	6b219c
+6b2400	cMachineState_GsInitFrontEndPlayMovie	5aa748	cMachineState_GsMovieBaseState@0	6b21cc
+6b2414	cMachineState_GsInitIdleMovie	5aa7a4	cMachineState_GsMovieBaseState@0	6b21fc
+6b2428	<unnamed>::cNetSetGlobalTimeEventMsg	045b3c	cNetMsg@0	6b22b4
+6b243c	<unnamed>::cRespawnNodeMsg	045d1c	cNetMsg@0	6b22ec
+6b2550	cCollisionRoutine	04b5d4		6b2450
+6b2564	cSplinedMotion_QuaternionLERP	5aaf04	cSplinedMotion<cQuaternion>@0	6b2490
+6b2578	cSplinedMotion_Scalar	5ab40c	cSplinedMotion<float>@0	6b24f0
+6b25ac	Gui::AbstractWidgetClassRep			
+6b25c0	Gui::ConcreteWidgetClassRep<Gui::GuiFrontendCanvas>		Gui::AbstractWidgetClassRep@0	6b258c
+6b25d4	Gui::ConcreteWidgetClassRep<Gui::GuiGameCanvas>		Gui::AbstractWidgetClassRep@0	6b259c
+6b2680	cAssocArray<int, int>	050a34		6b2670
+6b2694	Magma::cNode	050afc		6b25e8
+6b26a8	Magma::cDNode	050bf4	Magma::cNode@0	6b2620
+6b287c	cInputEater	5ab898	cInputListener@0	6b26bc
+6b2890	cSingleton<cGameFrontEnd>	050da4		6b26e4
+6b28a4	cOskUtility	5ab9ac	cUtilityBase@0	6b26f4
+6b28b8	Gui::GuiMemcardDisplay	5abb70	Gui::GuiWidget@0	6b2774
+6b28cc	Gui::ConcreteWidgetClassRep<Gui::GuiMemcardDisplay>		Gui::AbstractWidgetClassRep@0	6b286c
+6b28e0	nMSGGAME::cInitMsg	5ab950	cMessage@0	6b2724
+6b28f4	nMSGGAME::cLoadMsg	5ab8f4	cMessage@0	6b274c
+6b2c18	cPathedNotice	5abbcc	cMessage@0	6b2908
+6b2c2c	cCheckpointGOBJ	5abd3c	cGameGOBJ@0	6b2930
+6b2c50	PROPERTY_TWEAKER::Validator			
+6b2c64	PROPERTY_TWEAKER::RangeValidator<float>		PROPERTY_TWEAKER::Validator@0	6b2c40
+6b2d18	cSingleton<cGameIni>	061730		6b2c78
+6b2d2c	cGameIni	5abdd8	cIni@0,cSingleton<cGameIni>@74	6b2c88,6b2cb8
+6b2d40	cSingleton<cLevelIni>	06176c		6b2cc8
+6b2d54	cLevelIni	5abe60	cIni@0,cSingleton<cLevelIni>@74	6b2cd8,6b2d08
+6b3058	cGameSceneLight	5abf50	cGameLight@0	6b2d68
+6b336c	cGameModeGOBJ	5ac008	cGameGOBJ@0	6b306c
+6b3390	cSingleton<cGamePlayJournal>	067450		6b3380
+6b345c	cArray_FixedSize<cSkaAnimEvent, 8U>	0690c4		6b33a4
+6b3470	cSingleton<cGamePlayManager>	0690f8		6b33dc
+6b3484	cRestartLevelMsg	5ac180	cNetMsg@0	6b33ec
+6b3498	<unnamed>::cForceRespawnMsg	06b4dc	cNetMsg@0	6b3424
+6b34ac	nMSGLIB::cCharEventMsg	5ac124	cMessage@0	6b33b4
+6b34c0	cGamePlayMessenger			
+6b34d4	cNetGameManagerListener	3e95e0		6ba16c
+6b35e0	cSingleton<cLevelDefIni>	06e7a0		6b3590
+6b35f4	cLevelDefIni	5ac274	cIni@0,cSingleton<cLevelDefIni>@74	6b35a0,6b35d0
+6b3608	cNewRoundMsg	5ac2fc	cNetMsg@0	6b3558
+6b361c	<unnamed>::cDTUScoreMsg	5ac358	cNetMsg@0	6b34e8
+6b3630	<unnamed>::cObjectiveScoreMsg	5ac3b4	cNetMsg@0	6b3520
+6b3654	cSingleton<cGamePlayMode>	073af0		6b3644
+6b3728	Magma::cRNode	073fec	Magma::cNode@0	6b3668
+6b373c	Magma::cNodeComposite<Magma::cRNode>	5ac410	Magma::cRNode@0	6b36b8
+6b3a20	cGameSky	078358	cSKYBOX_GOBJ@0	6b3750
+6b3ab4	cSingleton<cGameSound>	07b904		6b3a34
+6b3ac8	cStopAllQuipsMsg	07f708	cNetMsg@0	6b3a44
+6b3adc	cPlayQuipMsg	07f8e8	cNetMsg@0	6b3a7c
+6b3b10	cSingleton<cGrenadeManager>	084368		6b3af0
+6b3b24	cGrenadeManager	5ad2dc	cSingleton<cGrenadeManager>@0	6b3b00
+6b3b48	Gui::ConcreteWidgetClassRep<Gui::GuiAdHocGameList>		Gui::AbstractWidgetClassRep@0	6b3b38
+6b3b6c	Gui::ConcreteWidgetClassRep<Gui::GuiBonusPopup>		Gui::AbstractWidgetClassRep@0	6b3b5c
+6b3b90	Gui::ConcreteWidgetClassRep<Gui::GuiCharacterDisplay>		Gui::AbstractWidgetClassRep@0	6b3b80
+6b3cb4	Gui::GuiChatWindow	5ad528	Gui::GuiMLTextWidget@0	6b3ba4
+6b3cc8	Gui::ConcreteWidgetClassRep<Gui::GuiChatWindow>		Gui::AbstractWidgetClassRep@0	6b3ca4
+6b3cec	Gui::ConcreteWidgetClassRep<Gui::GuiCompletedMission>		Gui::AbstractWidgetClassRep@0	6b3cdc
+6b3d10	Gui::ConcreteWidgetClassRep<Gui::GuiConceptArt>		Gui::AbstractWidgetClassRep@0	6b3d00
+6b3e3c	Gui::ConcreteWidgetClassRep<Gui::GuiControlSelect>		Gui::AbstractWidgetClassRep@0	6b3e1c
+6b3e50	Gui::GuiControlSelect_PVP	5ad6fc	Gui::GuiControlSelect@0	6b3d24
+6b3e64	Gui::ConcreteWidgetClassRep<Gui::GuiControlSelect_PVP>		Gui::AbstractWidgetClassRep@0	6b3e2c
+6b3e88	Gui::ConcreteWidgetClassRep<Gui::GuiDudeDisplay>		Gui::AbstractWidgetClassRep@0	6b3e78
+6b3eac	Gui::ConcreteWidgetClassRep<Gui::GuiEquipmentModify>		Gui::AbstractWidgetClassRep@0	6b3e9c
+6b3ed0	Gui::ConcreteWidgetClassRep<Gui::GuiFailedMission>		Gui::AbstractWidgetClassRep@0	6b3ec0
+6b3ef4	Gui::ConcreteWidgetClassRep<Gui::GuiGameManual>		Gui::AbstractWidgetClassRep@0	6b3ee4
+6b4028	Gui::ConcreteWidgetClassRep<Gui::GuiGameOptions>		Gui::AbstractWidgetClassRep@0	6b4008
+6b403c	Gui::GuiOnlineOptions	5adbf0	Gui::GuiGameOptions@0	6b3f08
+6b4050	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineOptions>		Gui::AbstractWidgetClassRep@0	6b4018
+6b4074	Gui::ConcreteWidgetClassRep<Gui::GuiGameProfileMenu>		Gui::AbstractWidgetClassRep@0	6b4064
+6b4578	cGamePlayManagerEditor	09575c	cGamePlayManager@0	6b40b0,6b44e8
+6b458c	cMenuChoiceMsg	5adcc0	cMessage@0	6b4088
+6b45a0	<unnamed>::cDisplayClientInteractMsg	09588c	cNetMsg@0	6b44f8
+6b45b4	<unnamed>::cClearClientInteractMsg	095e68	cNetMsg@0	6b4530
+6b45c8	Gui::ConcreteWidgetClassRep<Gui::GuiGameScreen>		Gui::AbstractWidgetClassRep@0	6b4568
+6b45ec	Gui::ConcreteWidgetClassRep<Gui::GuiItemSelect>		Gui::AbstractWidgetClassRep@0	6b45dc
+6b4620	Gui::ConcreteWidgetClassRep<Gui::GuiMLEditBox>		Gui::AbstractWidgetClassRep@0	6b4600
+6b4634	Gui::ConcreteWidgetClassRep<Gui::GuiKeyboard>		Gui::AbstractWidgetClassRep@0	6b4610
+6b4690	cKeypadMsg	09f5cc	cNetMsg@0	6b4648
+6b46a4	Gui::ConcreteWidgetClassRep<Gui::GuiKeypad>		Gui::AbstractWidgetClassRep@0	6b4680
+6b46c8	Gui::ConcreteWidgetClassRep<Gui::GuiLanguageSelect>		Gui::AbstractWidgetClassRep@0	6b46b8
+6b46ec	Gui::ConcreteWidgetClassRep<Gui::GuiLoadingScreen>		Gui::AbstractWidgetClassRep@0	6b46dc
+6b4740	cSingleton<GuiLobbyState>	0a2c6c		6b4700
+6b4754	GuiLobbyState::cSettingsIni	5ae514	cIni@0	6b4710
+6b4778	Gui::ConcreteWidgetClassRep<Gui::GuiMainMenu>		Gui::AbstractWidgetClassRep@0	6b4768
+6b47ac	Gui::ConcreteWidgetClassRep<Gui::GuiCreditRoll>		Gui::AbstractWidgetClassRep@0	6b478c
+6b47c0	Gui::ConcreteWidgetClassRep<Gui::GuiCredits>		Gui::AbstractWidgetClassRep@0	6b479c
+6b47e4	Gui::ConcreteWidgetClassRep<Gui::GuiMessageBox>		Gui::AbstractWidgetClassRep@0	6b47d4
+6b4808	Gui::ConcreteWidgetClassRep<Gui::GuiNetDisconnect>		Gui::AbstractWidgetClassRep@0	6b47f8
+6b482c	Gui::ConcreteWidgetClassRep<Gui::GuiNetIssue>		Gui::AbstractWidgetClassRep@0	6b481c
+6b4850	Gui::ConcreteWidgetClassRep<Gui::GuiObjectives>		Gui::AbstractWidgetClassRep@0	6b4840
+6b4874	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineAccount>		Gui::AbstractWidgetClassRep@0	6b4864
+6b4898	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineAgencyCell>		Gui::AbstractWidgetClassRep@0	6b4888
+6b48bc	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineBuddyList>		Gui::AbstractWidgetClassRep@0	6b48ac
+6b48e0	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineCellCreate>		Gui::AbstractWidgetClassRep@0	6b48d0
+6b4904	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineCellOpsMenu>		Gui::AbstractWidgetClassRep@0	6b48f4
+6b4928	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineCellProfile>		Gui::AbstractWidgetClassRep@0	6b4918
+6b495c	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineConnect>		Gui::AbstractWidgetClassRep@0	6b493c
+6b4970	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineUniverseSelect>		Gui::AbstractWidgetClassRep@0	6b494c
+6b4994	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineHostGame>		Gui::AbstractWidgetClassRep@0	6b4984
+6b49b8	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineJoinGame>		Gui::AbstractWidgetClassRep@0	6b49a8
+6b49ec	cSingleton<Gui::GuiOnlineNav>	0c1c94		6b49cc
+6b4a00	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineNav>		Gui::AbstractWidgetClassRep@0	6b49dc
+6b4a24	Gui::ConcreteWidgetClassRep<Gui::GuiOnlinePolicy>		Gui::AbstractWidgetClassRep@0	6b4a14
+6b4a48	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineProfile>		Gui::AbstractWidgetClassRep@0	6b4a38
+6b4a7c	cSingleton<Gui::GuiOnlineQuickPlay>	0c66e0		6b4a5c
+6b4a90	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineQuickPlay>		Gui::AbstractWidgetClassRep@0	6b4a6c
+6b4ab4	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineRewards>		Gui::AbstractWidgetClassRep@0	6b4aa4
+6b4ad8	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSplash>		Gui::AbstractWidgetClassRep@0	6b4ac8
+6b4afc	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineType>		Gui::AbstractWidgetClassRep@0	6b4aec
+6b4b20	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSlot>		Gui::AbstractWidgetClassRep@0	6b4b10
+6b4b6c	Gui::cGuiPatternListener	0cc548	cInputListener@0	6b4b34
+6b4b80	Gui::ConcreteWidgetClassRep<Gui::GuiPattern>		Gui::AbstractWidgetClassRep@0	6b4b5c
+6b4ba4	Gui::ConcreteWidgetClassRep<Gui::GuiPlayerStats>		Gui::AbstractWidgetClassRep@0	6b4b94
+6b4bc8	Gui::ConcreteWidgetClassRep<Gui::GuiPlaySelect>		Gui::AbstractWidgetClassRep@0	6b4bb8
+6b4bec	Gui::ConcreteWidgetClassRep<Gui::GuiPostLoad>		Gui::AbstractWidgetClassRep@0	6b4bdc
+6b4c10	Gui::ConcreteWidgetClassRep<Gui::GuiQuickChat>		Gui::AbstractWidgetClassRep@0	6b4c00
+6b4c54	cAssocArray<float, signed int>	0d1120		6b4c24
+6b4c68	Gui::ConcreteWidgetClassRep<Gui::GuiReadyScreen>		Gui::AbstractWidgetClassRep@0	6b4c34
+6b4c7c	Gui::ConcreteWidgetClassRep<Gui::GuiReadyScreenPopup>		Gui::AbstractWidgetClassRep@0	6b4c44
+6b4ca0	Gui::ConcreteWidgetClassRep<Gui::GuiReadyScreenCharacter>		Gui::AbstractWidgetClassRep@0	6b4c90
+6b4cc4	Gui::ConcreteWidgetClassRep<Gui::GuiRedHealth>		Gui::AbstractWidgetClassRep@0	6b4cb4
+6b4ce8	Gui::ConcreteWidgetClassRep<Gui::GuiScoresEquip>		Gui::AbstractWidgetClassRep@0	6b4cd8
+6b4d1c	Gui::ConcreteWidgetClassRep<Gui::GuiSplashScreen>		Gui::AbstractWidgetClassRep@0	6b4cfc
+6b4d30	Gui::ConcreteWidgetClassRep<Gui::GuiMemcardPop>		Gui::AbstractWidgetClassRep@0	6b4d0c
+6b4d54	Gui::ConcreteWidgetClassRep<Gui::GuiStagingArea>		Gui::AbstractWidgetClassRep@0	6b4d44
+6b4d68	cNetFileTransferListener	3e155c		6ba110
+6b4df4	<unnamed>::cMissionLabelMsg	5b080c	cNetMsg@0	6b4d7c
+6b4e08	Gui::ConcreteWidgetClassRep<Gui::GuiStartMenu>		Gui::AbstractWidgetClassRep@0	6b4db4
+6b4e1c	Gui::ConcreteWidgetClassRep<Gui::GuiBriefingPane>		Gui::AbstractWidgetClassRep@0	6b4dc4
+6b4e30	Gui::ConcreteWidgetClassRep<Gui::GuiWeaponStats>		Gui::AbstractWidgetClassRep@0	6b4dd4
+6b4e44	Gui::ConcreteWidgetClassRep<Gui::GuiEquipmentPane>		Gui::AbstractWidgetClassRep@0	6b4de4
+6b4e68	Gui::ConcreteWidgetClassRep<Gui::GuiSubTitleDisplay>		Gui::AbstractWidgetClassRep@0	6b4e58
+6b4e9c	cSingleton<Gui::GuiSvoWidget>	0e7f1c		6b4e7c
+6b4eb0	Gui::ConcreteWidgetClassRep<Gui::GuiSvoWidget>		Gui::AbstractWidgetClassRep@0	6b4e8c
+6b4ed4	Gui::ConcreteWidgetClassRep<Gui::GuiThrobberWidget>		Gui::AbstractWidgetClassRep@0	6b4ec4
+6b4ef8	Gui::ConcreteWidgetClassRep<Gui::GuiWeaponDisplay>		Gui::AbstractWidgetClassRep@0	6b4ee8
+6b4f2c	cSingleton<cHeavyObject_Manager>	0ed540		6b4f0c
+6b4f40	cHeavyObject_Manager	5b0b80	cSingleton<cHeavyObject_Manager>@0	6b4f1c
+6b5034	cSingleton<cHotboxMan>	0f1ba8		6b4f7c
+6b5048	cCommunicationMsg	0f2dcc	cNetMsg@0	6b4f8c
+6b505c	cNetHotboxMsgChange	5b0d08	cNetMsg@0	6b4fc4
+6b5070	cSetInteractMsg	5b0cac	cNetMsg@0	6b4ffc
+6b5084	nMSGLIB::cCharActionMsg_Bool	5b0e00	nMSGLIB::cCharActionMsg@0	6b4f54
+6b5150	cSingleton<cHud>	0f6cb0		6b5098
+6b5164	<unnamed>::cTeamObjMarkerMsg	0fd3bc	cNetMsg@0	6b50a8
+6b5178	<unnamed>::cNetTimerMsg	0fd5bc	cNetMsg@0	6b50e0
+6b518c	<unnamed>::cNetTimerPauseMsg	0fa9e0	cNetMsg@0	6b5118
+6b51d0	cHudTargetsObserver	106aac		6b51a0
+6b521c	nHudTargets::cAddRadarIconMsg	10ed2c	cNetMsg@0	6b51e4
+6b52d0	cSafeObj	111170		6b5230
+6b52e4	cHumanTimeBasedCallback	5b1548	cCBData@0	6b5268
+6b52f8	cWeaponOwner			
+6b530c	cCollideDamageMsg	5b157c	cMessage@0	6b5288
+6b5320	cHumanMountCB	5b1748	cCBData@0	6b52b0
+6b5334	nMSGLIB::cMoveMsg_Template<false>	5b14ec	cMessage@0	6b5240
+6b53d8	cSkaAnimAnchor::cDeltaPosModificationFunction	1314f0		6b5348
+6b53ec	cArray_FixedSize<cHumanCollisionRoutine::cLowCeilingSearch, 2U>	1315d0		6b5368
+6b5400	cArray_FixedSize<const cGOBJ *, 3U>	131534		6b53c8
+6b5414	cArray_FixedSize<cQuatVec, 3U>	131568		6b53b8
+6b5428	cArray_FixedSize<bool, 3U>	13159c		6b53a8
+6b543c	cArray_FixedSize<cHumanCollisionRoutine::cFinalLedgeSearchInfo, 19U>	131604		6b5398
+6b5450	cArray_FixedSize<bool, 10U>	131674		6b5388
+6b5464	cHumanCollisionRoutine::cLowCeilingSearchList	5b17e4	cArray_FixedSize<cHumanCollisionRoutine::cLowCeilingSearch, 2U>@0	6b5378
+6b5868	cWpnRiotShield	5b19e0	cWpnBase@0	6b54a0
+6b587c	cSkaAnimEndedMessage	13264c	cMessage@0	6b5478
+6b5890	cNetSetArmorMsg	5b1870	cNetMsg@0	6b56a8
+6b58a4	cEquipGogglesMsg	133168	cNetMsg@0	6b56e0
+6b58b8	cNetSetFlagMsg	134a60	cNetMsg@0	6b5718
+6b58cc	cNetContaminateMsg	132ce8	cNetMsg@0	6b5830
+6b58e0	<unnamed>::cNetThrowStarMsg	134004	cNetMsg@0	6b5750
+6b58f4	<unnamed>::cNetMeleeAttackMsg	134340	cNetMsg@0	6b5788
+6b5908	<unnamed>::cNetForceHolsterMsg	136550	cNetMsg@0	6b57c0
+6b591c	<unnamed>::cNetShockMsg	1329f4	cNetMsg@0	6b57f8
+6b5968	cNetForceHolsterMsg	15a418	cNetMsg@0	6b5930
+6b598c	cSingleton<cInteractManager>	15c8f0		6b597c
+6b59d8	<unnamed>::cNetInventoryMsg	15dc7c	cNetMsg@0	6b59a0
+6b5a0c	cSingleton<cSinglePlayerLevelData>	15f1e8		6b59ec
+6b5a20	cSinglePlayerLevelData	5b2010	cSingleton<cSinglePlayerLevelData>@0	6b59fc
+6b5a44	cSingleton<cLicenseManager>	15f644		6b5a34
+6b5a68	cSingleton<cLifeTimeStats>	161834		6b5a58
+6b5a7c	cLifeTimeStats	161870	cSingleton<cLifeTimeStats>@0	
+6b5a90	cBaseLiquidCollision	2ebc4c		6b8934
+6b5b24	cSingleton<cLoader>	163c90		6b5b14
+6b5b38	Magma::cNodeComposite<Magma::cDNode>	5b2080	Magma::cDNode@0	6b5aa4
+6b5b5c	cSingleton<cMachine>	16a848		6b5b4c
+6b5b98	nMSGGAME::cStartLevelMsg	5b27d8	cMessage@0	6b5b70
+6b5bcc	cSingleton<cMaterialManager>	16dbdc		6b5bac
+6b5be0	cMaterialManager	5b2f14	cSingleton<cMaterialManager>@0	6b5bbc
+6b5bf4	cTemplate	31a000		6b8db4
+6b5c18	<unnamed>::cLevelDictInfoTemplate	5b3008	cTemplate@0	6b5c08
+6b5c3c	cAssocArray<unsigned int, cMissionServer::cCallback *>	173174		6b5c2c
+6b5c50	SVO::FileUploadCallback			
+6b5cdc	cMissionServer::cCallback			6b5c64
+6b5cf0	cSingleton<cMissionServerProxy>	1762e4		6b5ccc
+6b5d14	cSingleton<cMultiplayerLevelManager>	17aa1c		6b5d04
+6b5d38	cAssocArray<int, cNetMsgThrottle::sMsgTypeInfo>	1891dc		6b5d28
+6b5d74	cNINotice	5b3e14	cMessage@0	6b5d4c
+6b5dd0	cSingleton<cObjectiveMan>	19ca44		6b5d88
+6b5de4	cDeactivateMsg	19c244	cNetMsg@0	6b5d98
+6b5f30	cHumanRespawnCB	5b4180	cCBData@0	6b5df8
+6b5f44	cSelectGadgetMsg	1a27ec	cNetMsg@0	6b5e18
+6b5f58	cNetPlayerFreezeMsg	5b3fdc	cNetMsg@0	6b5e50
+6b5f6c	cRespawnTimeMsg	1a2868	cNetMsg@0	6b5e88
+6b5f80	cNetSetCheckpointMsg	1a250c	cNetMsg@0	6b5ef8
+6b5f94	<unnamed>::cNetStartPickupMsg	1a2a14	cNetMsg@0	6b5ec0
+6b6008	cBlendingStack<cRefCountPtr<cCameraPose>, cCameraPose::cInt>	1a67dc		6b5fa8
+6b6374	cRefCountObj_Base	1a9ecc		6b601c
+6b6388	cCameraPoseSpecs	5b4eb8	cSafeObj@0	6b62bc
+6b639c	cCameraPose_Template<cCameraPose_Default>	5b49bc	cCameraPose@0	6b62dc
+6b63b0	cCameraPose_Default	5b4aa8	cCameraPose_Template<cCameraPose_Default>@0	6b630c
+6b63c4	cCameraPoseSpecs_Default	5b52d0	cCameraPoseSpecs_Template<cCameraPose_Default, cCameraPoseSpecs_Default>@0	6b633c
+6b63d8	cRefCountObj<cCameraPose_Default>	1adf9c	cRefCountObj_Base@0	6b635c
+6b63ec	PROPERTY_TWEAKER::CallbackValidator		PROPERTY_TWEAKER::Validator@0	6b6034
+6b6400	nCamera::cParam_Base<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ>			6b6044
+6b6414	nCamera::cParam_WithLag<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ, cSplinedMotion_QuaternionLERP>	5b485c	nCamera::cParam_Base<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ>@0	6b60bc
+6b6428	nCamera::cParam_WithLag_EulerInQuatOut	5b490c	nCamera::cParam_WithLag<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ, cSplinedMotion_QuaternionLERP>@0	6b613c
+6b643c	nCamera::cParam_WithLag<cVector, cVector, nCamera::cLimits_XYZ, cSplinedMotion_Vector>	5b46fc	nCamera::cParam_Base<cVector, cVector, nCamera::cLimits_XYZ>@0	6b61bc
+6b6450	nCamera::cParam_WithLag<float, float, nCamera::cLimits<float>, cSplinedMotion_Scalar>	5b47ac	nCamera::cParam_Base<float, float, nCamera::cLimits<float>>@0	6b623c
+6b6464	nCamera::cParam_Base<cVector, cVector, nCamera::cLimits_XYZ>			6b89dc
+6b6478	nCamera::cParam_Base<float, float, nCamera::cLimits<float>>			6b8a54
+6b64ac	<unnamed>::cPlayerRespawnCB	5b5630	cCBData@0	6b648c
+6b64f8	cArray_FixedSize<cVirtualStick::cAngularDeadZone, 4U>	1ceaa4		6b64e8
+6b650c	<unnamed>::cAimedAtMsg	5b6e78	cMessage@0	6b64c0
+6b65a0	cParamList::cParamBase	1e0af4		6b6520
+6b65b4	cParamList::cParam<cVector>	5b77f0	cParamList::cParamBase@0	6b6540
+6b65c8	cParamList::cParam<cMatrix>	5b7824	cParamList::cParamBase@0	6b6560
+6b65dc	cParamList::cParam<bool>	5b7858	cParamList::cParamBase@0	6b6580
+6b6660	cDualWieldRankMsg	5b7994	cNetMsg@0	6b65f0
+6b6674	cMeleeRatingMsg	5b7938	cNetMsg@0	6b6628
+6b6728	cSaveable			6b6688
+6b673c	cHashSaveable		cHash@0,cSaveable@4	6b66a0,6b66b8
+6b6750	cFluidObjOwner	1f3304		6b66d0
+6b6764	cHash			
+6b6a50	cTerrain	1f41ac	cVUM_GOBJ@0	6b6778
+6b6a74	cSingleton<cPopulationIDMgr>	1f49bc		6b6a64
+6b6aa8	cSingleton<cMemCard>	1f56c8		6b6a88
+6b6abc	cMemCard	1f5704	cSingleton<cMemCard>@0	6b6a98
+6b6ae0	cSingleton<cRemotePropertyStore>	1f58c4		6b6ad0
+6b6b04	cSingleton<cSaveData>	1f6610		6b6af4
+6b6b68	Magma::cSkyGObjListNode	5b864c	Magma::cGObjListNode@0	6b6b18
+6b6b9c	cSingleton<cSceneManager>	1fd264		6b6b7c
+6b6bb0	cSceneManager	5b8778	cSingleton<cSceneManager>@0	6b6b8c
+6b6bec	cScriptSensorMsg	1fea08	cMessage@0	6b6bc4
+6b6c38	cSingleton<cSKATgame>	1feb8c		6b6c00
+6b6c4c	cSKATgameMsg	200298	cMessage@0	6b6c10
+6b6c70	cAssocArray<cString, char *>	20103c		6b6c60
+6b6f8c	cSludgeEffectTriggerObj	5b93a4	cEnvironmentEffectTriggerObj@0	6b6c84
+6b7058	cSpecFx	208310		6b6fa0
+6b706c	cWeaponFx	2088c8	cSfxBundle@0	6b6ff8
+6b7080	cParticleBundle	20921c	cSfxBundle@0	6b7018
+6b7094	cLightBundle	5b945c	cSfxBundle@0	6b7038
+6b70c8	cCameraSwitchCB	5b94b8	cCBData@0	6b70a8
+6b70ec	cSingleton<SVO::cBaseContext>	210ba0		6b70dc
+6b7130	cSingleton<SVO::cBrowser>	210fac		6b7100
+6b7144	cSingleton<SVO::cMemoryContext>	210fe8		6b7120
+6b7158	SVO::cBrowser	5b95d0	cSingleton<SVO::cBrowser>@0	6b7110
+6b717c	cAssocArray<int, SVO::cDrawContext::ImageInfo>	217144		6b716c
+6b7220	CInputContextBase	217a98		6b7190
+6b72f4	SVO::LobbyPluginTag	5b98f4	SVO::SFPluginTag@0	6b7234
+6b7328	cSingleton<SVO::cScorePost>	21c900		6b7308
+6b733c	SVO::cScorePost	5b9d10	cSingleton<SVO::cScorePost>@0	6b7318
+6b7380	cSingleton<SVO::cTaskManager>	21f444		6b7370
+6b7394	SVO::cTask			6b7350
+6b73c0	IBinaryDownloadListener	220518		6b73a8
+6b741c	cSingleton<cTargetManager>	221c10		6b73d4
+6b7430	cTargetManager	5b9e7c	cSingleton<cTargetManager>@0	6b73e4
+6b7444	cLosResultReadyMessage	5ba124	cMessage@0	6b73f4
+6b7468	cSingleton<cTeam>	22a770		6b7458
+6b748c	cSingleton<cTrailMan>	22c028		6b747c
+6b7518	cAutoTurretFiredMsg	231f3c	cMessage@0	6b74c8
+6b752c	cScrTurretBaseMsg	233b00	cMessage@0	6b74f0
+6b7540	<unnamed>::cTurretMountMsg	5ba198	cMessage@0	6b74a0
+6b7574	cSingleton<cUILightBlockMan>	23732c		6b7554
+6b7588	cUILightBlockMan	5ba250	cSingleton<cUILightBlockMan>@0	6b7564
+6b75cc	cSingleton<cVisionFxMan>	23ace8		6b759c
+6b75e0	cSingleton<cScreenFader>	23d094		6b75ac
+6b75f4	cScreenFader	23d0d0	cSingleton<cScreenFader>@0	6b75bc
+6b7618	cSingleton<cVirtualMissionServer>	23f4d4		6b7608
+6b76ac	cStringSaveable	5ba4f0	cString@0,cSaveable@c	6b762c,6b7644
+6b76c0	cString16NSaveable<1>		cString16N<1U>@0,cSaveable@10	6b765c,6b7674
+6b76d4	cSingleton<cWaterFxBase>	24024c		6b768c
+6b76e8	cArray_FixedCapacity<cSafePtr<cFluidObj>, 10U>	240764		6b769c
+6b76fc	cString	44d708		
+6b7710	cString16N<1U>			
+6b7734	cSingleton<cWeaponDB>	245e80		6b7724
+6b80d0	cWeaponManagerBase	248440		6b7748
+6b80e4	cWeaponVisChangeMsg	5ba7dc	cMessage@0	6b7800
+6b80f8	cOutOfAmmoMsg	5ba838	cMessage@0	6b7828
+6b810c	cReloadMsg	5ba780	cMessage@0	6b7850
+6b8120	cWpnMelee	5ba894	cWpnBase@0	6b7878
+6b8134	cWpnKnife	5ba8c8	cWpnMelee@0	6b7a80
+6b8148	cWpnStunJack	5ba8fc	cWpnMelee@0	6b7c88
+6b815c	cWpnFireExtinguisher	5ba98c	cWpnFlamethrower@0	6b7e90
+6b8180	cArray_FixedCapacity<cString16N<2U>, 6U>	2515e0		6b8170
+6b81b4	cSingleton<cSpearMgr>	28f0a8		6b8194
+6b81c8	cSpearMgr	5bae28	cSingleton<cSpearMgr>@0	6b81a4
+6b81fc	cExplosionCB	5bb194	cCBData@0	6b81dc
+6b8230	cCarryObjectResetCB	5bb1c8	cCBData@0	6b8210
+6b8264	cFeedbackCB	5bb2b4	cCBData@0	6b8244
+6b82f8	cStartLevelCB	5bb2e8	cCBData@0	6b8278
+6b830c	cFinalizeLevelCB	5bb31c	cCBData@0	6b8298
+6b8320	cEndLevelCB	5bb350	cCBData@0	6b82b8
+6b8334	cRoundEndCB	5bb384	cCBData@0	6b82d8
+6b8368	cDetCodeResetCB	5bb3b8	cCBData@0	6b8348
+6b839c	cSingleton<cNetSharedLock_Manager>	2b0358		6b837c
+6b83b0	cNetSharedLock_Manager	5bb3ec	cSingleton<cNetSharedLock_Manager>@0	6b838c
+6b83d4	cSingleton<cPVPPopulationManager>	2b5a54		6b83c4
+6b83f8	Gui::ConcreteWidgetClassRep<Gui::GuiGameScreenEditor>		Gui::AbstractWidgetClassRep@0	6b83e8
+6b841c	Gui::ConcreteWidgetClassRep<Gui::GuiMisModConfirm>		Gui::AbstractWidgetClassRep@0	6b840c
+6b8440	Gui::ConcreteWidgetClassRep<Gui::GuiMisModEnviro>		Gui::AbstractWidgetClassRep@0	6b8430
+6b8464	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGGameObj>		Gui::AbstractWidgetClassRep@0	6b8454
+6b8488	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGGameType>		Gui::AbstractWidgetClassRep@0	6b8478
+6b84ac	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGInteractList>		Gui::AbstractWidgetClassRep@0	6b849c
+6b84d0	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGLevelObj>		Gui::AbstractWidgetClassRep@0	6b84c0
+6b84f4	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGMapStats>		Gui::AbstractWidgetClassRep@0	6b84e4
+6b8518	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGMissionReview>		Gui::AbstractWidgetClassRep@0	6b8508
+6b853c	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGObjective>		Gui::AbstractWidgetClassRep@0	6b852c
+6b8588	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGOverviewMap>		Gui::AbstractWidgetClassRep@0	6b8578
+6b859c	Gui::cOverviewListener	2c8bd4	cInputListener@0	6b8550
+6b85c0	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGSaveMap>		Gui::AbstractWidgetClassRep@0	6b85b0
+6b85e4	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGSpawn>		Gui::AbstractWidgetClassRep@0	6b85d4
+6b8608	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGStartMenu>		Gui::AbstractWidgetClassRep@0	6b85f8
+6b862c	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGWelcome>		Gui::AbstractWidgetClassRep@0	6b861c
+6b8650	Gui::ConcreteWidgetClassRep<Gui::GuiMisModInGame>		Gui::AbstractWidgetClassRep@0	6b8640
+6b8674	Gui::ConcreteWidgetClassRep<Gui::GuiMisModSlot>		Gui::AbstractWidgetClassRep@0	6b8664
+6b8698	Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGSlot>		Gui::AbstractWidgetClassRep@0	6b8688
+6b86bc	Gui::ConcreteWidgetClassRep<Gui::GuiMisModMapBuilder>		Gui::AbstractWidgetClassRep@0	6b86ac
+6b86f0	<unnamed>::cTeamInfoTemplate	5bc34c	cTemplate@0	6b86d0
+6b8704	Gui::ConcreteWidgetClassRep<Gui::GuiMisModTeam>		Gui::AbstractWidgetClassRep@0	6b86e0
+6b8728	Gui::ConcreteWidgetClassRep<Gui::GuiMisModTheme>		Gui::AbstractWidgetClassRep@0	6b8718
+6b874c	Gui::ConcreteWidgetClassRep<Gui::GuiMModSplash>		Gui::AbstractWidgetClassRep@0	6b873c
+6b8770	Gui::ConcreteWidgetClassRep<Gui::GuiMModNew>		Gui::AbstractWidgetClassRep@0	6b8760
+6b8794	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineFavorites>		Gui::AbstractWidgetClassRep@0	6b8784
+6b87b8	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMapProfile>		Gui::AbstractWidgetClassRep@0	6b87a8
+6b87dc	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMissionList>		Gui::AbstractWidgetClassRep@0	6b87cc
+6b8800	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMemstickProfile>		Gui::AbstractWidgetClassRep@0	6b87f0
+6b8824	Gui::ConcreteWidgetClassRep<Gui::GuiOnlinePlayerList>		Gui::AbstractWidgetClassRep@0	6b8814
+6b8848	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineScores>		Gui::AbstractWidgetClassRep@0	6b8838
+6b886c	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSearch>		Gui::AbstractWidgetClassRep@0	6b885c
+6b8890	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineVoting>		Gui::AbstractWidgetClassRep@0	6b8880
+6b88b4	Gui::ConcreteWidgetClassRep<Gui::GuiOnlineEndGame>		Gui::AbstractWidgetClassRep@0	6b88a4
+6b88e8	cSingleton<cAdHocGameManager>	2e9f30		6b88c8
+6b88fc	cAssocArray<int, cAdHocGame>	2e9f6c		6b88d8
+6b8920	cSingleton<cAnimSoundCsv>	2eb8b4		6b8910
+6b8954	cSingleton<cBBoxMan>	2ebfbc		6b8944
+6b89c8	cBlendingStack<cBone::cIkTarget, cHash>	2ecf3c		6b8968
+6b8c34	nCamera::cParam<float, nCamera::cLimits<float>>		nCamera::cParam_Base<float, float, nCamera::cLimits<float>>@0	6b8acc
+6b8c48	nCamera::cParam_WithDiffInOut<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ>		nCamera::cParam_Base<cEulerAngle_T<COORDINATE_AXIS_Y, COORDINATE_AXIS_X, COORDINATE_AXIS_Z>, cQuaternion, nCamera::cLimits_XYZ>@0	6b8bbc
+6b8c5c	nCamera::cParam<cVector, nCamera::cLimits_XYZ>		nCamera::cParam_Base<cVector, cVector, nCamera::cLimits_XYZ>@0	6b8b44
+6b8c70	nCAS::cMotionParams			
+6b8c84	nCAS::cDestinationParams	5b5664		
+6b8c98	nCAS::cInteractParams			
+6b8d4c	cHavokProxyListenerOwner	308788		6b8cac
+6b8d60	cCharacterProxyPointMass_Owner	3087c4		6b8cc4
+6b8d74	cArray_FixedSize<cCharacterProxy::cShapeInfo, 10U>	308cd0		6b8d3c
+6b8da0	cRefCountObj<cCollisionFace>	311930	cRefCountObj_Base@0	6b8d88
+6b8de4	cSingleton<cTemplateManager>	3192f0		6b8dc4
+6b8df8	cTemplateManager	5c0790	cSingleton<cTemplateManager>@0	6b8dd4
+6b8e1c	cSingleton<cDummyMessageTarget>	31c440		6b8e0c
+6b8e68	cFluidSurfaceRenderer_Owner	3218d4		6b8e30
+6b8e7c	cArray_FixedCapacity<cSinWave4, 4U>	321908		6b8e58
+6b8ea0	cArray_FixedCapacity<<unnamed>::cTestParams, 1U>	32ebc8		6b8e90
+6b8ec4	cAssocArray<cHash, signed int>	332274		6b8eb4
+6b8f48	cEDSUMsg	5c1000	cNetMsg@0	6b8ed8
+6b8f5c	cIRMsg	5c105c	cNetMsg@0	6b8f10
+6b8f90	cAssocArray<cObjectId, char *>	337d18		6b8f70
+6b8fa4	cAssocArray<cObjectId, cSystem *>	337de0		6b8f80
+6b8fc8	Gui::ConcreteWidgetClassRep<Gui::GuiArrayWidget>		Gui::AbstractWidgetClassRep@0	6b8fb8
+6b8fec	Gui::ConcreteWidgetClassRep<Gui::GuiBitmapWidget>		Gui::AbstractWidgetClassRep@0	6b8fdc
+6b9010	Gui::ConcreteWidgetClassRep<Gui::GuiButtonWidget>		Gui::AbstractWidgetClassRep@0	6b9000
+6b9034	Gui::ConcreteWidgetClassRep<Gui::GuiCanvas>		Gui::AbstractWidgetClassRep@0	6b9024
+6b9058	Gui::ConcreteWidgetClassRep<Gui::GuiCommandConsoleWidget>		Gui::AbstractWidgetClassRep@0	6b9048
+6b907c	cAssocArray<cString, cFont *>	3408bc		6b906c
+6b90a0	Gui::ConcreteWidgetClassRep<Gui::GuiMLTextWidget>		Gui::AbstractWidgetClassRep@0	6b9090
+6b90c4	Gui::ConcreteWidgetClassRep<Gui::GuiScrollBarWidget>		Gui::AbstractWidgetClassRep@0	6b90b4
+6b90e8	Gui::ConcreteWidgetClassRep<Gui::GuiSliderWidget>		Gui::AbstractWidgetClassRep@0	6b90d8
+6b910c	Gui::ConcreteWidgetClassRep<Gui::GuiTextArrayWidget>		Gui::AbstractWidgetClassRep@0	6b90fc
+6b9130	Gui::ConcreteWidgetClassRep<Gui::GuiTextEditWidget>		Gui::AbstractWidgetClassRep@0	6b9120
+6b9154	Gui::ConcreteWidgetClassRep<Gui::GuiTextListWidget>		Gui::AbstractWidgetClassRep@0	6b9144
+6b9178	Gui::ConcreteWidgetClassRep<Gui::GuiTextWidget>		Gui::AbstractWidgetClassRep@0	6b9168
+6b9214	Gui::GuiAbstractInterface	3466ac		6b918c
+6b9228	Gui::ConcreteWidgetClassRep<Gui::GuiWidget>		Gui::AbstractWidgetClassRep@0	6b9204
+6b924c	cSingleton<cHeadset>	3493ac		6b923c
+6b9280	cSingleton<cHogList>	34cb98		6b9260
+6b9294	cHogList	5c1d2c	cSingleton<cHogList>@0	6b9270
+6b9660	cParamList::cParam<cQuatVec>	5c2dac	cParamList::cParamBase@0	6b9640
+6b9674	cCharacterActionSystem::cOwner	350c2c		6b92a8
+6b9688	cAnimStateMachine	3510a4		6b9430
+6b969c	cAnimStateMachine::cStateId	35117c		6b9420
+6b96b0	cAnimStateMachine::cUser			
+6b96c4	cUpdateScheduler::cOwner	3511b0		6b9440
+6b96d8	cCameraTrackableObj	3511e4	cSafeObj@0	
+6b96ec	cBlendingStack<float, cString4>	3512a0		6b9490
+6b9700	cAngleBlendingStack	5c2818	cBlendingStack<float, cString4>@0	6b94f0
+6b9714	cFluidPerturber	351aa8	cSafeObj@0	
+6b9728	cInteractionTracker_Entry::cOwner	35353c		6b9568
+6b973c	cInteractionTracker::cOwner	3548f4		6b9590
+6b9750	cProceduralAnimCallback			6b95d0
+6b9764	cSwimBodyTwistAnimCallback		cProceduralAnimCallback@0	6b95e0
+6b9778	cTurnOnWeaponPickupMsg	5c2ad0	cMessage@0	6b95f0
+6b978c	cArray_FixedCapacity<<unnamed>::cAnimationSliderInitValue, 27U>	36279c		6b9618
+6b97a0	cRefCountObj<cSwimBodyTwistAnimCallback>	367ff0	cRefCountObj_Base@0	6b9628
+6b97b4	nGeometricContextDetection::cTestResultReceiver	368444		6b9478
+6b97c8	nLib::nHumanIk::cHumanIkRoutine_Owner	368478		6b9550
+6b9804	cBlindedMsg	5c2de0	cMessage@0	6b97dc
+6b9828	cAnimStateMachine::cEventId	383ddc		6b9818
+6b98fc	cCollisionEdgeCollector			
+6b9910	cArray_FixedCapacity<cHumanCollisionRoutine::cIntermediateLedgeSearchInfo, 19U>	38f9e0		6b983c
+6b9924	cHumanCollisionRoutine::cIntermediateLedgeSearchInfoList	5c2f78	cArray_FixedCapacity<cHumanCollisionRoutine::cIntermediateLedgeSearchInfo, 19U>@0	6b984c
+6b9938	cHumanCollisionEventMsg	5c2ec0	cMessage@0	6b985c
+6b994c	cFoundLedgeMsg	5c2fe8	cMessage@0	6b9884
+6b9960	cLiquidMsg	5c2f1c	cNetMsg@0	6b98bc
+6b9974	<unnamed>::cHumanCollisionEdgeCollector		cCollisionEdgeCollector@0	6b98ac
+6b9a10	cGeometricContextDetector	39c414		6b9988
+6b9a24	cAssocArray<cString4, cGeometricContextDetector *>	39c5a8		6b99b0
+6b9a38	cHumanGeometricContextDetection::cIngredients::cSnapToWallDetector	5c3868	cSnapToWallDetector@0	6b99c0
+6b9a4c	cHumanGeometricContextDetection::cIngredients::cSnapToWallDetector_AllDirections	5c38c4	cSnapToWallDetector_AllDirections@0	6b99e8
+6b9ae8	cIkRoutine	39ec4c		6b9a60
+6b9afc	cArray_FixedSize<nLib::nHumanIk::cAimComponent, 2U>	39eff4		6b9a78
+6b9b10	cArray_FixedSize<nLib::nHumanIk::cHumanIkRoutine::cHumanIkMode_VariableInfo, 90U>	3a07ac		6b9a98
+6b9b24	cArray_FixedSize<cSkaAnimDataExtractor *, 2U>	3a081c		6b9ab8
+6b9b38	cArray_FixedSize<nLib::nHumanIk::cHumanIkRoutine::eMode, 6U>	39f10c		6b9ac8
+6b9b4c	cArray_FixedSize<cArray_FixedSize<nLib::nHumanIk::cHumanIkRoutine::eMode, 6U>, 90U>	39f140		6b9ad8
+6b9b60	nLib::nHumanIk::cAimComponentList	5c3ddc	cArray_FixedSize<nLib::nHumanIk::cAimComponent, 2U>@0	6b9a88
+6b9b74	nLib::nHumanIk::cHumanIkRoutine::cModeInfoList	5c3e10	cArray_FixedSize<nLib::nHumanIk::cHumanIkRoutine::cHumanIkMode_VariableInfo, 90U>@0	6b9aa8
+6b9ba8	cAssocArray<tSkaNodeName::tHash, float>	3ae788		6b9b88
+6b9bbc	cHumanInteractionEventLookup	5c4248	cAssocArray<tSkaNodeName::tHash, float>@0	6b9b98
+6b9d88	cHumanRagDoll::cConstraint_FirstJointBeyondTorso_SideLimb	5c436c	cConstraint_Angular_CircularNoTwist@0	6b9c08
+6b9d9c	cHumanRagDoll::cConstraint_FirstJointBeyondTorso_SideLimb_XZBoxConstraint	5c43c8	cConstraint_Angular_XZBoxNoTwist@0	6b9c40
+6b9db0	cHumanRagDoll::cConstraint_FirstJointBeyondTorso_CentralLimb	5c4424	cConstraint_Angular_CircularNoTwist@0	6b9c78
+6b9dc4	cHumanRagDoll::cConstraint_SecondJointBeyondTorso_SideLimb	5c4480	cConstraint_Angular_CircularNoTwist@0	6b9cb0
+6b9dd8	cHumanRagDoll::cConstraint_SecondJointBeyondTorso_SideLimb_XZBoxConstraint	5c44dc	cConstraint_Angular_XZBoxNoTwist@0	6b9ce8
+6b9dec	cHumanRagDoll::cConstraint_ThirdJointBeyondTorso_SideLimb	5c4538	cConstraint_Angular_XZBoxNoTwist@0	6b9d20
+6b9e00	cConstraint_Angular	5c45f0	cConstraint@0	6b9bd0
+6b9e14	cArray_FixedCapacity<cCollidingPointMass, 21U>	3bd30c		6b9d58
+6b9e28	cArray_FixedCapacity<eBone, 21U>	3bd37c		6b9d78
+6b9e3c	PROPERTY_TWEAKER::TypedCallbackValidator<float>		PROPERTY_TWEAKER::Validator@0	6b9d68
+6b9e70	cSingleton<cInputSys>	3c4ab8		6b9e50
+6b9e84	cInputSys	3c4af4	cSingleton<cInputSys>@0	6b9e60
+6b9ea8	cSingleton<cInterfaceManager>	3c8960		6b9e98
+6b9edc	cSingleton<cJoystick>	3cd434		6b9ebc
+6b9ef0	cJoystick	5c4ff0	cSingleton<cJoystick>@0	6b9ecc
+6b9f3c	cLightManBase	3cdca0		6b9f04
+6b9f60	cPseudoSingleton<cLightMan>	3cf1f8		6b9f50
+6b9f84	cSingleton<cCharacterManager>	3d2b00		6b9f74
+6b9fb8	cSingleton<cSklHogMan>	3d3594		6b9f98
+6b9fcc	cSklHogMan	5c502c	cSingleton<cSklHogMan>@0	6b9fa8
+6b9ff0	cSingleton<cMonster>	3d3b34		6b9fe0
+6ba034	cSingleton<cMaterialPropertiesTable>	3d85dc		6ba004
+6ba048	cAssocArray<cString, unsigned char>	3d9c84		6ba014
+6ba05c	cAssocArray<cString, int>	3d95a8		6ba024
+6ba090	cSingleton<cMediaMissing>	3dae8c		6ba070
+6ba0a4	cMediaMissing	5c57f0	cSingleton<cMediaMissing>@0	6ba080
+6ba0c8	cSingleton<cMotionManager>	3dd874		6ba0b8
+6ba0ec	cSingleton<cMoviePlayer>	3de358		6ba0dc
+6ba120	cSingleton<cNetFileTransferManager>	3e1590		6ba100
+6ba134	cLiveLinkListener	3e1510		
+6ba158	cAssocArray<unsigned int, cSystem *>	3e3144		6ba148
+6ba1cc	cSingleton<cNetAutoConnectParams>	3e4f20		6ba1bc
+6ba1e0	cAssocArray<int, ClientInfo>	3e52d8		6ba1ac
+6ba294	cParamList::cParam<unsigned int>	5c6f9c	cParamList::cParamBase@0	6ba1f4
+6ba2a8	cParamList::cParam<signed int>	5c6fd0	cParamList::cParamBase@0	6ba214
+6ba2bc	cParamList::cParam<float>	5c7004	cParamList::cParamBase@0	6ba234
+6ba2d0	cParamList::cParam<cQuaternion>	5c7038	cParamList::cParamBase@0	6ba254
+6ba2e4	cParamList::cParam<cPlane>	5c706c	cParamList::cParamBase@0	6ba274
+6ba360	cSwitchControllersMsg	5c70a0	cMessage@0	6ba2f8
+6ba374	cAssocArray<unsigned int, tNetObject *>	3efc94		6ba320
+6ba388	cAssocArray<unsigned int, cMessage *>	3efd5c		6ba330
+6ba39c	cAssocArray<unsigned int, tNetActivateTerrainObject *>	3efe24		6ba340
+6ba3b0	cAssocArray<unsigned int, unsigned int>	3efeec		6ba350
+6ba3e4	cAssocArray<int, cNetTeam *>	3f0e90		6ba3d4
+6ba3f8	cAssocArray<int, tPlayerPosition>	3f2998		6ba3c4
+6ba49c	cSingleton<cNetworkEncryption>	3f4c4c		6ba42c
+6ba4b0	cNetworkEncryptionKey	3f4e84		6ba40c
+6ba4c4	AppId21060::cNetworkEncryptionKey21060	3f4eb8	cNetworkEncryptionKey@0	6ba43c
+6ba4d8	AppId21513::cNetworkEncryptionKey21513	3f5074	cNetworkEncryptionKey@0	6ba45c
+6ba4ec	AppId21514::cNetworkEncryptionKey21514	3f5230	cNetworkEncryptionKey@0	6ba47c
+6ba510	cSingleton<cNetworkLayer>	3f5530		6ba500
+6ba554	cParticleListItem<cParticleBase>	3f9d3c		6ba524
+6ba568	cInsertList<cParticleBase>	3fa510		6ba534
+6ba57c	cInsertList<cParticleBase>::cStartNode	5c7e58	cParticleListItem<cParticleBase>@0	6ba544
+6ba5b0	cSingleton<cParticleSystem>	3fdffc		6ba590
+6ba5c4	cParticleSystem	5c7e8c	cSingleton<cParticleSystem>@0	6ba5a0
+6ba850	cPhysicsObjectOwner	400480		6ba5d8
+6ba864	cPhysicsObject	4004b4		6ba5f0
+6ba878	cPhysicsBatch	406310	cPhysicsObjectOwner@0	6ba700
+6ba88c	cPhysicsBatch::cBatchOwner	40b588		6ba6a8
+6ba8a0	cSingleton<cPhysicsManager>	40b5f4		6ba718
+6ba8b4	cPhysicsManager::cFluidManager	5ca488	nPhysics::cManager<cPhysicsFluid, cString16NSaveable<1>>@0	6ba738
+6ba8c8	cPhysicsManager::cFxManager	5ca58c	nPhysics::cManager<cPhysicsFx, cStringSaveable>@0	6ba758
+6ba8dc	cRefCountObj<cPhysicsFxSurfaceGravity>	40da34	cRefCountObj_Base@0	6ba808
+6ba8f0	cRefCountObj<cPhysicsFxBuoyancy>	40db10	cRefCountObj_Base@0	6ba820
+6ba904	cRefCountObj<cPhysicsFxDrag>	40dbec	cRefCountObj_Base@0	6ba838
+6ba918	cSingleton<cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFx>>	40dcc8		6ba7a8
+6ba92c	cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFx>	5cb2cc	cGenericFactorySimpleRefCounting<cHashSaveable, cPhysicsFx>@0,cSingleton<cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFx>>@c	6ba7b8,6ba7c8
+6ba940	cSingleton<cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFx>>	40dd04		6ba7d8
+6ba954	cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFx>	5cb894	cGenericFactorySimple<cHashSaveable, cPhysicsFx>@0,cSingleton<cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFx>>@c	6ba7e8,6ba7f8
+6ba968	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>	40dd40		6ba768
+6ba97c	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cPhysicsFxSurfaceGravity>	5cb9ac	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>@0	6ba778
+6ba990	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cPhysicsFxBuoyancy>	5cbabc	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>@0	6ba788
+6ba9a4	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cPhysicsFxDrag>	5cbbcc	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>@0	6ba798
+6ba9b8	nPhysics::cManager<cPhysicsFluid, cString16NSaveable<1>>	40d448		6ba728
+6ba9cc	nPhysics::cManager<cPhysicsFx, cStringSaveable>	40d54c		6ba748
+6ba9e0	cGenericFactory<cHashSaveable, cRefCountPtr<cPhysicsFx>, cPhysicsFx>	5cb104		
+6ba9f4	cGenericFactorySimpleRefCounting<cHashSaveable, cPhysicsFx>	5cb1e8	cGenericFactory<cHashSaveable, cRefCountPtr<cPhysicsFx>, cPhysicsFx>@0	
+6baa08	cGenericFactory<cHashSaveable, cPhysicsFx *, cPhysicsFx>	5cb6cc		
+6baa1c	cGenericFactorySimple<cHashSaveable, cPhysicsFx>	5cb7b0	cGenericFactory<cHashSaveable, cPhysicsFx *, cPhysicsFx>@0	
+6baa40	cArray_FixedCapacity<cSafePtr<cPhysicsFluidPiece>, 10U>	410524		6baa30
+6baba4	cArray_FixedCapacity<cSafePtr<cFluidPerturber>, 15U>	411098		6baad4
+6babb8	cRefCountObj<nPhysicsFxDefs::cMyPhysicsFluidWater>	411d78	cRefCountObj_Base@0	6bab74
+6babcc	cRefCountObj<nPhysicsFxDefs::cMyPhysicsFluidAir>	411e54	cRefCountObj_Base@0	6bab8c
+6babe0	cSingleton<cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFluid>>	411f30		6bab14
+6babf4	cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFluid>	5ce53c	cGenericFactorySimple<cHashSaveable, cPhysicsFluid>@0,cSingleton<cGenericFactorySimple_Singleton<cHashSaveable, cPhysicsFluid>>@c	6bab24,6bab34
+6bac08	cSingleton<cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFluid>>	411f6c		6bab44
+6bac1c	cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFluid>	5ceb04	cGenericFactorySimpleRefCounting<cHashSaveable, cPhysicsFluid>@0,cSingleton<cGenericFactorySimpleRefCounting_Singleton<cHashSaveable, cPhysicsFluid>>@c	6bab54,6bab64
+6bac30	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFluid>	411fa8		6baae4
+6bac44	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFluid, nPhysicsFxDefs::cMyPhysicsFluidWater>	5cec1c	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFluid>@0	6baaf4
+6bac58	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFluid, nPhysicsFxDefs::cMyPhysicsFluidAir>	5ced2c	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFluid>@0	6bab04
+6bac6c	nPhysicsFxDefs::cMyPhysicsFluidAir	5cdd84	cPhysicsFluidMultiPiece@0	6baa54
+6bac80	cGenericFactory<cHashSaveable, cPhysicsFluid *, cPhysicsFluid>	5ce374		
+6bac94	cGenericFactorySimple<cHashSaveable, cPhysicsFluid>	5ce458	cGenericFactory<cHashSaveable, cPhysicsFluid *, cPhysicsFluid>@0	
+6baca8	cGenericFactory<cHashSaveable, cRefCountPtr<cPhysicsFluid>, cPhysicsFluid>	5ce93c		
+6bacbc	cGenericFactorySimpleRefCounting<cHashSaveable, cPhysicsFluid>	5cea20	cGenericFactory<cHashSaveable, cRefCountPtr<cPhysicsFluid>, cPhysicsFluid>@0	
+6bad10	cSingleton<PROPERTY_TWEAKER::PropertyManager>	413550		6bacd0
+6bad24	PROPERTY_TWEAKER::AbstractField			6bace0
+6bad38	PROPERTY_TWEAKER::Field<__typeof__(float)>		PROPERTY_TWEAKER::AbstractField@0	6bacf8
+6bad7c	cSingleton<cProjTexMan>	41be3c		6bad4c
+6bad90	cProjTexMan	5cef34	cProjTexManBase@0,cSingleton<cProjTexMan>@2ec0	6bad5c,6bad6c
+6bada4	cProjTexManBase	41909c		
+6bb290	cSplinedMotion_Scalar0To1	5cefbc	cSplinedMotion<float>@0	6badb8
+6bb2a4	cSkaExportImportArray<cString4>	41cca8	cArray<cString4>@0	6bae18
+6bb2b8	cSingleton<cSkaAnimDataBank>	41d670		6bae40
+6bb2cc	cAssocArray<const tSkaNodeName::tHash, cSkaAnimDataHandle>	41d6ac		6bae60
+6bb2e0	cSkaAnimDataBank	41d9e8	cSingleton<cSkaAnimDataBank>@0	6bae50
+6bb2f4	cAssocArray<tSkaNodeName::tHash, int>	422230		6baee0
+6bb308	cSkaExportImportAssocArray<tSkaNodeName::tHash, int>	4222f8	cAssocArray<tSkaNodeName::tHash, int>@0	6baef0
+6bb31c	cSkaExportImportArray<tSkaNodePointer>	42245c	cArray<tSkaNodePointer>@0	6baeb8
+6bb330	cAssocArray<tSkaAnimationBlendName, cSkaAnimationBlend *>	422504		6bae70
+6bb344	cSkaExportImportAssocArray<tSkaAnimationBlendName, cSkaAnimationBlend *>	4225cc	cAssocArray<tSkaAnimationBlendName, cSkaAnimationBlend *>@0	6bae80
+6bb358	cSingleton<cSkaAnimationSet_LookupTable>	4232d0		6baf28
+6bb36c	cAssocArray<cString, cSkaAnimationSet *>	42330c		6baf38
+6bb380	cSkaExportImportAssocArray<cString, cSkaAnimationSet *>	4233d4	cAssocArray<cString, cSkaAnimationSet *>@0	6baf48
+6bb394	cAssocArraySimple<signed int, cSkaSliderValue, cArray>	429260		6bb1d8
+6bb3a8	cAssocArraySimple_cArray<signed int, cSkaSliderValue>	5d23d8	cAssocArraySimple<signed int, cSkaSliderValue, cArray>@0	6bb1e8
+6bb3bc	cSkaSliderValueList_Local	5d24e8	cAssocArraySimple_cArray<signed int, cSkaSliderValue>@0	6bb1f8
+6bb3d0	cSkaAnimAnchor_TreeNode::cOwner	42bcc0		6baf80
+6bb3e4	cArray_FixedSize<cVector, 4U>	42cc9c		6bb238
+6bb3f8	cSkaExportImportArray<cSkaBlendSequenceItem>	42eae0	cArray<cSkaBlendSequenceItem>@0	6baf98
+6bb40c	cSkaExportImportArray<cSkaTransBLEND>	42f468	cArray<cSkaTransBLEND>@0	6bafc0
+6bb420	cSkaExportImportArray<cSkaSwitchItem>	42f744	cArray<cSkaSwitchItem>@0	6bafe8
+6bb434	cSkaAnimEventMessage	4302d4	cMessage@0	6bb010
+6bb448	cSkaRequestStream_Layer::cOwner	433ce0		6bb038
+6bb45c	cSkaRequestStream_LayerBlendingStack_cOwner	433d1c		6bb068
+6bb470	cBlendingStack<cSkaRequestStream_Layer *, int>	433da0		6bb0b8
+6bb484	cSkaRequestStream_cOwner	4357cc		6bb118
+6bb498	cSkaParams_cOwner	4369d0		6bb160
+6bb4ac	cArray_FixedCapacity<float, 4U>	436c28		6bb1b8
+6bb4c0	cArray_FixedCapacity<cSkaSystem_Request *, 1U>	436c5c		6bb1c8
+6bb4d4	cSkaAnimDataExtractor_Base	427fb0		6bb208
+6bb4e8	cSkaAnimDataExtractor	5d49fc	cSkaAnimDataExtractor_Base@0	6bb218
+6bb4fc	cRefCountObj<cSkaAnimDataFile>	439c8c	cRefCountObj_Base@0	6bb248
+6bb510	cMySkaAnimDataExtractor	5d1b08	cSkaAnimDataExtractor_Base@0	6bb228
+6bb524	cRefCountObj<cSkaAnimAnchor>	439d68	cRefCountObj_Base@0	6bb260
+6bb538	cRefCountObj<cQuatVec>	439e44	cRefCountObj_Base@0	6bb278
+6bb54c	cArrayBase<cString4, false, cArray<cString4>>	41cc0c		
+6bb560	cArray<cString4>	5cf018	cArrayBase<cString4, false, cArray<cString4>>@0	
+6bb574	cArrayBase<tSkaNodePointer, false, cArray<tSkaNodePointer>>	4223c0		
+6bb588	cArray<tSkaNodePointer>	5cff74	cArrayBase<tSkaNodePointer, false, cArray<tSkaNodePointer>>@0	
+6bb59c	cArrayBase<cSkaBlendSequenceItem, false, cArray<cSkaBlendSequenceItem>>	42ea44		
+6bb5b0	cArray<cSkaBlendSequenceItem>	5d2a00	cArrayBase<cSkaBlendSequenceItem, false, cArray<cSkaBlendSequenceItem>>@0	
+6bb5c4	cArrayBase<cSkaTransBLEND, false, cArray<cSkaTransBLEND>>	42f340		
+6bb5d8	cArray<cSkaTransBLEND>	5d30b0	cArrayBase<cSkaTransBLEND, false, cArray<cSkaTransBLEND>>@0	
+6bb5ec	cArrayBase<cSkaSwitchItem, false, cArray<cSkaSwitchItem>>	42f698		
+6bb600	cArray<cSkaSwitchItem>	5d3a7c	cArrayBase<cSkaSwitchItem, false, cArray<cSkaSwitchItem>>@0	
+6bb614	cSkaRequestStream_Base			
+6bb6c8	cSingleton<cSkeletonDataBank>	43dc14		6bb628
+6bb6dc	cSkeletonDataBank	43debc	cSingleton<cSkeletonDataBank>@0	6bb638
+6bb6f0	cSkaSystem_cOwner	43e2d8		6bb648
+6bb704	cRefCountObj<char>	442cc8	cRefCountObj_Base@0	6bb6b0
+6bb738	cSingleton<cSkinModelCache>	445984		6bb718
+6bb74c	cSkinModelCache	5d5cb0	cSingleton<cSkinModelCache>@0	6bb728
+6bb760	cSkeleton::cSkeletonOwner			
+6bb794	cSkyPart	446e3c		6bb774
+6bb7b8	cAssocArray<int, cScriptVars *>	44e24c		6bb7a8
+6bb7ec	cSingleton<cTextSystem>	452834		6bb7cc
+6bb800	cTextSystem	5d5d94	cSingleton<cTextSystem>@0	6bb7dc
+6bb834	cSingleton<cTimer>	453cd4		6bb814
+6bb848	cTimer	5d5f40	cSingleton<cTimer>@0	6bb824
+6bb86c	cSingleton<cUiFrameMan>	455288		6bb85c
+6bb890	cAssocArray<cString8, cUpdateScheduler::cGroup>	456b8c		6bb880
+6bb8b4	cSingleton<cVBlankThreadHandler>	456c60		6bb8a4
+6bb8e8	cSingleton<cVolatileMemMan>	457e44		6bb8c8
+6bb8fc	cVolatileMemMan	5d6480	cSingleton<cVolatileMemMan>@0	6bb8d8
+6bb930	cSingleton<cWeatherFXMgr>	458a0c		6bb910
+6bb944	cWeatherFXMgr	5d64bc	cSingleton<cWeatherFXMgr>@0	6bb920
+6bba08	cScreenFilter	45df44	Magma::cRNode@0	6bb958
+6bba1c	cDepthOfFieldFilter	5d6ac4	cScreenFilter@0	6bb9b0
+6bba30	nCrypt::cNonCopyable	463260		
+6bba54	cBloodVertexList	466be4		6bba44
+6bba78	cOctInsertionHeuristicProbe			6bba68
+6bbbac	cCurrent	46a8ec	cPhysicsFxCurrent@0	6bba8c
+6bbbc0	cRefCountObj<cCurrent_Tube>	46aa4c	cRefCountObj_Base@0	6bbb7c
+6bbbd4	cRefCountObj<cCurrent_Sphere>	46ab28	cRefCountObj_Base@0	6bbb94
+6bbbf8	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cCurrent_Sphere>	5d75e0	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>@0	6bbbe8
+6bbc2c	cParamList::cParam<cBlockingFace>	5d8a4c	cParamList::cParamBase@0	6bbc0c
+6bbc70	cCharacterActionSystem::cEventHandlerMaster	474c20		6bbc40
+6bbc84	nHumanActionSystem::cDefault	5d8d3c	cCharacterActionSystem::cEventHandlerMaster@0	6bbc58
+6bbca8	nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cCurrent_Tube>	5d9da0	nGenericFactory::cAutoRegistration_Base<cHashSaveable, cPhysicsFx>@0	6bbc98
+6bbcd4	std::bad_alloc	5d9eb0	std::exception@0	65ed64,6bbcbc
+6bbd08	cSingleton<cLobbyDataCache>	4c7110		6bbcf8
+6bbd1c	cAssocArray<int, nLobbyEvent::Game *>	4c7d18		6bbce8
+6bbd48	cGameInfo	4e1744	swGameInfo@0	6bbd30
+6bbdb4	swtMemory	4ea37c		6bbd5c
+6bbdc8	cSingleton<LobbyEngine>	4ea6c0		6bbda4
+6bbe64	SVTagWithColors	571854	SVTag@0	6bbddc
+6bbee0	IURISchemeProvider::IRequestListener	57add0		6bbe78
+6bbf14	ScoreFormatBase	5926e0		6bbef4
+6bbf38	RTCommAddr	5961f8		6bbf28
+6bbf74	IWorkerThreadMgr	597a58		6bbf4c
