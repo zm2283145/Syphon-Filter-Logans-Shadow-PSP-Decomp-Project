@@ -52,10 +52,14 @@ cHogFile   0x1CC bytes: name at +0, mode at +0x1A0,
            "do not close" flag at +0x1C8
 ```
 
-## `cHogList::Get` almost matches
+## `cHogList::Get` does not match yet
 
-An ordinary loop with a small iterator class gives the original code, except
-for the size of the stack frame: 0x10 bytes instead of 0x50.
+**Correction:** an earlier version of this page said that only the size of the
+stack frame differed. That was wrong. The comparison had printed only the first
+difference.
+
+This loop, with a small iterator class, compiles to the same number of bytes
+(0x88), and has the same tests in the same order:
 
 ```
 for (Iter<cHogFile> it = files.begin(); it; ++it) {
@@ -67,19 +71,23 @@ for (Iter<cHogFile> it = files.begin(); it; ++it) {
 return 0;
 ```
 
-The iterator holds one node pointer. It has a copy constructor, an
-`operator bool` that tests the node, and a `++` that only moves on if there is
-a node.
+It differs from the original in three ways:
 
-The original reserves 0x40 bytes that it never uses, so more iterator copies
-were probably inlined than this version has. With `it++` the frame is 0x20
-bytes. Extra fields in the iterator made it at most 0x30 while the rest still
-matched. TOS has a constant iterator, a normal iterator and a base list
-iterator that convert into each other, which is a likely source of the
-remaining copies.
+- The original keeps the current node in `$s2`. This version keeps it on the
+  stack and reloads it.
+- The branches after the name comparison are arranged differently.
+- The original reserves 0x40 bytes of stack that it never uses.
+
+The unused stack suggests that iterator objects were copied and then removed by
+the compiler. Three such sizes are known, because saved registers start right
+above the local variables: 0x40 in `Get`, 0x58 in `Close` and 0x78 in
+`CloseAll`.
+
+About 80 iterator designs were compiled, varying the copy constructor, the loop
+test (`operator bool` or a comparison with `end()`), `++it` or `it++`, and up to
+three levels of base classes. None gives the original code.
 
 This matters beyond one function: many engine files name `linklist.hh`.
-Function `0x2F3784` is not counted as matched.
 
 ## Using it for other files
 

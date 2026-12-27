@@ -58,8 +58,8 @@ python3 tools/progress.py --verify
 3. Rebuild whole source files. `config/ls/objects.tsv` lists the functions of
    each original object. Functions that only match together with their callers
    need this.
-4. Find out how the engine's list iterators were written. `cHogList::Get` is
-   one frame size away from matching: [tos-comparison.md](tos-comparison.md).
+4. Find out how the engine's list iterators were written. What was tried
+   on `cHogList::Get` is in [tos-comparison.md](tos-comparison.md).
 5. Support constants and strings that the compiler places in its own data
    section.
 6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,100 of
