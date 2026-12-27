@@ -1,0 +1,1242 @@
+start	end	unit	categories	evidence
+000000	002d9c	SFGame/Searchlight.cpp	game,world	file name
+002d9c	0030dc	SFGame/unnamed/cActivateBodyTossMsg	game,unclassified	class name
+0030dc	004128	SFGame/unnamed/cActor	actors,game	class name
+004128	0050f8	SFGame/actor.cc	actors,game	file name
+0050f8	005960	SFGame/AgentProfile.cc	actors,game	neighbours
+005960	00695c	SFGame/AgentProfile.cc	actors,game	file name
+00695c	0072c8	SFGame/AgentProfile.cc~ai.cc	actors,game	neighbours
+0072c8	00c720	SFGame/ai.cc	actors,game	file name
+00c720	00d590	SFGame/ai.cc	actors,game	neighbours
+00d590	00f98c	SFGame/unnamed/cAreaEffect	game,weapons	class name
+00f98c	0114e4	SFGame/areaEffect.cc	game,weapons	file name
+0114e4	019d24	SFGame/backpack.cc	game,weapons	file name
+019d24	019f20	SFGame/unnamed/cBeamMsg	game,weapons	class name
+019f20	01b1e0	SFGame/unnamed/cSingleton_cBlastMgr	game,weapons	class name
+01b1e0	01dc04	SFGame/unnamed/cBullet	game,weapons	class name
+01dc04	022d6c	SFGame/bullet.cc	game,weapons	file name
+022d6c	028d1c	SFGame/callouts.cc	game,ui	file name
+028d1c	02bbb4	SFGame/camMgrGame.cc	camera,game	file name
+02bbb4	02c850	SFGame/carryBomb.cc	game,weapons	file name
+02c850	02d32c	SFGame/Checkpoint.cc	game,mission	file name
+02d32c	02e144	SFGame/cinemaCamera.cc	game,mission	file name
+02e144	031af0	SFGame/cinematicSystem.cc	game,mission	file name
+031af0	0342b4	SFGame/unnamed/cDamageObj	game,weapons	class name
+0342b4	039d98	SFGame/Darts.cc	game,weapons	file name
+039d98	03cab8	SFGame/decals.cc	game,graphics	file name
+03cab8	03cff8	SFGame/unnamed/cSingleton_cDialogBox	game,ui	class name
+03cff8	03d02c	SFGame/unnamed/object_022	game,unclassified	position
+03d02c	03de18	SFGame/DU_Container.cc	game,mission	file name
+03de18	03e7d0	SFGame/unnamed/cEdgeBoxGOBJ	game,world	class name
+03e7d0	0429f0	SFGame/Elevator.cc	game,world	file name
+0429f0	042fac	SFGame/unnamed/cElevatorQueueMsg	game,world	class name
+042fac	04575c	SFGame/unnamed/cEnvSettings	game,graphics	class name
+04575c	047764	SFGame/escalator.cc	game,world	file name
+047764	0493e0	SFGame/unnamed/cFireObj	game,graphics	class name
+0493e0	04a468	SFGame/unnamed/cFireEffectTriggerObj	game,graphics	class name
+04a468	04d30c	SFGame/flashlight.cc	game,weapons	file name
+04d30c	04d8d4	SFGame/GadgetMgr.cc	game,weapons	neighbours
+04d8d4	04da6c	SFGame/GadgetMgr.cc	game,weapons	file name
+04da6c	04df1c	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,unclassified	neighbours
+04df1c	04df90	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,ui	neighbours
+04df90	04dfc4	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,unclassified	neighbours
+04dfc4	04dfcc	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,ui	neighbours
+04dfcc	04e04c	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,unclassified	neighbours
+04e04c	04e460	SFGame/GadgetMgr.cc~gadgetSelect.cc	game,ui	neighbours
+04e460	04e808	SFGame/gadgetSelect.cc	game,ui	file name
+04e808	04e81c	SFGame/gadgetSelect.cc	game,ui	neighbours
+04e81c	0576e0	SFGame/game.cc	game,system	file name
+0576e0	0579f8	SFGame/unnamed/nMSGGAME.cStartLevelMsg	game,unclassified	class name
+0579f8	05b9d8	SFGame/unnamed/cGameCamera	camera,game	class name
+05b9d8	05c734	SFGame/unnamed/Gui.GuiFrontendCanvas	game,ui	class name
+05c734	05eea8	SFGame/GameDataGraph.cc	game,resources	file name
+05eea8	063b38	SFGame/gameFrontEnd.cc	game,system	file name
+063b38	06d670	SFGame/GameGOBJ.cc	game,world	file name
+06d670	06f3d0	SFGame/gameGobjController.cc	game,world	file name
+06f3d0	071508	SFGame/unnamed/cGameLight	game,graphics	class name
+071508	0718bc	SFGame/unnamed/cGameModeGOBJ	game,unclassified	class name
+0718bc	0725fc	SFGame/GamePlayJournal.cc	game,mission	neighbours
+0725fc	07287c	SFGame/GamePlayJournal.cc	game,graphics	neighbours
+07287c	0728b0	SFGame/GamePlayJournal.cc	game,mission	neighbours
+0728b0	072a70	SFGame/GamePlayJournal.cc	game,graphics	neighbours
+072a70	074f48	SFGame/GamePlayJournal.cc	game,mission	neighbours
+074f48	075460	SFGame/GamePlayJournal.cc	game,mission	file name
+075460	076050	SFGame/GamePlayJournal.cc~GamePlayManager.cc	game,mission	neighbours
+076050	076084	SFGame/GamePlayJournal.cc~GamePlayManager.cc	game,system	neighbours
+076084	076190	SFGame/GamePlayJournal.cc~GamePlayManager.cc	game,mission	neighbours
+076190	0763cc	SFGame/GamePlayManager.cc	game,mission	file name
+0763cc	07966c	SFGame/GamePlayManager.cc	game,mission	neighbours
+07966c	079cb0	SFGame/GamePlayManagerSinglePlayer.cc	game,mission	file name
+079cb0	07e530	SFGame/unnamed/cGamePlayMode	game,mission	class name
+07e530	07fa38	SFGame/unnamed/cGameSky	game,graphics	class name
+07fa38	086c4c	SFGame/gameSound.cc	audio,game	file name
+086c4c	08b424	SFGame/Generator.cc	game,mission	file name
+08b424	08f28c	SFGame/grenade.cc	game,weapons	file name
+08f28c	08fb38	SFGame/unnamed/Gui.GuiBonusAudio	game,ui	class name
+08fb38	09047c	SFGame/unnamed/Gui.GuiBonusMovies	game,ui	class name
+09047c	090d04	SFGame/unnamed/Gui.GuiBonusPopup	game,ui	class name
+090d04	092124	SFGame/GuiCareerRating.cc	game,ui	file name
+092124	092258	SFGame/unnamed/Gui.GuiCharacterDisplay	game,ui	class name
+092258	0925ac	SFGame/unnamed/Gui.GuiCompletedMission	game,ui	class name
+0925ac	092f5c	SFGame/unnamed/Gui.GuiConceptArt	game,ui	class name
+092f5c	094e48	SFGame/unnamed/Gui.GuiControlSelect	game,ui	class name
+094e48	096610	SFGame/GuiDudeDisplay.cc	game,ui	file name
+096610	097148	SFGame/unnamed/Gui.GuiEpisodeSelect	game,ui	class name
+097148	09bef8	SFGame/GuiEquipmentModify.cc	game,ui	file name
+09bef8	09c9b4	SFGame/unnamed/Gui.GuiGameManual	game,ui	class name
+09c9b4	09eda8	SFGame/unnamed/Gui.GuiGameOptions	game,ui	class name
+09eda8	09f44c	SFGame/unnamed/Gui.GuiGameProfileMenu	game,ui	class name
+09f44c	0a2e60	SFGame/GuiGameScreen.cc	game,ui	file name
+0a2e60	0a4f0c	SFGame/GuiItemSelect.cc	game,ui	file name
+0a4f0c	0a9030	SFGame/GuiKeyboard.cc	game,ui	file name
+0a9030	0aab90	SFGame/GuiKeypad.cc	game,ui	file name
+0aab90	0aafa8	SFGame/unnamed/Gui.GuiLanguageSelect	game,ui	class name
+0aafa8	0ab89c	SFGame/unnamed/Gui.GuiLoadingScreen	game,ui	class name
+0ab89c	0ac4a0	SFGame/unnamed/Gui.GuiLockedFiles	game,ui	class name
+0ac4a0	0acf04	SFGame/unnamed/Gui.GuiMainMenu	game,ui	class name
+0acf04	0ae378	SFGame/GuiCredits.cc	game,ui	file name
+0ae378	0aedd0	SFGame/unnamed/Gui.GuiMessageBox	game,ui	class name
+0aedd0	0b076c	SFGame/unnamed/Gui.GuiMissionChapterSelect	game,ui	class name
+0b076c	0b0d00	SFGame/unnamed/Gui.GuiMissionDifficulty	game,ui	class name
+0b0d00	0b1ef8	SFGame/unnamed/Gui.GuiMissionRating	game,ui	class name
+0b1ef8	0b3204	SFGame/unnamed/Gui.GuiMissionSelect	game,ui	class name
+0b3204	0b3358	SFGame/unnamed/Gui.GuiMissionSplash	game,ui	class name
+0b3358	0b45d8	SFGame/unnamed/Gui.GuiObjectives	game,ui	class name
+0b45d8	0b4ae4	SFGame/unnamed/Gui.GuiPatchCertificate	game,ui	class name
+0b4ae4	0b7bd4	SFGame/GuiPattern.cc	game,ui	file name
+0b7bd4	0b8768	SFGame/unnamed/Gui.GuiPlaySelect	game,ui	class name
+0b8768	0b8ed4	SFGame/unnamed/Gui.GuiQuickChat	game,ui	class name
+0b8ed4	0b948c	SFGame/unnamed/Gui.GuiRedHealth	game,ui	class name
+0b948c	0bc154	SFGame/GuiScoresEquip.cc	game,ui	file name
+0bc154	0bef44	SFGame/unnamed/Gui.GuiStartMenu	game,ui	class name
+0bef44	0bf1d8	SFGame/unnamed/Gui.GuiStorySplash	game,ui	class name
+0bf1d8	0c0858	SFGame/GuiSubTitleDisplay.cc	game,ui	file name
+0c0858	0c0e58	SFGame/GuiSubTitleDisplay.cc~GuiTable.cc	game,ui	neighbours
+0c0e58	0c0eb0	SFGame/GuiTable.cc	game,ui	file name
+0c0eb0	0c1188	SFGame/GuiTable.cc	game,ui	neighbours
+0c1188	0c1e08	SFGame/unnamed/Gui.GuiTrainingSelect	game,ui	class name
+0c1e08	0c1f88	SFGame/unnamed/Gui.GuiTrainingSplash	game,ui	class name
+0c1f88	0c32cc	SFGame/unnamed/Gui.GuiWeaponDisplay	game,ui	class name
+0c32cc	0c3d44	SFGame/unnamed/cHavokCollisionListener	game,physics	class name
+0c3d44	0c6270	SFGame/heavyObject.cc	game,physics	file name
+0c6270	0cbe40	SFGame/hotbox.cc	actors,game	file name
+0cbe40	0d88b0	SFGame/hud.cc	game,ui	file name
+0d88b0	0dbc5c	SFGame/unnamed/cRADAR_GOBJ	game,ui	class name
+0dbc5c	0dc100	SFGame/unnamed/cHudWeapon	game,ui	class name
+0dc100	0e001c	SFGame/hudTargets.cc	game,ui	file name
+0e001c	0ffaf4	SFGame/human.cc	actors,game	file name
+0ffaf4	100da8	SFGame/unnamed/nProjectSpecific.cHumanCollisionRoutine	actors,game	class name
+100da8	1097d4	SFGame/humanCombat.cc	actors,game	file name
+1097d4	114b24	SFGame/humanGadgets.cc	actors,game	file name
+114b24	124244	SFGame/humanMelee.cc	actors,game	file name
+124244	125aec	SFGame/humanMines.cc	actors,game	file name
+125aec	12aa6c	SFGame/unnamed/Human	actors,game	class name
+12aa6c	12b988	SFGame/IniUtil.cc	game,resources	file name
+12b988	12c77c	SFGame/unnamed/cInputMapLoadMsg	game,input	class name
+12c77c	12dd64	SFGame/InteractManager.cc	actors,game	file name
+12dd64	12eca0	SFGame/inventory.cc	game,weapons	file name
+12eca0	130840	SFGame/itemSelect.cc	game,ui	file name
+130840	130ca0	SFGame/lineBase.cc	game,graphics	file name
+130ca0	1316b8	SFGame/lineBase.cc~Loader.cc	game,graphics	neighbours
+1316b8	131f98	SFGame/lineBase.cc~Loader.cc	game,unclassified	neighbours
+131f98	131fd4	SFGame/lineBase.cc~Loader.cc	game,resources	neighbours
+131fd4	1320d4	SFGame/lineBase.cc~Loader.cc	game,unclassified	neighbours
+1320d4	132690	SFGame/lineBase.cc~Loader.cc	game,resources	neighbours
+132690	132cd4	SFGame/lineBase.cc~Loader.cc	game,unclassified	neighbours
+132cd4	139f2c	SFGame/Loader.cc	game,resources	file name
+139f2c	139f84	SFGame/Loader.cc	game,resources	neighbours
+139f84	13b344	SFGame/machine.cc	game,world	file name
+13b344	13cac8	SFGame/unnamed/cMachineState	game,world	class name
+13cac8	13ce5c	SFGame/unnamed/object_116	game,unclassified	position
+13ce5c	13d1a8	SFGame/unnamed/cSingleton_cMaterialManager	game,graphics	class name
+13d1a8	13d458	SFGame/MaterialTemplate.cc	game,graphics	file name
+13d458	13d8a8	SFGame/meleeData.cc	game,weapons	file name
+13d8a8	13db40	SFGame/unnamed/cMeleeContextMsg	game,weapons	class name
+13db40	13dc9c	SFGame/miniMap.cc	game,ui	neighbours
+13dc9c	13ddb8	SFGame/miniMap.cc	game,ui	file name
+13ddb8	13f400	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+13f400	13f43c	SFGame/miniMap.cc~NIEvent.cc	game,mission	neighbours
+13f43c	13f450	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+13f450	13f500	SFGame/miniMap.cc~NIEvent.cc	game,mission	neighbours
+13f500	13f594	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+13f594	13f6d0	SFGame/miniMap.cc~NIEvent.cc	game,mission	neighbours
+13f6d0	13f854	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+13f854	13f924	SFGame/miniMap.cc~NIEvent.cc	game,mission	neighbours
+13f924	13f930	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+13f930	13f950	SFGame/miniMap.cc~NIEvent.cc	game,mission	neighbours
+13f950	1400bc	SFGame/miniMap.cc~NIEvent.cc	game,unclassified	neighbours
+1400bc	14dd48	SFGame/NIEvent.cc	game,mission	file name
+14dd48	14e5d4	SFGame/NIEvent.cc	game,mission	neighbours
+14e5d4	15172c	SFGame/NIFXKeys.cc	game,mission	file name
+15172c	152fc8	SFGame/unnamed/cNode	game,mission	class name
+152fc8	16ba44	SFGame/npc.cc	actors,game	file name
+16ba44	16cee0	SFGame/NpcGoal.cc	actors,game	file name
+16cee0	16cfe8	SFGame/NpcGroup.cc	actors,game	neighbours
+16cfe8	16ea84	SFGame/NpcGroup.cc	actors,game	file name
+16ea84	170158	SFGame/NpcGroup.cc~NpcInteraction.cc	actors,game	neighbours
+170158	1720cc	SFGame/NpcInteraction.cc	actors,game	file name
+1720cc	172e44	SFGame/NpcInteraction.cc	actors,game	neighbours
+172e44	172f7c	SFGame/NpcQuip.cc	actors,game	neighbours
+172f7c	174af4	SFGame/NpcQuip.cc	actors,game	file name
+174af4	17cf1c	SFGame/NpcQuip.cc~npcScript.cc	actors,game	neighbours
+17cf1c	17d458	SFGame/npcScript.cc	actors,game	file name
+17d458	17eba0	SFGame/npcScript.cc	actors,game	neighbours
+17eba0	192278	SFGame/NpcState.cc	actors,game	file name
+192278	192a3c	SFGame/npcTemplate.cc	actors,game	file name
+192a3c	195e4c	SFGame/Objective.cc	game,mission	file name
+195e4c	19f9f4	SFGame/path.cc	actors,game	file name
+19f9f4	1a00f8	SFGame/PGOBJ.cc	actors,game	neighbours
+1a00f8	1a028c	SFGame/PGOBJ.cc	actors,game	file name
+1a028c	1a34a4	SFGame/PGOBJ.cc~player.cc	actors,game	neighbours
+1a34a4	1a52f0	SFGame/player.cc	actors,game	file name
+1a52f0	1a6fc8	SFGame/player.cc	actors,game	neighbours
+1a6fc8	1aac6c	SFGame/unnamed/cPlayerCamera	actors,game	class name
+1aac6c	1cce4c	SFGame/unnamed/cPlayerController	actors,game	class name
+1cce4c	1ceca8	SFGame/PlayerController.cc	actors,game	file name
+1ceca8	1e0194	SFGame/playerControls.cc	actors,game	file name
+1e0194	1e1378	SFGame/unnamed/cPlayerControlsBaseListener	actors,game	class name
+1e1378	1ee028	SFGame/unnamed/cPlayerSinglePlayer	actors,game	class name
+1ee028	1efff8	SFGame/population.cc	actors,game	file name
+1efff8	1f0148	SFGame/unnamed/cSingleton_cMemCard	game,resources	class name
+1f0148	1f6a40	SFGame/SaveData.cc	game,resources	file name
+1f6a40	1f6f54	SFGame/unnamed/cSingleton_cSceneManager	game,system	class name
+1f6f54	1f7e00	SFGame/unnamed/cScriptMineMsg	game,mission	class name
+1f7e00	1f8250	SFGame/unnamed/ScriptPriv.cNodeList	game,mission	class name
+1f8250	1fbab4	SFGame/scriptUtils.cc	game,mission	file name
+1fbab4	2007cc	SFGame/SKATgame.cc	audio,game	file name
+2007cc	201f78	SFGame/SKATlevel.cc	audio,game	file name
+201f78	204b0c	SFGame/SKATmusic.cc	audio,game	file name
+204b0c	204b98	SFGame/SKATmusic.cc~SKATnpc.cc	audio,game	neighbours
+204b98	205778	SFGame/SKATnpc.cc	audio,game	file name
+205778	205898	SFGame/SKATnpc.cc~SKATcinematic.cc	audio,game	neighbours
+205898	2075c0	SFGame/SKATcinematic.cc	audio,game	file name
+2075c0	2078a4	SFGame/SKATcinematic.cc	game,graphics	neighbours
+2078a4	2078ec	SFGame/SKATcinematic.cc	audio,game	neighbours
+2078ec	207934	SFGame/SKATcinematic.cc	game,graphics	neighbours
+207934	2079c0	SFGame/SKATcinematic.cc	audio,game	neighbours
+2079c0	2079e0	SFGame/SKATcinematic.cc	actors,game	neighbours
+2079e0	20c670	SFGame/unnamed/cSnapToWallListener	actors,game	class name
+20c670	2101f8	SFGame/SpecFxDefs.cc	game,graphics	file name
+2101f8	2129a0	SFGame/SpectatorCamera.cc	camera,game	file name
+2129a0	2129fc	SFGame/StickyGrenade.cc	game,unclassified	neighbours
+2129fc	212e94	SFGame/StickyGrenade.cc	game,unclassified	file name
+212e94	212ee8	SFGame/StickyGrenade.cc~tank.cc	game,unclassified	neighbours
+212ee8	212f50	SFGame/StickyGrenade.cc~tank.cc	game,world	neighbours
+212f50	212f8c	SFGame/StickyGrenade.cc~tank.cc	game,unclassified	neighbours
+212f8c	213078	SFGame/StickyGrenade.cc~tank.cc	game,world	neighbours
+213078	213148	SFGame/StickyGrenade.cc~tank.cc	game,unclassified	neighbours
+213148	2138a0	SFGame/tank.cc	game,world	file name
+2138a0	2139d4	SFGame/tank.cc	game,world	neighbours
+2139d4	213a30	SFGame/tank.cc	game,online_play	neighbours
+213a30	213b58	SFGame/tank.cc	game,world	neighbours
+213b58	213c28	SFGame/tank.cc	game,online_play	neighbours
+213c28	213f98	SFGame/tank.cc	game,world	neighbours
+213f98	21868c	SFGame/targetManager.cc	game,weapons	file name
+21868c	218dbc	SFGame/taser.cc	game,weapons	neighbours
+218dbc	21d930	SFGame/taser.cc	game,weapons	file name
+21d930	21d9e4	SFGame/taser.cc~team.cc	game,unclassified	neighbours
+21d9e4	21da20	SFGame/taser.cc~team.cc	actors,game	neighbours
+21da20	21dc74	SFGame/team.cc	actors,game	file name
+21dc74	21e564	SFGame/team.cc	actors,game	neighbours
+21e564	21f5ec	SFGame/TrailMan.cc	game,graphics	neighbours
+21f5ec	2214f4	SFGame/TrailMan.cc	game,graphics	file name
+2214f4	221508	SFGame/TrailMan.cc~tremor.cc	game,graphics	neighbours
+221508	221c4c	SFGame/tremor.cc	game,graphics	file name
+221c4c	222370	SFGame/tremor.cc~turret.cc	game,unclassified	neighbours
+222370	22a850	SFGame/turret.cc	game,weapons	file name
+22a850	22af18	SFGame/turretData.cc	game,weapons	file name
+22af18	22c414	SFGame/UiLighting.cc	game,ui	file name
+22c414	233d6c	SFGame/unnamed/cSyncBar	game,ui	class name
+233d6c	239450	SFGame/WaterFx.cc	game,graphics	file name
+239450	23a3f4	SFGame/weaponData.cc	game,weapons	file name
+23a3f4	23cb44	SFGame/WeaponDatabase.cc	game,weapons	file name
+23cb44	2434d0	SFGame/WeaponManager.cc	game,weapons	file name
+2434d0	244d54	SFGame/weaponSelect.cc	game,weapons	file name
+244d54	247624	SFGame/WeatherFXGame.cc	game,graphics	file name
+247624	247d94	SFGame/wpnCombo.cc	game,weapons	neighbours
+247d94	247ecc	SFGame/wpnCombo.cc	game,weapons	file name
+247ecc	249c3c	SFGame/wpnCombo.cc~WpnDTU.cc	game,weapons	neighbours
+249c3c	24e074	SFGame/WpnDTU.cc	game,weapons	file name
+24e074	24e794	SFGame/WpnDTU.cc	game,weapons	neighbours
+24e794	24f3a8	SFGame/wpnFlameThrower.cc	game,weapons	file name
+24f3a8	254abc	SFGame/WpnGun.cc	game,weapons	file name
+254abc	2552b8	SFGame/WpnMelee.cc	game,weapons	neighbours
+2552b8	255788	SFGame/WpnMelee.cc	game,weapons	file name
+255788	256c74	SFGame/WpnMelee.cc~WpnMine.cc	game,weapons	neighbours
+256c74	257430	SFGame/WpnMine.cc	game,weapons	file name
+257430	258f58	SFGame/WpnMine.cc~WpnMineAP.cc	game,weapons	neighbours
+258f58	25b150	SFGame/WpnMineAP.cc	game,weapons	file name
+25b150	25b2fc	SFGame/WpnMineAP.cc	game,weapons	neighbours
+25b2fc	25e810	SFGame/WpnMineBB.cc	game,weapons	file name
+25e810	261f98	SFGame/WpnMineClay.cc	game,weapons	file name
+261f98	263094	SFGame/unnamed/cStickyMine	game,weapons	class name
+263094	26a1cc	SFGame/WpnMineTrip.cc	game,weapons	file name
+26a1cc	271cec	SFGame/WpnRadarSensor.cc	game,weapons	file name
+271cec	277518	SFGame/WpnRTL.cc	game,weapons	file name
+277518	27d9cc	SFGame/WpnSoundDecoy.cc	game,weapons	file name
+27d9cc	27f348	SFGame/wpnSpeargun.cc	game,weapons	file name
+27f348	27f4b0	SFGame/WpnTaser.cc	game,weapons	file name
+27f4b0	280274	SFGame/WpnTaser.cc~WpnThrown.cc	game,weapons	neighbours
+280274	281e94	SFGame/WpnThrown.cc	game,weapons	file name
+281e94	281eb0	SFGame/WpnThrown.cc	game,weapons	neighbours
+281eb0	2826e4	SFGame/wpnUberRifle.cc	game,weapons	file name
+2826e4	285410	SFGame/WpnZipline.cc	game,weapons	file name
+285410	285590	CosmosLib/GamePlayManagerFactory.cc	engine,mission	file name
+285590	285650	CosmosLib/GamePlayMode_Factory.cc	engine,mission	file name
+285650	2857b0	CosmosLib/Player_Factory.cc	actors,engine	file name
+2857b0	285978	Unknown/Player_Factory.cc~Skat.cpp	unclassified	neighbours
+285978	2859d4	Unknown/Player_Factory.cc~Skat.cpp	audio,unclassified	neighbours
+2859d4	28622c	Unknown/Player_Factory.cc~Skat.cpp	unclassified	neighbours
+28622c	28644c	Unknown/Player_Factory.cc~Skat.cpp	audio,unclassified	neighbours
+28644c	2867c4	Unknown/Player_Factory.cc~Skat.cpp	unclassified	neighbours
+2867c4	28684c	Unknown/Player_Factory.cc~Skat.cpp	audio,unclassified	neighbours
+28684c	2868d8	Unknown/Player_Factory.cc~Skat.cpp	unclassified	neighbours
+2868d8	286944	Unknown/Player_Factory.cc~Skat.cpp	audio,unclassified	neighbours
+286944	2869a8	989snd/Skat.cpp	audio,middleware,sound_lib	file name
+2869a8	2869bc	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+2869bc	2870f0	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+2870f0	28750c	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28750c	2895b0	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+2895b0	2895c0	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+2895c0	28973c	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28973c	28974c	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28974c	28a674	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28a674	28a6f0	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28a6f0	28a8a0	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28a8a0	28adb8	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28adb8	28b2e4	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28b2e4	28b31c	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28b31c	28b750	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28b750	28b838	Unknown/Skat.cpp~animSoundCsv.cc	audio,unclassified	neighbours
+28b838	28c174	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28c174	28c1b0	Unknown/Skat.cpp~animSoundCsv.cc	animation,unclassified	neighbours
+28c1b0	28c2c0	Unknown/Skat.cpp~animSoundCsv.cc	unclassified	neighbours
+28c2c0	28c44c	CosmosLib/animSoundCsv.cc	animation,engine	file name
+28c44c	28c4c4	CosmosLib/animSoundCsv.cc	animation,engine	neighbours
+28c4c4	29014c	CosmosLib/unnamed/cBlendingStack_cBone.cIkTarget_cHash	animation,engine	class name
+29014c	290fc8	CosmosLib/BPMmodel.cc	animation,engine	neighbours
+290fc8	2924b4	CosmosLib/BPMmodel.cc	animation,engine	file name
+2924b4	293b54	CosmosLib/BPMmodel.cc~callback.cc	engine,unclassified	neighbours
+293b54	293d28	CosmosLib/callback.cc	engine,system	file name
+293d28	293f5c	CosmosLib/callback.cc	engine,system	neighbours
+293f5c	2944bc	CosmosLib/callback.cc	camera,engine	neighbours
+2944bc	294b38	CosmosLib/callback.cc	engine,system	neighbours
+294b38	294b8c	CosmosLib/callback.cc	camera,engine	neighbours
+294b8c	294c74	CosmosLib/callback.cc	engine,system	neighbours
+294c74	29576c	CosmosLib/callback.cc	camera,engine	neighbours
+29576c	296160	CosmosLib/callback.cc	engine,system	neighbours
+296160	296218	CosmosLib/callback.cc	camera,engine	neighbours
+296218	299034	CosmosLib/callback.cc	engine,system	neighbours
+299034	299134	CosmosLib/callback.cc	camera,engine	neighbours
+299134	299bfc	CosmosLib/callback.cc	engine,system	neighbours
+299bfc	299cc4	CosmosLib/callback.cc	camera,engine	neighbours
+299cc4	29c478	CosmosLib/callback.cc	engine,system	neighbours
+29c478	29c7f8	CosmosLib/callback.cc	camera,engine	neighbours
+29c7f8	29f3b4	CosmosLib/callback.cc	engine,system	neighbours
+29f3b4	29f9d8	CosmosLib/callback.cc	camera,engine	neighbours
+29f9d8	2a0e80	CosmosLib/callback.cc	engine,system	neighbours
+2a0e80	2a0e88	CosmosLib/callback.cc	camera,engine	neighbours
+2a0e88	2a3cb4	CosmosLib/callback.cc	engine,system	neighbours
+2a3cb4	2a3cf8	CosmosLib/callback.cc	camera,engine	neighbours
+2a3cf8	2a42d8	CosmosLib/callback.cc	engine,system	neighbours
+2a42d8	2a4344	CosmosLib/callback.cc	camera,engine	neighbours
+2a4344	2a4528	CosmosLib/callback.cc	engine,system	neighbours
+2a4528	2a45cc	CosmosLib/callback.cc	camera,engine	neighbours
+2a45cc	2a4844	CosmosLib/callback.cc	engine,system	neighbours
+2a4844	2a4b3c	CosmosLib/callback.cc	camera,engine	neighbours
+2a4b3c	2a4c2c	CosmosLib/callback.cc	engine,system	neighbours
+2a4c2c	2a71dc	CosmosLib/character.cc	actors,engine	file name
+2a71dc	2ac100	CosmosLib/unnamed/cCharacterProxy	actors,engine	class name
+2ac100	2b2564	CosmosLib/collision.cc	engine,physics	file name
+2b2564	2b3854	CosmosLib/unnamed/cRefCountObj_cCollisionFace	engine,physics	class name
+2b3854	2b3c00	CosmosLib/CollisionModel.cc	engine,physics	neighbours
+2b3c00	2b4d9c	CosmosLib/CollisionModel.cc	engine,physics	file name
+2b4d9c	2b54ac	CosmosLib/CollisionModel.cc~CollisionOctree.cc	engine,physics	neighbours
+2b54ac	2b7070	CosmosLib/CollisionOctree.cc	engine,physics	file name
+2b7070	2b86fc	CosmosLib/CollisionOctree.cc~CollisionProbeSphereSweptRay.cc	engine,physics	neighbours
+2b86fc	2b89ec	CosmosLib/CollisionProbeSphereSweptRay.cc	engine,physics	file name
+2b89ec	2bc220	CosmosLib/CollisionProbeSphereSweptRay.cc	engine,physics	neighbours
+2bc220	2bc254	CosmosLib/unnamed/object_189	engine,unclassified	position
+2bc254	2bd474	CosmosLib/CsvTemplate.cc	engine,resources	file name
+2bd474	2bdc88	CosmosLib/unnamed/nMSGLIB.cDamageMsg	engine,unclassified	class name
+2bdc88	2bdf30	CosmosLib/DispListPSP.cc	engine,graphics	neighbours
+2bdf30	2be0d4	CosmosLib/DispListPSP.cc	engine,graphics	file name
+2be0d4	2bff84	CosmosLib/DispListPSP.cc~face_psp.cc	engine,unclassified	neighbours
+2bff84	2c0714	CosmosLib/face_psp.cc	actors,engine	file name
+2c0714	2c1678	CosmosLib/face_psp.cc~FileHalPSP.cc	engine,unclassified	neighbours
+2c1678	2c1964	CosmosLib/FileHalPSP.cc	engine,resources	file name
+2c1964	2c204c	CosmosLib/FileHalPSP.cc~fileman.cc	engine,resources	neighbours
+2c204c	2c2a58	CosmosLib/fileman.cc	engine,resources	file name
+2c2a58	2c34b0	CosmosLib/fileman.cc	engine,resources	neighbours
+2c34b0	2c3548	CosmosLib/fileman.cc	engine,graphics	neighbours
+2c3548	2c4434	CosmosLib/fileman.cc	engine,resources	neighbours
+2c4434	2c4aac	CosmosLib/fileman.cc	engine,graphics	neighbours
+2c4aac	2c4b7c	CosmosLib/fileman.cc	engine,resources	neighbours
+2c4b7c	2c4c28	CosmosLib/fileman.cc	engine,graphics	neighbours
+2c4c28	2c4c9c	CosmosLib/fileman.cc	engine,resources	neighbours
+2c4c9c	2c4f10	CosmosLib/unnamed/cFlashlightMsg	engine,unclassified	class name
+2c4f10	2c5218	CosmosLib/fluidObj.cc	engine,physics	neighbours
+2c5218	2c524c	CosmosLib/fluidObj.cc	engine,system	neighbours
+2c524c	2c52c4	CosmosLib/fluidObj.cc	engine,physics	neighbours
+2c52c4	2c6cb4	CosmosLib/fluidObj.cc	engine,physics	file name
+2c6cb4	2c7644	CosmosLib/fluidObj.cc~fluidSurfaceRenderer.cc	engine,unclassified	neighbours
+2c7644	2c7b38	CosmosLib/fluidObj.cc~fluidSurfaceRenderer.cc	engine,physics	neighbours
+2c7b38	2c8808	CosmosLib/fluidObj.cc~fluidSurfaceRenderer.cc	engine,unclassified	neighbours
+2c8808	2c8b58	CosmosLib/fluidObj.cc~fluidSurfaceRenderer.cc	engine,physics	neighbours
+2c8b58	2cb124	CosmosLib/fluidObj.cc~fluidSurfaceRenderer.cc	engine,unclassified	neighbours
+2cb124	2ceaa8	CosmosLib/fluidSurfaceRenderer.cc	engine,graphics	file name
+2ceaa8	2cf24c	CosmosLib/fluidSurfaceRenderer.cc~font.cc	engine,unclassified	neighbours
+2cf24c	2cfe18	CosmosLib/font.cc	engine,ui	file name
+2cfe18	2d0d4c	CosmosLib/font.cc~fstream.cc	engine,unclassified	neighbours
+2d0d4c	2d1db8	CosmosLib/fstream.cc	engine,resources	file name
+2d1db8	2d21a8	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d21a8	2d246c	CosmosLib/fstream.cc~gameobj.cc	camera,engine	neighbours
+2d246c	2d29d8	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d29d8	2d2a0c	CosmosLib/fstream.cc~gameobj.cc	engine,system	neighbours
+2d2a0c	2d3460	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d3460	2d34a4	CosmosLib/fstream.cc~gameobj.cc	engine,physics	neighbours
+2d34a4	2d34b4	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d34b4	2d35d4	CosmosLib/fstream.cc~gameobj.cc	engine,physics	neighbours
+2d35d4	2d35dc	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d35dc	2d36d4	CosmosLib/fstream.cc~gameobj.cc	engine,physics	neighbours
+2d36d4	2d36dc	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d36dc	2d36ec	CosmosLib/fstream.cc~gameobj.cc	engine,physics	neighbours
+2d36ec	2d36f8	CosmosLib/fstream.cc~gameobj.cc	engine,unclassified	neighbours
+2d36f8	2d5540	CosmosLib/gameobj.cc	engine,world	file name
+2d5540	2d5cf4	CosmosLib/gameobj.cc	engine,world	neighbours
+2d5cf4	2d5f8c	CosmosLib/gameobj.cc	engine,physics	neighbours
+2d5f8c	2d606c	CosmosLib/gameobj.cc	engine,world	neighbours
+2d606c	2d65dc	CosmosLib/GamePlayMessenger.cc	engine,mission	file name
+2d65dc	2d686c	CosmosLib/unnamed/cAssocArray_tGenInfo_bool	engine,unclassified	class name
+2d686c	2d8578	CosmosLib/globalization.cc	engine,ui	file name
+2d8578	2dbe84	CosmosLib/gobj.cc	engine,world	file name
+2dbe84	2de054	CosmosLib/GobjMan.cc	engine,world	file name
+2de054	2e0764	CosmosLib/gui.cc	engine,ui	file name
+2e0764	2e0f58	CosmosLib/unnamed/Gui.GuiBitmapWidget	engine,ui	class name
+2e0f58	2e14b8	CosmosLib/unnamed/Gui.GuiButtonWidget	engine,ui	class name
+2e14b8	2e2f98	CosmosLib/GuiCommandConsoleWidget.cc	engine,ui	neighbours
+2e2f98	2e33e0	CosmosLib/GuiCommandConsoleWidget.cc	engine,ui	file name
+2e33e0	2e494c	CosmosLib/GuiCommandConsoleWidget.cc~guiInterfaceDecorator.cc	engine,ui	neighbours
+2e494c	2e5a50	CosmosLib/guiInterfaceDecorator.cc	engine,ui	file name
+2e5a50	2e5b28	CosmosLib/guiInterfaceDecorator.cc~guiManager.cc	engine,ui	neighbours
+2e5b28	2e5bf0	CosmosLib/guiInterfaceDecorator.cc~guiManager.cc	engine,system	neighbours
+2e5bf0	2e5d64	CosmosLib/guiInterfaceDecorator.cc~guiManager.cc	engine,ui	neighbours
+2e5d64	2e6d78	CosmosLib/guiManager.cc	engine,ui	file name
+2e6d78	2e7060	CosmosLib/guiManager.cc	engine,ui	neighbours
+2e7060	2e8034	CosmosLib/guiMLTextWidget.cc	engine,ui	file name
+2e8034	2e8638	CosmosLib/unnamed/Gui.GuiSliderWidget	engine,ui	class name
+2e8638	2ea044	CosmosLib/guiTextArrayWidget.cc	engine,ui	file name
+2ea044	2ea170	CosmosLib/guiTextListWidget.cc	engine,ui	neighbours
+2ea170	2ea548	CosmosLib/guiTextListWidget.cc	engine,ui	file name
+2ea548	2eaba8	CosmosLib/guiTextListWidget.cc~guiTextWidget.cc	engine,ui	neighbours
+2eaba8	2eb1cc	CosmosLib/guiTextWidget.cc	engine,ui	file name
+2eb1cc	2eb8d0	CosmosLib/guiTextWidget.cc~guiWidget.cc	engine,ui	neighbours
+2eb8d0	2ed518	CosmosLib/guiWidget.cc	engine,ui	file name
+2ed518	2ed778	CosmosLib/guiWidget.cc~Havok.cc	engine,ui	neighbours
+2ed778	2ed9a8	CosmosLib/guiWidget.cc~Havok.cc	engine,unclassified	neighbours
+2ed9a8	2edde4	CosmosLib/guiWidget.cc~Havok.cc	engine,ui	neighbours
+2edde4	2ee06c	CosmosLib/guiWidget.cc~Havok.cc	engine,unclassified	neighbours
+2ee06c	2ee0cc	CosmosLib/guiWidget.cc~Havok.cc	engine,ui	neighbours
+2ee0cc	2ee120	CosmosLib/guiWidget.cc~Havok.cc	engine,unclassified	neighbours
+2ee120	2ee394	CosmosLib/Havok.cc	engine,physics	file name
+2ee394	2f0e44	CosmosLib/Havok.cc	engine,physics	neighbours
+2f0e44	2f1708	Havok/unnamed/hkCharacterProxyListener	havok,middleware,physics	class name
+2f1708	2f18f4	CosmosLib/unnamed/cHavokCharacterStateClimbing	actors,engine	class name
+2f18f4	2f19dc	CosmosLib/unnamed/cHavokCharacterStateInAir	actors,engine	class name
+2f19dc	2f1af8	CosmosLib/unnamed/cHavokCharacterStateJumping	actors,engine	class name
+2f1af8	2f1c14	CosmosLib/unnamed/cHavokCharacterStateOnGround	actors,engine	class name
+2f1c14	2f330c	CosmosLib/hog.cc	engine,resources	file name
+2f330c	2f3abc	CosmosLib/hoglist.cc	engine,resources	file name
+2f3abc	2f4330	CosmosLib/unnamed/object_215	engine,unclassified	position
+2f4330	3285cc	CosmosLib/humanBase.cc	actors,engine	file name
+3285cc	329e50	CosmosLib/unnamed/cHumanBase	actors,engine	class name
+329e50	34364c	CosmosLib/humanCollision.cc	actors,engine	file name
+34364c	3455ac	CosmosLib/humanGeometricContextDetection.cc	actors,engine	file name
+3455ac	355ddc	CosmosLib/humanIk_Lib.cc	actors,engine	file name
+355ddc	356900	CosmosLib/humanInteractionEvent.cc	actors,engine	file name
+356900	366254	CosmosLib/humanRagDoll.cc	actors,engine	file name
+366254	368258	CosmosLib/humanSkeletonData.cc	actors,engine	file name
+368258	368fa8	CosmosLib/unnamed/object_224	engine,unclassified	position
+368fa8	369bc0	CosmosLib/unnamed/object_225	engine,unclassified	position
+369bc0	36acbc	CosmosLib/Ini.cc	engine,resources	file name
+36acbc	36d3c0	CosmosLib/inputsys.cc	engine,input	file name
+36d3c0	36d658	CosmosLib/interface.cc	engine,ui	neighbours
+36d658	36d804	CosmosLib/interface.cc	engine,ui	file name
+36d804	36e058	CosmosLib/interface.cc~interface_element_psp.cc	engine,ui	neighbours
+36e058	36e438	CosmosLib/interface_element_psp.cc	engine,ui	file name
+36e438	36fc50	CosmosLib/interface_element_psp.cc	engine,ui	neighbours
+36fc50	370028	CosmosLib/interface_manager.cc	engine,ui	neighbours
+370028	370908	CosmosLib/interface_manager.cc	engine,ui	file name
+370908	373150	CosmosLib/interface_manager.cc~interface_model_psp.cc	engine,ui	neighbours
+373150	3740a4	CosmosLib/interface_model_psp.cc	engine,ui	file name
+3740a4	3741f4	CosmosLib/interface_model_psp.cc	engine,ui	neighbours
+3741f4	3742c4	CosmosLib/interface_model_psp.cc	engine,mission	neighbours
+3742c4	3749dc	CosmosLib/interface_model_psp.cc	engine,ui	neighbours
+3749dc	374b9c	CosmosLib/libinit_psp.cc	engine,system	neighbours
+374b9c	374c04	CosmosLib/libinit_psp.cc	engine,system	file name
+374c04	374cb0	CosmosLib/libinit_psp.cc~lightman.cc	engine,unclassified	neighbours
+374cb0	375d78	CosmosLib/lightman.cc	engine,graphics	file name
+375d78	3775f0	CosmosLib/lightman.cc~lights.cc	engine,graphics	neighbours
+3775f0	377b7c	CosmosLib/lights.cc	engine,graphics	file name
+377b7c	377c48	CosmosLib/lights.cc~ManSKL.cc	engine,graphics	neighbours
+377c48	377e4c	CosmosLib/lights.cc~ManSKL.cc	engine,unclassified	neighbours
+377e4c	378180	CosmosLib/lights.cc~ManSKL.cc	engine,graphics	neighbours
+378180	379f4c	CosmosLib/lights.cc~ManSKL.cc	engine,unclassified	neighbours
+379f4c	379f88	CosmosLib/lights.cc~ManSKL.cc	actors,engine	neighbours
+379f88	379fec	CosmosLib/lights.cc~ManSKL.cc	engine,unclassified	neighbours
+379fec	37a028	CosmosLib/lights.cc~ManSKL.cc	actors,engine	neighbours
+37a028	37a120	CosmosLib/lights.cc~ManSKL.cc	engine,unclassified	neighbours
+37a120	37acb4	CosmosLib/ManSKL.cc	actors,engine	file name
+37acb4	37adb8	CosmosLib/ManSKL.cc	actors,engine	neighbours
+37adb8	37affc	CosmosLib/ManMonster.cc	actors,engine	neighbours
+37affc	37b194	CosmosLib/ManMonster.cc	actors,engine	file name
+37b194	37b9d0	CosmosLib/ManMonster.cc~ManMonster_PSP.cc	actors,engine	neighbours
+37b9d0	37bc4c	CosmosLib/ManMonster_PSP.cc	actors,engine	file name
+37bc4c	37c718	CosmosLib/ManMonster_PSP.cc~ManGun_PSP.cc	engine,unclassified	neighbours
+37c718	37c988	CosmosLib/ManGun_PSP.cc	engine,weapons	file name
+37c988	37cec8	CosmosLib/ManGun_PSP.cc~ManParts_PSP.cc	engine,unclassified	neighbours
+37cec8	37d464	CosmosLib/ManParts_PSP.cc	actors,engine	file name
+37d464	37da94	CosmosLib/ManParts_PSP.cc~Man.cc	engine,unclassified	neighbours
+37da94	37e848	CosmosLib/Man.cc	engine,unclassified	file name
+37e848	37ee28	CosmosLib/Man.cc~materialProperties.cc	engine,unclassified	neighbours
+37ee28	37eec4	CosmosLib/Man.cc~materialProperties.cc	actors,engine	neighbours
+37eec4	37f91c	CosmosLib/Man.cc~materialProperties.cc	engine,unclassified	neighbours
+37f91c	37f958	CosmosLib/Man.cc~materialProperties.cc	engine,graphics	neighbours
+37f958	380580	CosmosLib/materialProperties.cc	engine,physics	file name
+380580	3809d4	CosmosLib/materialProperties.cc	engine,physics	neighbours
+3809d4	380a9c	CosmosLib/materialProperties.cc	engine,system	neighbours
+380a9c	3810b0	CosmosLib/materialProperties.cc	engine,physics	neighbours
+3810b0	381178	CosmosLib/materialProperties.cc	engine,system	neighbours
+381178	381260	CosmosLib/materialProperties.cc	engine,physics	neighbours
+381260	384190	CosmosLib/unnamed/cSingleton_cMediaMissing	engine,ui	class name
+384190	384328	CosmosLib/mem.cc	engine,system	neighbours
+384328	384408	CosmosLib/mem.cc	engine,system	file name
+384408	384e24	CosmosLib/mem.cc~motionManager.cc	engine,unclassified	neighbours
+384e24	384e60	CosmosLib/mem.cc~motionManager.cc	animation,engine	neighbours
+384e60	385568	CosmosLib/motionManager.cc	animation,engine	file name
+385568	3857f4	CosmosLib/motionManager.cc~MoviePlayer.cc	actors,engine	neighbours
+3857f4	385838	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,unclassified	neighbours
+385838	3858e4	CosmosLib/motionManager.cc~MoviePlayer.cc	actors,engine	neighbours
+3858e4	385908	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,unclassified	neighbours
+385908	385944	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,movie	neighbours
+385944	385d18	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,unclassified	neighbours
+385d18	385d9c	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,movie	neighbours
+385d9c	385e98	CosmosLib/motionManager.cc~MoviePlayer.cc	engine,unclassified	neighbours
+385e98	3860e0	CosmosLib/MoviePlayer.cc	engine,movie	file name
+3860e0	3867c0	CosmosLib/MoviePlayer.cc~MovieSubtitles.cc	engine,movie	neighbours
+3867c0	3872e4	CosmosLib/MovieSubtitles.cc	engine,movie	file name
+3872e4	387920	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+387920	387954	CosmosLib/MovieSubtitles.cc	engine,online_play	neighbours
+387954	387a18	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+387a18	387a4c	CosmosLib/MovieSubtitles.cc	engine,system	neighbours
+387a4c	387aa8	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+387aa8	387ac4	CosmosLib/MovieSubtitles.cc	engine,system	neighbours
+387ac4	387d44	CosmosLib/MovieSubtitles.cc	engine,physics	neighbours
+387d44	387e28	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+387e28	387f54	CosmosLib/MovieSubtitles.cc	engine,physics	neighbours
+387f54	387f7c	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+387f7c	388038	CosmosLib/MovieSubtitles.cc	engine,physics	neighbours
+388038	388078	CosmosLib/MovieSubtitles.cc	engine,movie	neighbours
+388078	388c90	CosmosLib/Octree.cc	engine,physics	neighbours
+388c90	389458	CosmosLib/Octree.cc	engine,physics	file name
+389458	389bb8	CosmosLib/Octree.cc~particleGroup.cc	engine,unclassified	neighbours
+389bb8	389bec	CosmosLib/Octree.cc~particleGroup.cc	engine,graphics	neighbours
+389bec	389f28	CosmosLib/Octree.cc~particleGroup.cc	engine,unclassified	neighbours
+389f28	38b448	CosmosLib/particleGroup.cc	engine,graphics	file name
+38b448	38b524	CosmosLib/particleGroup.cc	engine,graphics	neighbours
+38b524	38b708	CosmosLib/particleSphere.cc	engine,graphics	neighbours
+38b708	38beb8	CosmosLib/particleSphere.cc	engine,graphics	file name
+38beb8	38df80	CosmosLib/particleSphere.cc~particleSystem.cc	engine,graphics	neighbours
+38df80	38ee50	CosmosLib/particleSystem.cc	engine,graphics	file name
+38ee50	38f05c	CosmosLib/particleSystem.cc	engine,graphics	neighbours
+38f05c	3910b4	CosmosLib/unnamed/object_236	engine,unclassified	position
+3910b4	391a88	CosmosLib/performActionLookup.cc	actors,engine	file name
+391a88	3a05cc	CosmosLib/physics.cc	engine,physics	file name
+3a05cc	3a2160	CosmosLib/unnamed/cPhysicsFluidMultiPiece	engine,physics	class name
+3a2160	3a4b7c	CosmosLib/physicsFluidWater.cc	engine,physics	file name
+3a4b7c	3a59a0	CosmosLib/unnamed/PROPERTY_TWEAKER.Field___typeof___float	engine,resources	class name
+3a59a0	3a5a00	CosmosLib/pspmovie_display.cc	engine,resources	neighbours
+3a5a00	3a5bb0	CosmosLib/pspmovie_display.cc	engine,movie	neighbours
+3a5bb0	3a6148	CosmosLib/pspmovie_display.cc	engine,movie	file name
+3a6148	3a615c	CosmosLib/pspmovie_display.cc~pspmovie_main.cc	engine,movie	neighbours
+3a615c	3a70b0	CosmosLib/pspmovie_main.cc	engine,movie	file name
+3a70b0	3a7100	CosmosLib/pspmovie_main.cc~pspmovie_sound.cc	engine,movie	neighbours
+3a7100	3a7914	CosmosLib/pspmovie_sound.cc	engine,movie	file name
+3a7914	3a80dc	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a80dc	3a8178	CosmosLib/pspmovie_sound.cc	engine,ui	neighbours
+3a8178	3a81bc	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a81bc	3a877c	CosmosLib/pspmovie_sound.cc	engine,ui	neighbours
+3a877c	3a8a7c	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a8a7c	3a8d2c	CosmosLib/pspmovie_sound.cc	engine,ui	neighbours
+3a8d2c	3a9040	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a9040	3a9210	CosmosLib/pspmovie_sound.cc	engine,ui	neighbours
+3a9210	3a929c	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a929c	3a99f0	CosmosLib/pspmovie_sound.cc	engine,ui	neighbours
+3a99f0	3a9a70	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+3a9a70	3ab68c	CosmosLib/scriptBase.cc	engine,mission	neighbours
+3ab68c	3ac134	CosmosLib/scriptBase.cc	engine,mission	file name
+3ac134	3ad1b8	CosmosLib/scriptBase.cc~scriptManager.cc	engine,mission	neighbours
+3ad1b8	3b5a88	CosmosLib/scriptManager.cc	engine,mission	file name
+3b5a88	3b5db8	CosmosLib/scriptManager.cc	engine,mission	neighbours
+3b5db8	3bc1f8	CosmosLib/scriptSymbolTable.cc	engine,mission	file name
+3bc1f8	3dad6c	CosmosLib/ska.cc	animation,engine	file name
+3dad6c	3ddcf4	CosmosLib/unnamed/object_246	animation,engine	position
+3ddcf4	3e328c	CosmosLib/skeleton.cc	animation,engine	file name
+3e328c	3e6014	CosmosLib/SkinModel.cc	engine,graphics	file name
+3e6014	3e625c	CosmosLib/skmGobj.cc	engine,graphics	neighbours
+3e625c	3e6c98	CosmosLib/skmGobj.cc	engine,graphics	file name
+3e6c98	3e74ac	CosmosLib/skmGobj.cc~skybox.cc	engine,graphics	neighbours
+3e74ac	3e85c8	CosmosLib/skybox.cc	engine,graphics	file name
+3e85c8	3e8d38	CosmosLib/skybox.cc	engine,graphics	neighbours
+3e8d38	3ebd88	CosmosLib/unnamed/cSnapToWall_RoomToMove_Detector	actors,engine	class name
+3ebd88	3ed058	CosmosLib/specfx.cc	engine,unclassified	file name
+3ed058	3ed87c	CosmosLib/string.cc	engine,system	neighbours
+3ed87c	3edd54	CosmosLib/string.cc	engine,system	file name
+3edd54	3ee948	CosmosLib/string.cc~system.cc	engine,system	neighbours
+3ee948	3eef50	CosmosLib/system.cc	engine,system	file name
+3eef50	3ef218	CosmosLib/system.cc	engine,system	neighbours
+3ef218	3ef2d0	CosmosLib/TexHalPSP.cc	engine,graphics	neighbours
+3ef2d0	3ef974	CosmosLib/TexHalPSP.cc	engine,graphics	file name
+3ef974	3f0594	CosmosLib/TexHalPSP.cc~texman.cc	engine,graphics	neighbours
+3f0594	3f264c	CosmosLib/texman.cc	engine,graphics	file name
+3f264c	3f4710	CosmosLib/texman.cc	engine,graphics	neighbours
+3f4710	3f523c	CosmosLib/texture.cc	engine,graphics	file name
+3f523c	3f6810	CosmosLib/updateScheduler.cc	engine,system	file name
+3f6810	3f7ee8	CosmosLib/volatileMemMan.cc	engine,system	file name
+3f7ee8	3f85a0	CosmosLib/unnamed/cWaterFxBase	engine,unclassified	class name
+3f85a0	3f8e48	CosmosLib/WeatherFX.cc	engine,graphics	file name
+3f8e48	3f90dc	CosmosLib/xform.cc	engine,system	neighbours
+3f90dc	3f9fa0	CosmosLib/xform.cc	engine,system	file name
+3f9fa0	3faa48	CosmosLib/xform.cc~XHalPSP.cc	engine,unclassified	neighbours
+3faa48	3faf28	CosmosLib/XHalPSP.cc	engine,graphics	file name
+3faf28	3fdd58	CosmosLib/XHalPSP.cc	engine,graphics	neighbours
+3fdd58	4002c0	CosmosLib/xlib.cc	engine,system	file name
+4002c0	400b64	CosmosLib/XModel.cc	engine,graphics	file name
+400b64	401b58	CosmosLib/XModel.cc~unicode.cc	engine,unclassified	neighbours
+401b58	402018	CosmosLib/unicode.cc	engine,ui	file name
+402018	40361c	CosmosLib/unicode.cc~animtexman.cc	engine,unclassified	neighbours
+40361c	4036f8	CosmosLib/unicode.cc~animtexman.cc	animation,engine	neighbours
+4036f8	4038bc	CosmosLib/unicode.cc~animtexman.cc	engine,unclassified	neighbours
+4038bc	4038f0	CosmosLib/unicode.cc~animtexman.cc	animation,engine	neighbours
+4038f0	4039c4	CosmosLib/unicode.cc~animtexman.cc	engine,unclassified	neighbours
+4039c4	403a40	CosmosLib/animtexman.cc	animation,engine	file name
+403a40	403fc0	CosmosLib/animtexman.cc~BlockAllocator.cc	engine,unclassified	neighbours
+403fc0	404408	CosmosLib/BlockAllocator.cc	engine,system	file name
+404408	404434	CosmosLib/BlockAllocator.cc~BloodModelPSP.cc	engine,unclassified	neighbours
+404434	4044d0	CosmosLib/BlockAllocator.cc~BloodModelPSP.cc	actors,engine	neighbours
+4044d0	405c78	CosmosLib/BloodModelPSP.cc	actors,engine	file name
+405c78	406b68	CosmosLib/BloodModelPSP.cc	actors,engine	neighbours
+406b68	407f88	CosmosLib/unnamed/cCollisionOctree	engine,physics	class name
+407f88	40c1f4	CosmosLib/unnamed/cCurrent	engine,physics	class name
+40c1f4	40d4ec	CosmosLib/currentSphere.cc	engine,physics	file name
+40d4ec	40d614	CosmosLib/Filter.cc	engine,graphics	neighbours
+40d614	40d91c	CosmosLib/Filter.cc	engine,graphics	file name
+40d91c	40f9f4	CosmosLib/Filter.cc~geometricContextDetection.cc	engine,unclassified	neighbours
+40f9f4	40fb5c	CosmosLib/Filter.cc~geometricContextDetection.cc	engine,physics	neighbours
+40fb5c	411690	CosmosLib/Filter.cc~geometricContextDetection.cc	engine,unclassified	neighbours
+411690	4117ec	CosmosLib/Filter.cc~geometricContextDetection.cc	engine,online_play	neighbours
+4117ec	411a9c	CosmosLib/Filter.cc~geometricContextDetection.cc	engine,unclassified	neighbours
+411a9c	411b80	CosmosLib/geometricContextDetection.cc	actors,engine	file name
+411b80	411f0c	CosmosLib/geometricContextDetection.cc	actors,engine	neighbours
+411f0c	4289b0	CosmosLib/Hgz.cc	engine,graphics	file name
+4289b0	429c84	CosmosLib/unnamed/object_267	engine,unclassified	position
+429c84	42c464	CosmosLib/Man_PSP.cc	actors,engine	file name
+42c464	42c740	CosmosLib/particle.cc	engine,graphics	neighbours
+42c740	4339f0	CosmosLib/particle.cc	engine,graphics	file name
+4339f0	4341dc	CosmosLib/particle.cc~pspmovie_avsync.cc	engine,graphics	neighbours
+4341dc	434ee4	CosmosLib/particle.cc~pspmovie_avsync.cc	engine,unclassified	neighbours
+434ee4	434ff8	CosmosLib/pspmovie_avsync.cc	engine,movie	file name
+434ff8	436364	CosmosLib/pspmovie_avsync.cc~current.cc	engine,unclassified	neighbours
+436364	436374	CosmosLib/pspmovie_avsync.cc~current.cc	engine,physics	neighbours
+436374	436438	CosmosLib/pspmovie_avsync.cc~current.cc	engine,unclassified	neighbours
+436438	436450	CosmosLib/pspmovie_avsync.cc~current.cc	engine,physics	neighbours
+436450	436924	CosmosLib/pspmovie_avsync.cc~current.cc	engine,unclassified	neighbours
+436924	436a2c	CosmosLib/pspmovie_avsync.cc~current.cc	engine,physics	neighbours
+436a2c	436b64	CosmosLib/pspmovie_avsync.cc~current.cc	engine,unclassified	neighbours
+436b64	43702c	CosmosLib/pspmovie_avsync.cc~current.cc	engine,physics	neighbours
+43702c	437088	CosmosLib/current.cc	engine,physics	file name
+437088	43781c	CosmosLib/current.cc	engine,physics	neighbours
+43781c	437aa8	Unknown/unnamed/std.bad_alloc	system,unclassified	class name
+437aa8	43990c	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+43990c	439978	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+439978	442094	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+442094	4420d0	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+4420d0	444f74	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+444f74	446914	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+446914	4469e0	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+4469e0	446a10	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+446a10	446cb0	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+446cb0	446f30	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+446f30	447094	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+447094	447620	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+447620	44763c	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+44763c	447920	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+447920	447978	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+447978	4479a0	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+4479a0	447ff8	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+447ff8	44a928	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+44a928	44a948	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+44a948	44ac98	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+44ac98	44ad10	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+44ad10	44c23c	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+44c23c	44c278	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+44c278	44c4f4	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+44c4f4	44c510	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+44c510	44c538	Libraries/unnamed/hkPosixStreamReader	middleware,system_libs	class name
+44c538	45d30c	Havok/unnamed/hkPosixStreamReader	havok,middleware,physics	class name
+45d30c	45db58	Havok/hkError.cpp	havok,middleware,physics	file name
+45db58	45f578	Havok/hkPoolMemory.cpp	havok,middleware,physics	neighbours
+45f578	45fa64	Havok/hkPoolMemory.cpp	havok,middleware,physics	file name
+45fa64	460fcc	Havok/hkPoolMemory.cpp~hkPspSocket.cpp	havok,middleware,physics	neighbours
+460fcc	461160	Havok/hkPspSocket.cpp	havok,middleware,physics	file name
+461160	461e54	Havok/hkPspSocket.cpp	havok,middleware,physics	neighbours
+461e54	46667c	Havok/unnamed/hkBoxShape	havok,middleware,physics	class name
+46667c	467fcc	Havok/unnamed/hkCapsuleShape	havok,middleware,physics	class name
+467fcc	468e7c	Havok/unnamed/hkConvexPieceMeshShape	havok,middleware,physics	class name
+468e7c	4698bc	Havok/unnamed/hkConvexPieceShape	havok,middleware,physics	class name
+4698bc	46aae0	Havok/unnamed/hkConvexTransformShape	havok,middleware,physics	class name
+46aae0	46b51c	Havok/unnamed/hkConvexTranslateShape	havok,middleware,physics	class name
+46b51c	46c3b0	Havok/unnamed/hkConvexVerticesShape	havok,middleware,physics	class name
+46c3b0	46dfe4	Havok/unnamed/hkCylinderShape	havok,middleware,physics	class name
+46dfe4	46e2f4	Havok/unnamed/hkFastMeshShape	havok,middleware,physics	class name
+46e2f4	46fd98	Havok/unnamed/hkListShape	havok,middleware,physics	class name
+46fd98	4703b0	Havok/unnamed/hkMultiRayShape	havok,middleware,physics	class name
+4703b0	471018	Havok/unnamed/hkMultiSphereShape	havok,middleware,physics	class name
+471018	471da8	Havok/unnamed/hkPlaneShape	havok,middleware,physics	class name
+471da8	472408	Havok/unnamed/hkSimpleMeshShape	havok,middleware,physics	class name
+472408	4741e4	Havok/unnamed/hkSphereShape	havok,middleware,physics	class name
+4741e4	474c6c	Havok/unnamed/hkTransformShape	havok,middleware,physics	class name
+474c6c	475754	Havok/unnamed/hkTriangleShape	havok,middleware,physics	class name
+475754	476524	Havok/unnamed/hkTriSampledHeightFieldBvTreeShape	havok,middleware,physics	class name
+476524	477e14	Havok/unnamed/hkBoxBoxAgent	havok,middleware,physics	class name
+477e14	47988c	Havok/unnamed/hkBvAgent	havok,middleware,physics	class name
+47988c	47e48c	Havok/unnamed/hkBvTreeAgent	havok,middleware,physics	class name
+47e48c	47e9a8	Havok/unnamed/hkSymmetricAgent_hkMoppAgent	havok,middleware,physics	class name
+47e9a8	47fd84	Havok/unnamed/hkBvTreeStreamAgent	havok,middleware,physics	class name
+47fd84	4817f8	Havok/unnamed/hkCapsuleCapsuleAgent	havok,middleware,physics	class name
+4817f8	4839b8	Havok/unnamed/hkCapsuleTriangleAgent	havok,middleware,physics	class name
+4839b8	485b30	Havok/unnamed/hkConvexListAgent	havok,middleware,physics	class name
+485b30	48add8	Havok/unnamed/hkGskfAgent	havok,middleware,physics	class name
+48add8	48e1f4	Havok/unnamed/hkListAgent	havok,middleware,physics	class name
+48e1f4	490ab8	Havok/unnamed/hkMultiSphereAgent	havok,middleware,physics	class name
+490ab8	492cb0	Havok/unnamed/hkMultiSphereTriangleAgent	havok,middleware,physics	class name
+492cb0	492d7c	Havok/unnamed/hkNullAgent	havok,middleware,physics	class name
+492d7c	4931c0	Havok/unnamed/hkPhantomAgent	havok,middleware,physics	class name
+4931c0	494a00	Havok/unnamed/hkShapeCollectionAgent	havok,middleware,physics	class name
+494a00	495914	Havok/unnamed/hkSphereBoxAgent	havok,middleware,physics	class name
+495914	497138	Havok/unnamed/hkSphereCapsuleAgent	havok,middleware,physics	class name
+497138	497bb0	Havok/unnamed/hkSphereSphereAgent	havok,middleware,physics	class name
+497bb0	49920c	Havok/unnamed/hkSphereTriangleAgent	havok,middleware,physics	class name
+49920c	49a980	Havok/unnamed/hkTransformAgent	havok,middleware,physics	class name
+49a980	49d99c	Havok/unnamed/hkShapeCollection	havok,middleware,physics	class name
+49d99c	49e9ac	Havok/unnamed/hkBallAndSocketConstraintData	havok,middleware,physics	class name
+49e9ac	49ec5c	Havok/unnamed/hkHingeConstraintData	havok,middleware,physics	class name
+49ec5c	49fddc	Havok/unnamed/hkLinearParametricCurve	havok,middleware,physics	class name
+49fddc	4a0b10	Havok/unnamed/hkPointToPathConstraintData	havok,middleware,physics	class name
+4a0b10	4a10cc	Havok/unnamed/hkPrismaticConstraintData	havok,middleware,physics	class name
+4a10cc	4a1514	Havok/unnamed/hkWheelConstraintData	havok,middleware,physics	class name
+4a1514	4a21a8	Havok/unnamed/hkBreakableConstraintData	havok,middleware,physics	class name
+4a21a8	4a2c4c	Havok/unnamed/hkBallSocketChainData	havok,middleware,physics	class name
+4a2c4c	4a2ed8	Havok/unnamed/hkHingeLimitsData	havok,middleware,physics	class name
+4a2ed8	4a6c10	Havok/unnamed/hkPoweredChainData	havok,middleware,physics	class name
+4a6c10	4a6e28	Havok/unnamed/hkSpringDamperConstraintMotor	havok,middleware,physics	class name
+4a6e28	4a7050	Havok/unnamed/hkVelocityConstraintMotor	havok,middleware,physics	class name
+4a7050	4a725c	Havok/unnamed/hkPulleyConstraintData	havok,middleware,physics	class name
+4a725c	4a8634	Havok/unnamed/hkEntity	havok,middleware,physics	class name
+4a8634	4a8824	Havok/unnamed/hkFakeRigidBodyDeactivator	havok,middleware,physics	class name
+4a8824	4aa270	Havok/unnamed/hkSpatialRigidBodyDeactivator	havok,middleware,physics	class name
+4aa270	4aba24	Havok/unnamed/hkBoxMotion	havok,middleware,physics	class name
+4aba24	4aebfc	Havok/unnamed/hkKeyframedRigidMotion	havok,middleware,physics	class name
+4aebfc	4b81b0	Havok/hkWorld.cpp	havok,middleware,physics	file name
+4b81b0	4b99fc	Havok/unnamed/hkBroadPhaseBorder	havok,middleware,physics	class name
+4b99fc	4c0bc4	Havok/unnamed/hkSimulation	havok,middleware,physics	class name
+4c0bc4	4c4b60	Havok/unnamed/hkBroadPhaseBorderListener	havok,middleware,physics	class name
+4c4b60	4c5468	Havok/unnamed/hkReportContactMgr	havok,middleware,physics	class name
+4c5468	4c67ac	Havok/unnamed/hkSimpleConstraintContactMgr	havok,middleware,physics	class name
+4c67ac	4cd21c	Havok/unnamed/hkSimpleContactConstraintData	havok,middleware,physics	class name
+4cd21c	4ce3ec	Havok/unnamed/hkSimulationIsland	havok,middleware,physics	class name
+4ce3ec	4ced34	Havok/unnamed/object_344	havok,middleware,physics	position
+4ced34	4d4ddc	Havok/unnamed/object_345	havok,middleware,physics	position
+4d4ddc	4e8bec	Havok/unnamed/object_346	havok,middleware,physics	position
+4e8bec	4e8cd4	Havok/unnamed/object_347	havok,middleware,physics	position
+4e8cd4	4f6b78	Havok/hkMoppAabbCastVirtualMachine.cpp	havok,middleware,physics	neighbours
+4f6b78	4f8108	Havok/hkMoppAabbCastVirtualMachine.cpp	havok,middleware,physics	file name
+4f8108	4f8694	Havok/hkMoppAabbCastVirtualMachine.cpp~hkMoppLongRayVirtualMachine.cpp	havok,middleware,physics	neighbours
+4f8694	4f9a34	Havok/hkMoppLongRayVirtualMachine.cpp	havok,middleware,physics	file name
+4f9a34	4fa05c	Havok/hkMoppLongRayVirtualMachine.cpp~hkMoppObbVirtualMachine.cpp	havok,middleware,physics	neighbours
+4fa05c	4fac70	Havok/hkMoppObbVirtualMachine.cpp	havok,middleware,physics	file name
+4fac70	4fada0	Havok/hkMoppObbVirtualMachine.cpp~hkMoppSphereVirtualMachine.cpp	havok,middleware,physics	neighbours
+4fada0	4fb818	Havok/hkMoppSphereVirtualMachine.cpp	havok,middleware,physics	file name
+4fb818	4ff390	Havok/hkMoppSphereVirtualMachine.cpp	havok,middleware,physics	neighbours
+4ff390	50c2ec	Havok/unnamed/hkBinaryPackfileReader	havok,middleware,physics	class name
+50c2ec	50cc88	Havok/unnamed/hkFinishLoadedObjectRegistry	havok,middleware,physics	class name
+50cc88	50dd1c	Havok/hkObjectInspector.cpp	havok,middleware,physics	file name
+50dd1c	50ed08	Havok/hkStructureLayout.cpp	havok,middleware,physics	file name
+50ed08	50f47c	Havok/unnamed/hkAngularDashpotAction	havok,middleware,physics	class name
+50f47c	50fa10	Havok/unnamed/hkDashpotAction	havok,middleware,physics	class name
+50fa10	50fe58	Havok/unnamed/hkMotorAction	havok,middleware,physics	class name
+50fe58	5107cc	Havok/unnamed/hkReorientAction	havok,middleware,physics	class name
+5107cc	510e84	Havok/unnamed/hkSpringAction	havok,middleware,physics	class name
+510e84	518480	Havok/unnamed/hkDisableEntityCollisionFilter	havok,middleware,physics	class name
+518480	51ec40	Havok/unnamed/hkPairwiseCollisionFilter	havok,middleware,physics	class name
+51ec40	51f154	Havok/unnamed/hkPhysicsData	havok,middleware,physics	class name
+51f154	51f6f0	Havok/unnamed/hkSerializedDisplayMarkerList	havok,middleware,physics	class name
+51f6f0	51f758	Libraries/unnamed/hkSerializedDisplayMarkerList	middleware,system_libs	class name
+51f758	521694	Havok/unnamed/hkSerializedDisplayMarkerList	havok,middleware,physics	class name
+521694	521e24	Havok/unnamed/hkNullBroadPhaseListener	havok,middleware,physics	class name
+521e24	52213c	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+52213c	5252b4	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+5252b4	52584c	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+52584c	525ad0	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+525ad0	525b8c	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+525b8c	52825c	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+52825c	5283c4	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+5283c4	52978c	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+52978c	529ad0	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+529ad0	529fe0	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+529fe0	52a8cc	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+52a8cc	537ef8	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+537ef8	5382e4	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+5382e4	539b88	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+539b88	539bb8	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+539bb8	53d50c	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+53d50c	53d52c	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+53d52c	53ece4	Libraries/unnamed/hkBinaryAction	middleware,system_libs	class name
+53ece4	53fe70	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+53fe70	54828c	Havok/unnamed/object_364	havok,middleware,physics	position
+54828c	549b38	Havok/unnamed/object_365	havok,middleware,physics	position
+549b38	54a2bc	SFGame/Searchlight.cpp	game,world	file name
+54a2bc	54afe4	SFGame/unnamed/cActor	actors,game	class name
+54afe4	54b298	SFGame/actor.cc	actors,game	file name
+54b298	54b894	SFGame/ai.cc	actors,game	neighbours
+54b894	54bb74	SFGame/unnamed/cAreaEffect	game,weapons	class name
+54bb74	54bca0	SFGame/areaEffect.cc	game,weapons	file name
+54bca0	54bea0	SFGame/backpack.cc	game,weapons	file name
+54bea0	54bf08	SFGame/unnamed/cBullet	game,weapons	class name
+54bf08	54c0cc	SFGame/bullet.cc	game,weapons	file name
+54c0cc	54c184	SFGame/Checkpoint.cc	game,mission	file name
+54c184	54c23c	SFGame/cinemaCamera.cc	game,mission	file name
+54c23c	54c298	SFGame/cinematicSystem.cc	game,mission	file name
+54c298	54c660	SFGame/Darts.cc	game,weapons	file name
+54c660	54c934	SFGame/decals.cc	game,graphics	file name
+54c934	54c970	SFGame/unnamed/cSingleton_cDialogBox	game,ui	class name
+54c970	54ca3c	SFGame/unnamed/object_022	game,unclassified	position
+54ca3c	54ca98	SFGame/unnamed/cEdgeBoxGOBJ	game,world	class name
+54ca98	54d5cc	SFGame/Elevator.cc	game,world	file name
+54d5cc	54d628	SFGame/unnamed/cElevatorQueueMsg	game,world	class name
+54d628	54d684	SFGame/escalator.cc	game,world	file name
+54d684	54d6e0	SFGame/unnamed/cFireEffectTriggerObj	game,graphics	class name
+54d6e0	54d898	SFGame/flashlight.cc	game,weapons	file name
+54d898	54d928	SFGame/gadgetSelect.cc	game,ui	neighbours
+54d928	54e18c	SFGame/game.cc	game,system	file name
+54e18c	54e1e8	SFGame/unnamed/nMSGGAME.cStartLevelMsg	game,unclassified	class name
+54e1e8	54ed98	SFGame/unnamed/cGameCamera	camera,game	class name
+54ed98	54ee50	SFGame/unnamed/Gui.GuiFrontendCanvas	game,ui	class name
+54ee50	54f8d8	SFGame/GameDataGraph.cc	game,resources	file name
+54f8d8	54fc0c	SFGame/gameFrontEnd.cc	game,system	file name
+54fc0c	54fe18	SFGame/GameGOBJ.cc	game,world	file name
+54fe18	550048	SFGame/unnamed/cGameLight	game,graphics	class name
+550048	5500a4	SFGame/unnamed/cGameModeGOBJ	game,unclassified	class name
+5500a4	550164	SFGame/GamePlayManager.cc	game,mission	neighbours
+550164	5501c0	SFGame/GamePlayManager.cc	game,weapons	neighbours
+5501c0	550258	SFGame/GamePlayManagerSinglePlayer.cc	game,mission	file name
+550258	550f00	SFGame/unnamed/cGamePlayMode	game,mission	class name
+550f00	550f68	SFGame/unnamed/cGameSky	game,graphics	class name
+550f68	551190	SFGame/gameSound.cc	audio,game	file name
+551190	551300	SFGame/Generator.cc	game,mission	file name
+551300	55142c	SFGame/grenade.cc	game,weapons	file name
+55142c	551488	SFGame/unnamed/Gui.GuiBonusAudio	game,ui	class name
+551488	5514e4	SFGame/unnamed/Gui.GuiBonusMovies	game,ui	class name
+5514e4	551604	SFGame/unnamed/Gui.GuiBonusPopup	game,ui	class name
+551604	5517ec	SFGame/GuiCareerRating.cc	game,ui	file name
+5517ec	551848	SFGame/unnamed/Gui.GuiCharacterDisplay	game,ui	class name
+551848	5518a4	SFGame/unnamed/Gui.GuiCompletedMission	game,ui	class name
+5518a4	551900	SFGame/unnamed/Gui.GuiConceptArt	game,ui	class name
+551900	551a80	SFGame/unnamed/Gui.GuiControlSelect	game,ui	class name
+551a80	551d88	SFGame/GuiDudeDisplay.cc	game,ui	file name
+551d88	551de4	SFGame/unnamed/Gui.GuiEpisodeSelect	game,ui	class name
+551de4	551e40	SFGame/GuiEquipmentModify.cc	game,ui	file name
+551e40	551e9c	SFGame/unnamed/Gui.GuiGameManual	game,ui	class name
+551e9c	551f84	SFGame/unnamed/Gui.GuiGameOptions	game,ui	class name
+551f84	551fe0	SFGame/unnamed/Gui.GuiGameProfileMenu	game,ui	class name
+551fe0	5520e0	SFGame/GuiGameScreen.cc	game,ui	file name
+5520e0	552198	SFGame/GuiItemSelect.cc	game,ui	file name
+552198	55277c	SFGame/GuiKeyboard.cc	game,ui	file name
+55277c	5527d8	SFGame/unnamed/Gui.GuiLanguageSelect	game,ui	class name
+5527d8	552834	SFGame/unnamed/Gui.GuiLoadingScreen	game,ui	class name
+552834	552890	SFGame/unnamed/Gui.GuiLockedFiles	game,ui	class name
+552890	5528ec	SFGame/unnamed/Gui.GuiMainMenu	game,ui	class name
+5528ec	552948	SFGame/GuiCredits.cc	game,ui	file name
+552948	5529a4	SFGame/unnamed/Gui.GuiMessageBox	game,ui	class name
+5529a4	552a00	SFGame/unnamed/Gui.GuiMissionChapterSelect	game,ui	class name
+552a00	552a5c	SFGame/unnamed/Gui.GuiMissionDifficulty	game,ui	class name
+552a5c	552ab8	SFGame/unnamed/Gui.GuiMissionRating	game,ui	class name
+552ab8	552b20	SFGame/unnamed/Gui.GuiMissionSelect	game,ui	class name
+552b20	552b7c	SFGame/unnamed/Gui.GuiMissionSplash	game,ui	class name
+552b7c	552bd8	SFGame/unnamed/Gui.GuiObjectives	game,ui	class name
+552bd8	552c34	SFGame/unnamed/Gui.GuiPatchCertificate	game,ui	class name
+552c34	552c90	SFGame/unnamed/Gui.GuiPlaySelect	game,ui	class name
+552c90	552cec	SFGame/unnamed/Gui.GuiQuickChat	game,ui	class name
+552cec	552d48	SFGame/unnamed/Gui.GuiRedHealth	game,ui	class name
+552d48	552e00	SFGame/GuiScoresEquip.cc	game,ui	file name
+552e00	552f70	SFGame/unnamed/Gui.GuiStartMenu	game,ui	class name
+552f70	552fcc	SFGame/unnamed/Gui.GuiStorySplash	game,ui	class name
+552fcc	553028	SFGame/GuiTable.cc	game,ui	neighbours
+553028	553110	SFGame/unnamed/Gui.GuiTrainingSelect	game,ui	class name
+553110	55316c	SFGame/unnamed/Gui.GuiTrainingSplash	game,ui	class name
+55316c	5531c8	SFGame/unnamed/Gui.GuiWeaponDisplay	game,ui	class name
+5531c8	553224	SFGame/unnamed/cHavokCollisionListener	game,physics	class name
+553224	5532f4	SFGame/heavyObject.cc	game,physics	file name
+5532f4	5534a4	SFGame/hotbox.cc	actors,game	file name
+5534a4	553d68	SFGame/human.cc	actors,game	file name
+553d68	553e5c	SFGame/unnamed/nProjectSpecific.cHumanCollisionRoutine	actors,game	class name
+553e5c	553f48	SFGame/humanCombat.cc	actors,game	file name
+553f48	5541b0	SFGame/humanGadgets.cc	actors,game	file name
+5541b0	5542c4	SFGame/humanMelee.cc	actors,game	file name
+5542c4	5543b0	SFGame/unnamed/Human	actors,game	class name
+5543b0	55444c	SFGame/IniUtil.cc	game,resources	file name
+55444c	5544a8	SFGame/InteractManager.cc	actors,game	file name
+5544a8	554544	SFGame/inventory.cc	game,weapons	file name
+554544	5545b4	SFGame/itemSelect.cc	game,ui	file name
+5545b4	554878	SFGame/Loader.cc	game,resources	neighbours
+554878	555174	SFGame/unnamed/cMachineState	game,world	class name
+555174	555218	SFGame/unnamed/cSingleton_cMaterialManager	game,graphics	class name
+555218	555274	SFGame/MaterialTemplate.cc	game,graphics	file name
+555274	5552d0	SFGame/meleeData.cc	game,weapons	file name
+5552d0	5554e4	SFGame/NIEvent.cc	game,mission	neighbours
+5554e4	555650	SFGame/NIFXKeys.cc	game,mission	file name
+555650	555c14	SFGame/npc.cc	actors,game	file name
+555c14	555ccc	SFGame/NpcGoal.cc	actors,game	file name
+555ccc	556730	SFGame/NpcInteraction.cc	actors,game	neighbours
+556730	55681c	SFGame/npcScript.cc	actors,game	neighbours
+55681c	556ef8	SFGame/NpcState.cc	actors,game	file name
+556ef8	556f54	SFGame/npcTemplate.cc	actors,game	file name
+556f54	556fb0	SFGame/Objective.cc	game,mission	file name
+556fb0	557434	SFGame/path.cc	actors,game	file name
+557434	5574f8	SFGame/player.cc	actors,game	neighbours
+5574f8	557a14	SFGame/unnamed/cPlayerCamera	actors,game	class name
+557a14	558974	SFGame/unnamed/cPlayerController	actors,game	class name
+558974	5589a8	SFGame/PlayerController.cc	actors,game	file name
+5589a8	55a190	SFGame/playerControls.cc	actors,game	file name
+55a190	55a288	SFGame/unnamed/cPlayerControlsBaseListener	actors,game	class name
+55a288	55ae18	SFGame/unnamed/cPlayerSinglePlayer	actors,game	class name
+55ae18	55b404	SFGame/population.cc	actors,game	file name
+55b404	55b530	SFGame/SaveData.cc	game,resources	file name
+55b530	55b65c	SFGame/unnamed/cSingleton_cSceneManager	game,system	class name
+55b65c	55b70c	SFGame/scriptUtils.cc	game,mission	file name
+55b70c	55bd64	SFGame/SKATgame.cc	audio,game	file name
+55bd64	55c1e0	SFGame/SKATlevel.cc	audio,game	file name
+55c1e0	55c23c	SFGame/SKATcinematic.cc	game,graphics	neighbours
+55c23c	55c298	SFGame/unnamed/cSnapToWallListener	actors,game	class name
+55c298	55c2f4	SFGame/SpecFxDefs.cc	game,graphics	file name
+55c2f4	55c328	SFGame/SpectatorCamera.cc	camera,game	file name
+55c328	55c644	SFGame/targetManager.cc	game,weapons	file name
+55c644	55c6a0	SFGame/turret.cc	game,weapons	neighbours
+55c6a0	55c6fc	SFGame/turretData.cc	game,weapons	file name
+55c6fc	55c810	SFGame/UiLighting.cc	game,ui	file name
+55c810	55c86c	SFGame/unnamed/cSyncBar	game,ui	class name
+55c86c	55c8d4	SFGame/WaterFx.cc	game,graphics	file name
+55c8d4	55c930	SFGame/weaponData.cc	game,weapons	file name
+55c930	55c9e8	SFGame/WeaponDatabase.cc	game,weapons	file name
+55c9e8	55cbf4	SFGame/WeaponManager.cc	game,weapons	file name
+55cbf4	55cc84	SFGame/weaponSelect.cc	game,weapons	file name
+55cc84	55cce0	SFGame/wpnFlameThrower.cc	game,weapons	file name
+55cce0	55ceac	SFGame/WpnGun.cc	game,weapons	file name
+55ceac	55cf20	SFGame/WpnRadarSensor.cc	game,weapons	file name
+55cf20	55cfd8	SFGame/WpnRTL.cc	game,weapons	file name
+55cfd8	55d104	SFGame/wpnSpeargun.cc	game,weapons	file name
+55d104	55d1d4	SFGame/WpnThrown.cc	game,weapons	neighbours
+55d1d4	55d230	SFGame/WpnZipline.cc	game,weapons	file name
+55d230	55d2b8	CosmosLib/animSoundCsv.cc	animation,engine	neighbours
+55d2b8	55d83c	CosmosLib/unnamed/cBlendingStack_cBone.cIkTarget_cHash	animation,engine	class name
+55d83c	55e6e4	CosmosLib/callback.cc	engine,system	neighbours
+55e6e4	55e740	CosmosLib/character.cc	actors,engine	file name
+55e740	55e79c	CosmosLib/unnamed/cCharacterProxy	actors,engine	class name
+55e79c	55efcc	CosmosLib/collision.cc	engine,physics	file name
+55efcc	55f544	CosmosLib/unnamed/cRefCountObj_cCollisionFace	engine,physics	class name
+55f544	5609f8	CosmosLib/CollisionProbeSphereSweptRay.cc	engine,physics	neighbours
+5609f8	560a94	CosmosLib/unnamed/object_189	engine,unclassified	position
+560a94	560b64	CosmosLib/CsvTemplate.cc	engine,resources	file name
+560b64	560c1c	CosmosLib/unnamed/nMSGLIB.cDamageMsg	engine,unclassified	class name
+560c1c	560cd4	CosmosLib/fileman.cc	engine,resources	neighbours
+560cd4	560d30	CosmosLib/fileman.cc	engine,graphics	neighbours
+560d30	560f88	CosmosLib/GamePlayMessenger.cc	engine,mission	file name
+560f88	561004	CosmosLib/unnamed/cAssocArray_tGenInfo_bool	engine,unclassified	class name
+561004	56135c	CosmosLib/globalization.cc	engine,ui	file name
+56135c	561414	CosmosLib/gobj.cc	engine,world	file name
+561414	56186c	CosmosLib/GobjMan.cc	engine,world	file name
+56186c	561984	CosmosLib/gui.cc	engine,ui	file name
+561984	5619ec	CosmosLib/unnamed/Gui.GuiBitmapWidget	engine,ui	class name
+5619ec	561a48	CosmosLib/unnamed/Gui.GuiButtonWidget	engine,ui	class name
+561a48	561e68	CosmosLib/guiManager.cc	engine,ui	neighbours
+561e68	561ec4	CosmosLib/guiMLTextWidget.cc	engine,ui	file name
+561ec4	561f20	CosmosLib/unnamed/Gui.GuiSliderWidget	engine,ui	class name
+561f20	561fa4	CosmosLib/guiTextArrayWidget.cc	engine,ui	file name
+561fa4	562228	CosmosLib/Havok.cc	engine,physics	neighbours
+562228	562310	Havok/unnamed/hkCharacterProxyListener	havok,middleware,physics	class name
+562310	562424	CosmosLib/unnamed/cHavokCharacterStateClimbing	actors,engine	class name
+562424	5624dc	CosmosLib/unnamed/cHavokCharacterStateInAir	actors,engine	class name
+5624dc	562594	CosmosLib/unnamed/cHavokCharacterStateJumping	actors,engine	class name
+562594	56264c	CosmosLib/unnamed/cHavokCharacterStateOnGround	actors,engine	class name
+56264c	562730	CosmosLib/hog.cc	engine,resources	file name
+562730	562834	CosmosLib/hoglist.cc	engine,resources	file name
+562834	563840	CosmosLib/humanBase.cc	actors,engine	file name
+563840	56389c	CosmosLib/unnamed/cHumanBase	actors,engine	class name
+56389c	563aa4	CosmosLib/humanCollision.cc	actors,engine	file name
+563aa4	564380	CosmosLib/humanGeometricContextDetection.cc	actors,engine	file name
+564380	564968	CosmosLib/humanIk_Lib.cc	actors,engine	file name
+564968	564d70	CosmosLib/humanInteractionEvent.cc	actors,engine	file name
+564d70	565164	CosmosLib/humanRagDoll.cc	actors,engine	file name
+565164	565200	CosmosLib/humanSkeletonData.cc	actors,engine	file name
+565200	565260	CosmosLib/unnamed/object_225	engine,unclassified	position
+565260	565930	CosmosLib/Ini.cc	engine,resources	file name
+565930	5659f4	CosmosLib/inputsys.cc	engine,input	file name
+5659f4	565a50	CosmosLib/interface_element_psp.cc	engine,ui	neighbours
+565a50	565a8c	CosmosLib/interface_model_psp.cc	engine,ui	neighbours
+565a8c	565ac8	CosmosLib/ManSKL.cc	actors,engine	neighbours
+565ac8	566250	CosmosLib/materialProperties.cc	engine,physics	neighbours
+566250	56628c	CosmosLib/unnamed/cSingleton_cMediaMissing	engine,ui	class name
+56628c	566318	CosmosLib/MovieSubtitles.cc	engine,physics	neighbours
+566318	56634c	CosmosLib/particleGroup.cc	engine,graphics	neighbours
+56634c	566450	CosmosLib/particleSystem.cc	engine,graphics	neighbours
+566450	5664d8	CosmosLib/performActionLookup.cc	actors,engine	file name
+5664d8	56a2b4	CosmosLib/physics.cc	engine,physics	file name
+56a2b4	56a348	CosmosLib/unnamed/cPhysicsFluidMultiPiece	engine,physics	class name
+56a348	56d414	CosmosLib/physicsFluidWater.cc	engine,physics	file name
+56d414	56d470	CosmosLib/unnamed/PROPERTY_TWEAKER.Field___typeof___float	engine,resources	class name
+56d470	56d50c	CosmosLib/pspmovie_sound.cc	engine,movie	neighbours
+56d50c	56e2a4	CosmosLib/scriptManager.cc	engine,mission	neighbours
+56e2a4	56e32c	CosmosLib/scriptSymbolTable.cc	engine,mission	file name
+56e32c	5745c8	CosmosLib/ska.cc	animation,engine	file name
+5745c8	574e28	CosmosLib/unnamed/object_246	animation,engine	position
+574e28	574fc4	CosmosLib/skeleton.cc	animation,engine	file name
+574fc4	5750a4	CosmosLib/SkinModel.cc	engine,graphics	file name
+5750a4	5754d0	CosmosLib/unnamed/cSnapToWall_RoomToMove_Detector	actors,engine	class name
+5754d0	57583c	CosmosLib/system.cc	engine,system	neighbours
+57583c	5759e8	CosmosLib/texman.cc	engine,graphics	neighbours
+5759e8	575a24	CosmosLib/texture.cc	engine,graphics	file name
+575a24	575f28	CosmosLib/updateScheduler.cc	engine,system	file name
+575f28	575f64	CosmosLib/volatileMemMan.cc	engine,system	file name
+575f64	5761a8	CosmosLib/WeatherFX.cc	engine,graphics	file name
+5761a8	576458	CosmosLib/XHalPSP.cc	engine,graphics	neighbours
+576458	576500	CosmosLib/xlib.cc	engine,system	file name
+576500	57659c	CosmosLib/BloodModelPSP.cc	actors,engine	neighbours
+57659c	5766b4	CosmosLib/unnamed/cCollisionOctree	engine,physics	class name
+5766b4	577758	CosmosLib/unnamed/cCurrent	engine,physics	class name
+577758	577a74	CosmosLib/currentSphere.cc	engine,physics	file name
+577a74	579030	CosmosLib/geometricContextDetection.cc	actors,engine	neighbours
+579030	5790cc	CosmosLib/geometricContextDetection.cc	engine,online_play	neighbours
+5790cc	579114	CosmosLib/geometricContextDetection.cc	actors,engine	neighbours
+579114	5796b8	CosmosLib/Hgz.cc	engine,graphics	file name
+5796b8	57984c	CosmosLib/unnamed/object_267	engine,unclassified	position
+57984c	57a264	CosmosLib/Man_PSP.cc	actors,engine	file name
+57a264	57a478	CosmosLib/current.cc	engine,physics	neighbours
+57a478	57a588	CosmosLib/current.cc	engine,resources	neighbours
+57a588	57a664	Unknown/unnamed/std.bad_alloc	system,unclassified	class name
+57a664	57aa80	Havok/unnamed/hkDefaultError	havok,middleware,physics	class name
+57aa80	57baf0	Havok/hkError.cpp	havok,middleware,physics	file name
+57baf0	57bf38	Havok/hkPspSocket.cpp	havok,middleware,physics	neighbours
+57bf38	57bf94	Havok/unnamed/hkBoxShape	havok,middleware,physics	class name
+57bf94	57bff0	Havok/unnamed/hkCapsuleShape	havok,middleware,physics	class name
+57bff0	57c07c	Havok/unnamed/hkConvexPieceMeshShape	havok,middleware,physics	class name
+57c07c	57c108	Havok/unnamed/hkConvexPieceShape	havok,middleware,physics	class name
+57c108	57c1f4	Havok/unnamed/hkConvexTransformShape	havok,middleware,physics	class name
+57c1f4	57c2e0	Havok/unnamed/hkConvexTranslateShape	havok,middleware,physics	class name
+57c2e0	57c3f8	Havok/unnamed/hkConvexVerticesShape	havok,middleware,physics	class name
+57c3f8	57c454	Havok/unnamed/hkCylinderShape	havok,middleware,physics	class name
+57c454	57c66c	Havok/unnamed/hkFastMeshShape	havok,middleware,physics	class name
+57c66c	57c758	Havok/unnamed/hkListShape	havok,middleware,physics	class name
+57c758	57c814	Havok/unnamed/hkMultiRayShape	havok,middleware,physics	class name
+57c814	57c870	Havok/unnamed/hkMultiSphereShape	havok,middleware,physics	class name
+57c870	57c928	Havok/unnamed/hkPlaneShape	havok,middleware,physics	class name
+57c928	57cad0	Havok/unnamed/hkSimpleMeshShape	havok,middleware,physics	class name
+57cad0	57cbe8	Havok/unnamed/hkSphereShape	havok,middleware,physics	class name
+57cbe8	57ccd4	Havok/unnamed/hkTransformShape	havok,middleware,physics	class name
+57ccd4	57cd30	Havok/unnamed/hkTriangleShape	havok,middleware,physics	class name
+57cd30	57ce1c	Havok/unnamed/hkTriSampledHeightFieldBvTreeShape	havok,middleware,physics	class name
+57ce1c	57ce78	Havok/unnamed/hkBoxBoxAgent	havok,middleware,physics	class name
+57ce78	57d69c	Havok/unnamed/hkBvAgent	havok,middleware,physics	class name
+57d69c	57e090	Havok/unnamed/hkBvTreeAgent	havok,middleware,physics	class name
+57e090	57e940	Havok/unnamed/hkSymmetricAgent_hkMoppAgent	havok,middleware,physics	class name
+57e940	57eedc	Havok/unnamed/hkBvTreeStreamAgent	havok,middleware,physics	class name
+57eedc	57ef38	Havok/unnamed/hkCapsuleCapsuleAgent	havok,middleware,physics	class name
+57ef38	57fae4	Havok/unnamed/hkCapsuleTriangleAgent	havok,middleware,physics	class name
+57fae4	580b68	Havok/unnamed/hkConvexListAgent	havok,middleware,physics	class name
+580b68	581c2c	Havok/unnamed/hkGskfAgent	havok,middleware,physics	class name
+581c2c	5829b4	Havok/unnamed/hkListAgent	havok,middleware,physics	class name
+5829b4	583248	Havok/unnamed/hkMultiSphereAgent	havok,middleware,physics	class name
+583248	583e74	Havok/unnamed/hkMultiSphereTriangleAgent	havok,middleware,physics	class name
+583e74	583ed0	Havok/unnamed/hkNullAgent	havok,middleware,physics	class name
+583ed0	583f2c	Havok/unnamed/hkPhantomAgent	havok,middleware,physics	class name
+583f2c	58458c	Havok/unnamed/hkShapeCollectionAgent	havok,middleware,physics	class name
+58458c	584aec	Havok/unnamed/hkSphereBoxAgent	havok,middleware,physics	class name
+584aec	58566c	Havok/unnamed/hkSphereCapsuleAgent	havok,middleware,physics	class name
+58566c	5856c8	Havok/unnamed/hkSphereSphereAgent	havok,middleware,physics	class name
+5856c8	5860a4	Havok/unnamed/hkSphereTriangleAgent	havok,middleware,physics	class name
+5860a4	58681c	Havok/unnamed/hkTransformAgent	havok,middleware,physics	class name
+58681c	586884	Havok/unnamed/hkShapeCollection	havok,middleware,physics	class name
+586884	5868e0	Havok/unnamed/hkBallAndSocketConstraintData	havok,middleware,physics	class name
+5868e0	58693c	Havok/unnamed/hkHingeConstraintData	havok,middleware,physics	class name
+58693c	586aa8	Havok/unnamed/hkLinearParametricCurve	havok,middleware,physics	class name
+586aa8	586b04	Havok/unnamed/hkPointToPathConstraintData	havok,middleware,physics	class name
+586b04	586b60	Havok/unnamed/hkPrismaticConstraintData	havok,middleware,physics	class name
+586b60	586bbc	Havok/unnamed/hkWheelConstraintData	havok,middleware,physics	class name
+586bbc	586d3c	Havok/unnamed/hkBreakableConstraintData	havok,middleware,physics	class name
+586d3c	586d98	Havok/unnamed/hkBallSocketChainData	havok,middleware,physics	class name
+586d98	586df4	Havok/unnamed/hkHingeLimitsData	havok,middleware,physics	class name
+586df4	586f08	Havok/unnamed/hkPoweredChainData	havok,middleware,physics	class name
+586f08	586f64	Havok/unnamed/hkSpringDamperConstraintMotor	havok,middleware,physics	class name
+586f64	586fc0	Havok/unnamed/hkVelocityConstraintMotor	havok,middleware,physics	class name
+586fc0	58701c	Havok/unnamed/hkPulleyConstraintData	havok,middleware,physics	class name
+58701c	587238	Havok/unnamed/hkEntity	havok,middleware,physics	class name
+587238	58734c	Havok/unnamed/hkFakeRigidBodyDeactivator	havok,middleware,physics	class name
+58734c	5873a8	Havok/unnamed/hkSpatialRigidBodyDeactivator	havok,middleware,physics	class name
+5873a8	587414	Havok/unnamed/hkBoxMotion	havok,middleware,physics	class name
+587414	587490	Havok/unnamed/hkKeyframedRigidMotion	havok,middleware,physics	class name
+587490	58763c	Havok/hkWorld.cpp	havok,middleware,physics	file name
+58763c	5876f4	Havok/unnamed/hkBroadPhaseBorder	havok,middleware,physics	class name
+5876f4	587b30	Havok/unnamed/hkSimulation	havok,middleware,physics	class name
+587b30	587b8c	Havok/unnamed/hkBroadPhaseBorderListener	havok,middleware,physics	class name
+587b8c	587ca0	Havok/unnamed/hkReportContactMgr	havok,middleware,physics	class name
+587ca0	587cfc	Havok/unnamed/hkSimpleConstraintContactMgr	havok,middleware,physics	class name
+587cfc	587d58	Havok/unnamed/hkSimpleContactConstraintData	havok,middleware,physics	class name
+587d58	587db4	Havok/unnamed/hkSimulationIsland	havok,middleware,physics	class name
+587db4	587fe0	Havok/unnamed/object_344	havok,middleware,physics	position
+587fe0	5880f8	Havok/unnamed/object_345	havok,middleware,physics	position
+5880f8	58861c	Havok/unnamed/object_346	havok,middleware,physics	position
+58861c	588780	Havok/unnamed/object_347	havok,middleware,physics	position
+588780	5887dc	Havok/hkMoppSphereVirtualMachine.cpp	havok,middleware,physics	neighbours
+5887dc	588c8c	Havok/unnamed/hkBinaryPackfileReader	havok,middleware,physics	class name
+588c8c	588e64	Havok/unnamed/hkFinishLoadedObjectRegistry	havok,middleware,physics	class name
+588e64	588ec0	Havok/hkObjectInspector.cpp	havok,middleware,physics	file name
+588ec0	589040	Havok/hkStructureLayout.cpp	havok,middleware,physics	file name
+589040	5890bc	Havok/unnamed/hkAngularDashpotAction	havok,middleware,physics	class name
+5890bc	589138	Havok/unnamed/hkDashpotAction	havok,middleware,physics	class name
+589138	5891b4	Havok/unnamed/hkMotorAction	havok,middleware,physics	class name
+5891b4	589230	Havok/unnamed/hkReorientAction	havok,middleware,physics	class name
+589230	5892ac	Havok/unnamed/hkSpringAction	havok,middleware,physics	class name
+5892ac	5893e0	Havok/unnamed/hkDisableEntityCollisionFilter	havok,middleware,physics	class name
+5893e0	58945c	Havok/unnamed/hkPairwiseCollisionFilter	havok,middleware,physics	class name
+58945c	5894b8	Havok/unnamed/hkPhysicsData	havok,middleware,physics	class name
+5894b8	58983c	Havok/unnamed/hkSerializedDisplayMarkerList	havok,middleware,physics	class name
+58983c	589898	Havok/unnamed/hkNullBroadPhaseListener	havok,middleware,physics	class name
+589898	589a9c	Havok/unnamed/hkBinaryAction	havok,middleware,physics	class name
+589a9c	58a034	Havok/unnamed/object_364	havok,middleware,physics	position
+58a05c	58a394	SFGame/Searchlight.cpp	game,world	file name
+58a39c	58a434	SFGame/unnamed/cActivateBodyTossMsg	game,unclassified	class name
+58a43c	58a4dc	SFGame/actor.cc	actors,game	file name
+58a5c4	58a6bc	SFGame/ai.cc	actors,game	neighbours
+58a6f8	58ab68	SFGame/unnamed/cAreaEffect	game,weapons	class name
+58abe8	58ac18	SFGame/areaEffect.cc	game,weapons	file name
+58acac	58b424	SFGame/backpack.cc	game,weapons	file name
+58b428	58b478	SFGame/unnamed/cBeamMsg	game,weapons	class name
+58b484	58b5c0	SFGame/unnamed/cSingleton_cBlastMgr	game,weapons	class name
+58b5d4	58b6f0	SFGame/unnamed/cBullet	game,weapons	class name
+58b73c	58b754	SFGame/callouts.cc	game,ui	file name
+58b764	58b904	SFGame/camMgrGame.cc	camera,game	file name
+58b918	58ba88	SFGame/carryBomb.cc	game,weapons	file name
+58ba8c	58bac8	SFGame/Checkpoint.cc	game,mission	file name
+58bb14	58bf70	SFGame/cinematicSystem.cc	game,mission	file name
+58bf78	58c008	SFGame/unnamed/cDamageObj	game,weapons	class name
+58c134	58c230	SFGame/Darts.cc	game,weapons	file name
+58c23c	58c31c	SFGame/DU_Container.cc	game,mission	file name
+58c324	58c3b4	SFGame/unnamed/cEdgeBoxGOBJ	game,world	class name
+58c3f4	58c904	SFGame/Elevator.cc	game,world	file name
+58c90c	58d0e0	SFGame/unnamed/cEnvSettings	game,graphics	class name
+58d0ec	58d1d4	SFGame/escalator.cc	game,world	file name
+58d1e4	58d374	SFGame/unnamed/cFireObj	game,graphics	class name
+58d384	58d514	SFGame/unnamed/cFireEffectTriggerObj	game,graphics	class name
+58d51c	58d5b8	SFGame/flashlight.cc	game,weapons	file name
+58d618	58dca0	SFGame/game.cc	game,system	file name
+58dccc	58e05c	SFGame/unnamed/cGameCamera	camera,game	class name
+58e12c	58f0e0	SFGame/GameGOBJ.cc	game,world	file name
+58f3cc	58f5e4	SFGame/gameGobjController.cc	game,world	file name
+58f5fc	58f7ac	SFGame/unnamed/cGameLight	game,graphics	class name
+58f7d4	58fa20	SFGame/GamePlayManager.cc	game,mission	neighbours
+58fa7c	590160	SFGame/gameSound.cc	audio,game	file name
+5901b8	59089c	SFGame/Generator.cc	game,mission	file name
+590b40	590c54	SFGame/grenade.cc	game,weapons	file name
+590c58	590c94	SFGame/unnamed/Gui.GuiCompletedMission	game,ui	class name
+590c98	590cd4	SFGame/GuiEquipmentModify.cc	game,ui	file name
+590d18	591160	SFGame/GuiGameScreen.cc	game,ui	file name
+59116c	591244	SFGame/GuiKeypad.cc	game,ui	file name
+591258	5913c0	SFGame/GuiPattern.cc	game,ui	file name
+5913c4	591414	SFGame/unnamed/Gui.GuiQuickChat	game,ui	class name
+59141c	591494	SFGame/unnamed/Gui.GuiStartMenu	game,ui	class name
+591500	591b70	SFGame/hotbox.cc	actors,game	file name
+591bec	591ed4	SFGame/hud.cc	game,ui	file name
+591edc	591f7c	SFGame/unnamed/cRADAR_GOBJ	game,ui	class name
+591f84	592024	SFGame/unnamed/cHudWeapon	game,ui	class name
+59209c	592b7c	SFGame/hudTargets.cc	game,ui	file name
+592d34	592fa8	SFGame/humanCombat.cc	actors,game	file name
+5930c0	593150	SFGame/humanGadgets.cc	actors,game	file name
+593280	593328	SFGame/humanMelee.cc	actors,game	file name
+593328	593334	SFGame/humanMines.cc	actors,game	file name
+59350c	5959dc	SFGame/unnamed/Human	actors,game	class name
+5959e0	595a28	SFGame/unnamed/cInputMapLoadMsg	game,input	class name
+595a3c	595ba0	SFGame/inventory.cc	game,weapons	file name
+595ba8	595c20	SFGame/Loader.cc	game,resources	neighbours
+595c28	595ca0	SFGame/machine.cc	game,world	file name
+595ca0	595cdc	SFGame/unnamed/object_116	game,unclassified	position
+595cf8	595d9c	SFGame/unnamed/cMeleeContextMsg	game,weapons	class name
+595e2c	5968fc	SFGame/NIEvent.cc	game,mission	neighbours
+596910	596abc	SFGame/unnamed/cNode	game,mission	class name
+596ad4	596c80	SFGame/npc.cc	actors,game	file name
+596c9c	596ea4	SFGame/NpcGoal.cc	actors,game	file name
+596ed8	597434	SFGame/NpcInteraction.cc	actors,game	neighbours
+59777c	59bea8	SFGame/npcScript.cc	actors,game	neighbours
+59bec0	59c098	SFGame/NpcState.cc	actors,game	file name
+59c14c	59d0a0	SFGame/Objective.cc	game,mission	file name
+59d15c	59e004	SFGame/player.cc	actors,game	neighbours
+59e0a8	59e0f0	SFGame/unnamed/cPlayerCamera	actors,game	class name
+5a979c	5b2db0	SFGame/unnamed/cPlayerController	actors,game	class name
+5b2db8	5b2e30	SFGame/PlayerController.cc	actors,game	file name
+5b2ec4	5b30f8	SFGame/playerControls.cc	actors,game	file name
+5b3388	5b34d8	SFGame/unnamed/cPlayerControlsBaseListener	actors,game	class name
+5b3538	5b3550	SFGame/unnamed/cPlayerSinglePlayer	actors,game	class name
+5b3550	5b35d0	SFGame/unnamed/cSingleton_cMemCard	game,resources	class name
+5b36f0	5b375c	SFGame/SaveData.cc	game,resources	file name
+5b3774	5b3934	SFGame/unnamed/cScriptMineMsg	game,mission	class name
+5b3944	5b3a6c	SFGame/unnamed/ScriptPriv.cNodeList	game,mission	class name
+5b3bb4	5b54b8	SFGame/scriptUtils.cc	game,mission	file name
+5b5588	5b63e4	SFGame/SKATgame.cc	audio,game	file name
+5b63e4	5b63f0	SFGame/unnamed/cSnapToWallListener	actors,game	class name
+5b63fc	5b64f8	SFGame/SpecFxDefs.cc	game,graphics	file name
+5b6520	5b6874	SFGame/tank.cc	game,world	neighbours
+5b6884	5b69ac	SFGame/targetManager.cc	game,weapons	file name
+5b6a04	5b6f24	SFGame/team.cc	actors,game	neighbours
+5b6fd4	5b7d98	SFGame/turret.cc	game,weapons	neighbours
+5b7de4	5b7ec8	SFGame/unnamed/cSyncBar	game,ui	class name
+5b7f64	5b8a08	SFGame/WaterFx.cc	game,graphics	file name
+5b8a0c	5b8a40	SFGame/WeaponDatabase.cc	game,weapons	file name
+5b8a80	5b8b28	SFGame/WeaponManager.cc	game,weapons	file name
+5b8b40	5b8ce0	SFGame/WeatherFXGame.cc	game,graphics	file name
+5b8ce8	5b8d80	SFGame/WpnDTU.cc	game,weapons	neighbours
+5b9014	5b9140	SFGame/WpnGun.cc	game,weapons	file name
+5b91f4	5b9230	SFGame/WpnMineAP.cc	game,weapons	neighbours
+5b936c	5b93d8	SFGame/WpnMineBB.cc	game,weapons	file name
+5b9480	5b94b0	SFGame/WpnMineClay.cc	game,weapons	file name
+5b94b0	5b94bc	SFGame/unnamed/cStickyMine	game,weapons	class name
+5b94bc	5b94f8	SFGame/WpnMineTrip.cc	game,weapons	file name
+5b94f8	5b9534	SFGame/WpnRadarSensor.cc	game,weapons	file name
+5b963c	5b96c0	SFGame/WpnRTL.cc	game,weapons	file name
+5b97b0	5b97f8	SFGame/WpnSoundDecoy.cc	game,weapons	file name
+5b999c	5b9a50	SFGame/wpnUberRifle.cc	game,weapons	file name
+5b9a80	5b9a98	SFGame/WpnZipline.cc	game,weapons	file name
+5b9a98	5b9aa4	CosmosLib/callback.cc	engine,system	neighbours
+5b9acc	5b9dac	CosmosLib/unnamed/nMSGLIB.cDamageMsg	engine,unclassified	class name
+5b9db0	5b9df8	CosmosLib/unnamed/cFlashlightMsg	engine,unclassified	class name
+5b9e14	5ba020	CosmosLib/gameobj.cc	engine,world	neighbours
+5ba024	5ba060	CosmosLib/globalization.cc	engine,ui	file name
+5ba0f4	5bac48	CosmosLib/gobj.cc	engine,world	file name
+5bac4c	5bac88	CosmosLib/unnamed/object_215	engine,unclassified	position
+5bac90	5bad20	CosmosLib/humanCollision.cc	actors,engine	file name
+5bad78	5bada8	CosmosLib/humanRagDoll.cc	actors,engine	file name
+5bb108	5bb210	CosmosLib/unnamed/object_224	engine,unclassified	position
+5bb218	5bb290	CosmosLib/particleSystem.cc	engine,graphics	neighbours
+5bb2e4	5bbcdc	CosmosLib/unnamed/object_236	engine,unclassified	position
+5bbd30	5bc3a8	CosmosLib/scriptManager.cc	engine,mission	neighbours
+5bc3b0	5bc440	CosmosLib/skybox.cc	engine,graphics	neighbours
+5bc448	5bc4e0	CosmosLib/specfx.cc	engine,unclassified	file name
+5bc4e4	5bc52c	CosmosLib/unnamed/cWaterFxBase	engine,unclassified	class name
+5bc5ac	5bce74	CosmosLib/unnamed/cCurrent	engine,physics	class name

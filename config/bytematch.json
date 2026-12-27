@@ -1,4 +1,4 @@
 {
-  "NPUG80173": {"title": "US main game, LS.PRX", "functions": "config/ls/functions.tsv", "matched": "config/ls/matched.tsv"},
-  "NPUG80173_PVP": {"title": "US multiplayer, LS_PVP.PRX", "functions": "config/ls_pvp/functions.tsv", "matched": "config/ls_pvp/matched.tsv"}
+  "NPUG80173": {"title": "US main game, LS.PRX", "functions": "config/ls/functions.tsv", "matched": "config/ls/matched.tsv", "units": "config/ls/report_units.tsv"},
+  "NPUG80173_PVP": {"title": "US multiplayer, LS_PVP.PRX", "functions": "config/ls_pvp/functions.tsv", "matched": "config/ls_pvp/matched.tsv", "units": "config/ls_pvp/report_units.tsv"}
 }
