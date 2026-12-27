@@ -4,12 +4,16 @@ The tools split a relocatable PSP module (PRX) from your own ISO into
 assembly, then assemble, link and pack it again. They finish by comparing the
 result with the original file.
 
-**Verified for `LS.PRX`: the rebuilt file is byte-identical, all 8,556,628
-bytes, SHA-1 `123e15ec6c05ce7ba2311ccb28eff43daee6860d`.** No bytes differ.
-This includes the headers and every relocation entry, in the original order.
+**Both modules rebuild byte-identically**, including the headers and every
+relocation entry in the original order:
 
-An identical rebuild proves the split. It does not mean that any code is
-decompiled.
+| Module | Bytes | SHA-1 of the rebuilt file |
+|---|---:|---|
+| `ls` (`LS.PRX`) | 8,556,628 | `123e15ec6c05ce7ba2311ccb28eff43daee6860d` |
+| `ls_pvp` (`LS_PVP.PRX`) | 9,223,696 | `d494fe09aec61861be603610bb6bef2767d0f9b6` |
+
+An identical rebuild proves the split. It does not say how much is decompiled;
+`tools/progress.py` does.
 
 ## Commands
 
@@ -28,6 +32,29 @@ the output has the SHA-1 in `config/ls/module.json`. `asm/`, `build/` and
 
 The first build of a module on a Windows drive (WSL or a mounted folder) can
 take several minutes. If it is interrupted, run it again; it continues.
+
+## Functions from C
+
+`match.py` compiles the sources listed in `config/<module>/units.json` with SNC
+and compares every function: size, words, relocation types and relocated
+addresses. With `--save` it writes `matched.tsv`.
+
+```
+python3 tools/match.py ls --save
+python3 tools/split.py ls
+python3 tools/build.py ls
+python3 tools/progress.py --verify
+```
+
+`split.py` leaves the functions in `matched.tsv` out of the assembly, and
+`build.py` links the compiler's own code in their place. **With the first 133 C
+functions linked this way, `LS.PRX` is still byte-identical.**
+
+The compiler is a Windows program, so run these steps in WSL. Put it in
+`local/compilers/pspsnc_1.2.7503.0/`.
+
+`match.py` cannot check functions that use constants or strings the compiler
+places in its own data section. It reports them and does not count them.
 
 ## Use it for another game
 

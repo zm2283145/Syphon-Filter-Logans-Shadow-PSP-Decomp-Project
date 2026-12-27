@@ -88,6 +88,7 @@ class Splitter:
         self.p = Prx(module.fetch())
         self.a = Analysis(self.p)
         self.names = module.load_symbols()
+        self.matched = module.matched()
         self.collect_labels()
 
     def collect_labels(self):
@@ -147,11 +148,21 @@ class Splitter:
                 branch_labels.add(x + 4 + (((w & 0xFFFF) ^ 0x8000) - 0x8000) * 4)
         fi = bisect_left(a.starts, start)
         x = start
+        part = 0
+        self.parts = ['.piece']
         while x < end:
             while fi < len(a.starts) and a.starts[fi] < x:
                 fi += 1
             if fi < len(a.starts) and a.starts[fi] == x:
                 f = a.funcs[fi]
+                if x in self.matched:
+                    # The compiled C function goes here at link time.
+                    part += 1
+                    self.parts += [{'c': x}, f'.piece{part}']
+                    out.append(f'\n/* 0x{x:X}: from C */\n'
+                               f'.section .piece{part},"ax",@progbits')
+                    x = f.end
+                    continue
                 out.append(f'\n/* size 0x{f.end - f.start:X} */\n'
                            f'.type {labels[x]}, @function')
             if x in labels:
@@ -321,7 +332,10 @@ class Splitter:
                     n = self.labels[hi]
                     body += f'.globl {n}\n{n}:\n'
                 self.write(rel, head, lo, hi, body)
-                names.append(rel)
+                if sec.name == '.text':
+                    names.append([rel, *self.parts])
+                else:
+                    names.append([rel, '.piece'])
             pieces[sec.name] = names
         self.layout(layout, pieces)
         current = {os.path.normpath(rel) for rel, _, _ in self.files}
@@ -358,6 +372,8 @@ class Splitter:
                 'pieces': pieces.get(s.name) if s.alloc else None})
         names = p.sections[p.shstrndx].data
         d['shstrtab'] = names.decode('ascii')
+        d['matched'] = {self.labels[x]: x for x in self.matched}
+        d['labels'] = {x: n for x, n in self.labels.items()}
         d['outside'] = {n: [t, seg] for (t, seg), n in self.outside.items()}
         d['segbase'] = p.segbase
         d['pins'] = self.pins()

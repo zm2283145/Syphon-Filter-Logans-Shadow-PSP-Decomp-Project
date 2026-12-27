@@ -20,6 +20,7 @@ from project import Module, as_flags, tool
 from relorder import order
 
 SHT_NOBITS, SHT_PSPREL = 8, 0x700000A0
+RELOC = {2: 'R_MIPS_32', 4: 'R_MIPS_26', 5: 'R_MIPS_HI16', 6: 'R_MIPS_LO16'}
 
 
 def member(rel):
@@ -31,7 +32,7 @@ def assemble(m, layout, jobs):
     inc = os.path.join(m.asm, 'macro.inc')
     todo, objs = [], []
     for s in layout['sections']:
-        for rel in s['pieces'] or []:
+        for rel, *_ in s['pieces'] or []:
             src = os.path.join(m.asm, rel)
             obj = os.path.join(obj_dir, member(rel))
             objs.append(obj)
@@ -50,6 +51,7 @@ def assemble(m, layout, jobs):
         if r.returncode == 0:
             os.replace(part, obj)
         return r.returncode, r.stderr
+    todo += c_functions(m, layout, objs)
     with ThreadPoolExecutor(jobs) as pool:
         for code, err in pool.map(one, todo):
             if err:
@@ -62,6 +64,50 @@ def assemble(m, layout, jobs):
     if todo or not os.path.exists(lib) or \
             os.path.getmtime(lib) < max(map(os.path.getmtime, objs)):
         write_archive(lib, objs)
+
+
+def c_functions(m, layout, objs):
+    """Compile the C units and give every matched function its own section.
+
+    The bytes come from the compiler's object, never from the original file.
+    Symbols are renamed to the labels that this module's assembly uses.
+    """
+    from snc import read_object, unit_object, units
+    need = {a: n for n, a in layout['matched'].items()}
+    labels = {int(a): n for a, n in layout['labels'].items()}
+    todo = []
+    for unit in units(m.name) if need else []:
+        obj = unit_object(m.name, unit)
+        text = ''
+        for name, f in read_object(obj).items():
+            addr = m.c_address(name)
+            if addr not in need:
+                continue
+            label = need.pop(addr)
+            text += f'.section .c.{addr:08X},"ax",@progbits\n' \
+                    f'.type {label}, @function\n.globl {label}\n{label}:\n'
+            for i, w in enumerate(f.words):
+                if i * 4 in f.rels:
+                    typ, sym = f.rels[i * 4]
+                    a = m.c_address(sym)
+                    if a is None:
+                        sys.exit(f'{name}: address of {sym} is not known')
+                    text += f'.reloc ., {RELOC[typ]}, {labels.get(a) or sym}\n'
+                text += f'.word 0x{w:08X}\n'
+        src = obj[:-2] + '.s'
+        out = os.path.join(m.build, 'obj', 'c_' + os.path.basename(obj))
+        old = open(src).read() if os.path.exists(src) else None
+        if old != text:
+            with open(src, 'w') as fh:
+                fh.write(text)
+        if old != text or not os.path.exists(out):
+            todo.append((src, out))
+        objs.append(out)
+    if need:
+        sys.exit('no C source defines ' + ', '.join(need.values()))
+    if layout['matched']:
+        print(f'{len(layout["matched"])} functions come from C')
+    return todo
 
 
 def write_archive(lib, objs):
@@ -100,8 +146,12 @@ def link(m, layout):
         b = layout['segbase'][seg]
         lines.append(f'  . = ALIGN(. + {b:#x}, {s["align"]}) - {b:#x};')
         lines.append(f'  "{s["name"]}" . : SUBALIGN(1)\n  {{')
-        for rel in s['pieces']:
-            lines.append(f'    objects.a:{member(rel)}(.piece)')
+        for rel, *parts in s['pieces']:
+            for part in parts:
+                if isinstance(part, dict):
+                    lines.append(f'    *(.c.{part["c"]:08X})')
+                else:
+                    lines.append(f'    objects.a:{member(rel)}({part})')
         lines.append('  }')
     for name, (addr, tseg) in layout['outside'].items():
         lines.append(f'  {name} = 0x{addr - layout["segbase"][tseg] & 0xFFFFFFFF:X};')

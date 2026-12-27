@@ -1,0 +1,18 @@
+[
+  {
+    "source": "src/unsorted/shared_a.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/shared_b.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/shared_c.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_a.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  }
+]

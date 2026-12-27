@@ -6,6 +6,7 @@ config/<module>/module.json and gets the asm/, build/ and local/ folders.
 import hashlib
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -15,6 +16,9 @@ ROOT = os.path.abspath(os.environ.get(
     'DECOMP_ROOT', os.path.join(os.path.dirname(__file__), '..')))
 # Python packages may live in local/py instead of a virtual environment.
 sys.path.append(os.path.join(ROOT, 'local', 'py'))
+
+
+AUTO_NAME = re.compile(r'(?:func|D|L|jtbl)_([0-9A-F]{8})$')
 
 
 def path(*parts):
@@ -47,11 +51,39 @@ class Module:
             fh.write(data)
         return self.original
 
-    def load_symbols(self):
-        """Return {address: (name, type)} from the committed symbol file."""
+    def c_address(self, name):
+        """Address of a name used in C, or None.
+
+        func_00228A24 and D_006765A0 carry their address.  A module with
+        "c_symbols" shares its sources with another module; there, only the
+        names in that file have an address.
+        """
+        if not hasattr(self, '_c'):
+            own = self.cfg.get('c_symbols')
+            table = path('config', self.name, own) if own else self.symbols
+            self._c = {n: a for a, (n, _) in self.load_symbols(table).items()}
+        if name in self._c:
+            return self._c[name]
+        m = AUTO_NAME.match(name)
+        return int(m[1], 16) if m and not self.cfg.get('c_symbols') else None
+
+    def matched(self):
+        """{address: name} from config/<module>/matched.tsv."""
         out = {}
-        if os.path.exists(self.symbols):
-            with open(self.symbols) as fh:
+        p = path('config', self.name, 'matched.tsv')
+        if os.path.exists(p):
+            with open(p) as fh:
+                for line in fh.read().splitlines()[1:]:
+                    addr, _, name = line.split('\t')
+                    out[int(addr, 16)] = name
+        return out
+
+    def load_symbols(self, file=None):
+        """Return {address: (name, note)} from a committed symbol file."""
+        out = {}
+        file = file or self.symbols
+        if os.path.exists(file):
+            with open(file) as fh:
                 for line in fh:
                     line = line.split('//')
                     body = line[0].strip()
