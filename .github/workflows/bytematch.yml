@@ -1,0 +1,31 @@
+# Uploads one objdiff-format report per version for ByteMatch.
+# The reports come from committed lists; no game files or compiler are used here.
+name: ByteMatch report
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the reports
+        run: python3 tools/bytematch.py --out build/bytematch
+      - name: Upload NPUG80173
+        uses: actions/upload-artifact@v4
+        with:
+          name: NPUG80173_report
+          path: build/bytematch/NPUG80173/report.json
+          if-no-files-found: error
+      - name: Upload NPUG80173_PVP
+        uses: actions/upload-artifact@v4
+        with:
+          name: NPUG80173_PVP_report
+          path: build/bytematch/NPUG80173_PVP/report.json
+          if-no-files-found: error
