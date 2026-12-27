@@ -43,3 +43,34 @@ functions independently. The two agree on all but these:
 
 Boundaries in library code that GCC built are less certain than in game code,
 because no jump table or pointer confirms some of them.
+
+## Library and game code
+
+```
+python3 tools/objects.py ls --save
+```
+
+This writes `objects.tsv`: one row for each original object file, with its
+pieces of `.text`, size, compiler style and likely owner. The boundaries come
+from the relocation order (see [pipeline.md](pipeline.md)), so they are real.
+The objects are in roughly alphabetical order: actor, AI, area effect,
+backpack, beam, blast, bullet. A source file name can often be guessed from the
+classes in an object and its neighbours.
+
+| `LS.PRX` | Functions | Bytes |
+|---|---:|---:|
+| game | 24,545 | 4,604,660 |
+| Havok | 3,672 | 1,145,672 |
+| 989snd link code | 222 | 25,036 |
+| unknown | 409 | 179,860 |
+
+The owner is a **guess** by class names and strings:
+
+- Two neighbouring objects without a visible boundary are listed as one. In
+  `LS.PRX` this affects the libraries near the end of `.text`. The Havok row
+  marked `mixed` also contains code from other libraries, such as the C
+  library, the Sony SDK and probably the sound library.
+- In `LS_PVP.PRX` most of the library code is one such row, so its totals say
+  little.
+- `compiler` is `snc` when at least 90% of register copies use `or`, `gcc` when
+  they use `addu`, and otherwise `mixed`.

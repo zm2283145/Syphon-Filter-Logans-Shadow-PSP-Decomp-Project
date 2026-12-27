@@ -114,7 +114,6 @@ void func_0000438C(void) {}
 void func_00004394(void) {}
 void func_000043D4(void) {}
 void func_000043DC(void) {}
-void *func_00004B14(void *self) { return self; }
 void func_00004B50(void) {}
 void *func_00004B58(void *self) { return self; }
 s32 func_00006DB4(void) { return 0; }
@@ -233,7 +232,6 @@ void func_0001178C(void) {}
 void func_00011794(void) {}
 s32 func_000117A8(void) { return 0; }
 s32 func_000118D8(void) { return 0; }
-void *func_00016F40(void *self) { return self; }
 void *func_00016F48(void *self) { return self; }
 void *func_000171EC(void *self) { return self; }
 void *func_0001737C(void *self) { return self; }
@@ -693,7 +691,6 @@ s32 func_0003FE68(void) { return 4; }
 s32 func_0003FE70(void) { return 1; }
 s32 func_0003FFFC(void) { return 5; }
 s32 func_00040004(void) { return 0; }
-void *func_000413E8(void *self) { return self; }
 void *func_00041508(void *self) { return self; }
 s32 func_00043268(void) { return 1; }
 void func_00043270(void) {}
@@ -806,7 +803,6 @@ f32 func_0004652C(void) { return 0.0f; }
 void func_00046534(void) {}
 void func_0004653C(void) {}
 s32 func_00046670(void) { return 1; }
-void *func_00047524(void *self) { return self; }
 s32 func_00047684(void) { return 1; }
 s32 func_0004768C(void) { return 1; }
 void func_00047694(void) {}
@@ -971,7 +967,6 @@ void func_00057EB8(void) {}
 void func_00057EC0(void) {}
 void func_00057FBC(void) {}
 void func_00057FC4(void) {}
-void *func_0005A06C(void *self) { return self; }
 void func_0005A168(void) {}
 void *func_0005A170(void *self) { return self; }
 void func_0005CC08(void) {}
@@ -1024,11 +1019,9 @@ void func_00063C94(void) {}
 void *func_00063E90(void *self) { return self; }
 void *func_000641AC(void *self) { return self; }
 s32 func_000650A4(void) { return 1; }
-void *func_00065674(void *self) { return self; }
 void *func_0006567C(void *self) { return self; }
 void func_00066354(void) {}
 void func_00067110(void) {}
-void *func_00067314(void *self) { return self; }
 void *func_00067848(void *self) { return self; }
 void *func_00067CA4(void *self) { return self; }
 void *func_0006850C(void *self) { return self; }
@@ -1416,7 +1409,6 @@ void func_00086DA8(void) {}
 void func_000871D4(void) {}
 void func_000871DC(void) {}
 void func_00087350(void) {}
-void *func_000884D4(void *self) { return self; }
 void func_000887B4(void) {}
 void *func_000887BC(void *self) { return self; }
 void *func_0008895C(void *self) { return self; }
@@ -1588,7 +1580,6 @@ void func_000C7448(void) {}
 void func_000C7450(void) {}
 void func_000C7460(void) {}
 s32 func_000C7AE4(void) { return 1; }
-void *func_000C8294(void *self) { return self; }
 void *func_000C829C(void *self) { return self; }
 void *func_000CC218(void *self) { return self; }
 void func_000CC31C(void) {}
@@ -1869,7 +1860,6 @@ void func_001276DC(void) {}
 s32 func_001276E4(void) { return 1; }
 void *func_001276EC(void *self) { return self; }
 s32 func_00127774(void) { return 1; }
-void *func_001287F4(void *self) { return self; }
 s32 func_0012B980(void) { return 1; }
 void *func_0012C6C8(void *self) { return self; }
 void func_0012C76C(void) {}
@@ -1972,7 +1962,6 @@ void func_00141DA0(void) {}
 void func_00141DA8(void) {}
 void func_00141DB0(void) {}
 s32 func_00141E54(void) { return 1; }
-void *func_00145CE8(void *self) { return self; }
 void *func_00145CF0(void *self) { return self; }
 void *func_001468F8(void *self) { return self; }
 void func_0014E78C(void) {}
@@ -2052,7 +2041,6 @@ void func_00151838(void) {}
 s32 func_001521DC(void) { return 0; }
 void func_00152474(void) {}
 void func_0015247C(void) {}
-void *func_00152704(void *self) { return self; }
 void *func_0015270C(void *self) { return self; }
 s32 func_001530D8(void) { return 0; }
 s32 func_001530E0(void) { return 1; }
@@ -2140,7 +2128,6 @@ void *func_00177178(void *self) { return self; }
 s32 func_00177200(void) { return 1; }
 s32 func_00178130(void) { return 0; }
 void func_00178474(void) {}
-void *func_0017A580(void *self) { return self; }
 void *func_0017A588(void *self) { return self; }
 void func_0017A868(void) {}
 void func_0017A890(void) {}
@@ -2187,7 +2174,6 @@ s32 func_00192B5C(void) { return -1; }
 s32 func_00192DBC(void) { return 1; }
 void *func_00192FB4(void *self) { return self; }
 void *func_00192FBC(void *self) { return self; }
-void *func_00194790(void *self) { return self; }
 void *func_00194798(void *self) { return self; }
 s32 func_00195E74(void) { return 0; }
 s32 func_00195E7C(void) { return 1; }
@@ -2277,7 +2263,6 @@ void func_001A2EC4(void) {}
 s32 func_001A2ECC(void) { return 0; }
 void *func_001A343C(void *self) { return self; }
 s32 func_001A3A14(void) { return 0; }
-void *func_001A47D8(void *self) { return self; }
 s32 func_001A7268(void) { return 1; }
 void func_001A7270(void) {}
 void func_001A7278(void) {}
@@ -2812,7 +2797,6 @@ void func_00213424(void) {}
 s32 func_0021342C(void) { return 0; }
 void func_00213434(void) {}
 void func_0021343C(void) {}
-void *func_00213B48(void *self) { return self; }
 void *func_00213B50(void *self) { return self; }
 void func_0021DB34(void) {}
 s32 func_0021DE14(void) { return 0; }
@@ -2885,7 +2869,6 @@ s32 func_00225504(void) { return 1; }
 s32 func_00226868(void) { return 1; }
 s32 func_00227884(void) { return 1; }
 s32 func_0022788C(void) { return 1; }
-void *func_00228BB4(void *self) { return self; }
 void *func_00228BBC(void *self) { return self; }
 void *func_00228E2C(void *self) { return self; }
 void *func_00228F74(void *self) { return self; }
@@ -4802,7 +4785,6 @@ void func_003B470C(void) {}
 void *func_003B4754(void *self) { return self; }
 void func_003B4B60(void) {}
 void func_003B4B68(void) {}
-void *func_003B4B7C(void *self) { return self; }
 f32 func_003BC8CC(void) { return 0.0f; }
 f32 func_003BC8D4(void) { return 0.0f; }
 void func_003BD080(void) {}

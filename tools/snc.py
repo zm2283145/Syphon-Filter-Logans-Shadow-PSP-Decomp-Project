@@ -107,7 +107,7 @@ def unit_object(module, unit, flags=None):
     if not ok:
         sys.exit(f'{unit["source"]} does not compile:\n{text}')
     if text.strip():
-        print(text.strip())
+        print(f"{unit['source']}: {text.count(': warning ')} compiler warnings")
     with open(stamp, 'w') as fh:
         fh.write(flags)
     return obj

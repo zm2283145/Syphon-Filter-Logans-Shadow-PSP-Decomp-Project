@@ -10,5 +10,133 @@
   {
     "source": "src/unsorted/shared_c.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_a.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls0_1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls0_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls2_1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls2_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls2_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls4.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls5.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls6.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls7.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_calls8.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls4.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls5.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls6.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls7.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_constant_calls8.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_destroy.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_destroy_base_1.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_destroy_base_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_destroy_havok.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_fields.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_globals.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_methods.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_scripts.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_strings.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_trivial.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/common_virtual_calls.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

@@ -1,0 +1,300 @@
+pieces	functions	size	compiler	owner	classes
+000000,5a6d10	84	3550	mixed	game	cSplinedMotion<cVector>,cSplinedMotion<cQuaternion>,cSplinedMotion<float>
+0022cc,5a7f94,5da684	140	4238	snc	game	cAreaEffect,cBackObj,PROPERTY_TWEAKER::Property<float>
+0062e0,5a8188,5da6e8	198	9df4	snc	game	cBackpack,cBackObj,cCrateRespawnMsg
+00fe60,5a83e4	30	2c84	snc	game	cBeamMsg,cCreateBlastMsg,cSingleton<cBlastMgr>
+012a88,5a8440,5da934	97	3258	snc	game	cBonusSystemPvP,cBonusSystem,PROPERTY_TWEAKER::Property<int>
+015a78,5a8564	92	5234	snc	game	cBullet,<unnamed>::cWaterGOBJ,cSingleton<cBulletManager>
+01ab80,5a8690,5daac4	128	651c	snc	game	cMeleeCam,cBaseCallout,cEdgeSnapCallout
+020db0,5a8964	214	4824	snc	game	cCarryBomb,cCheckpoint,cMeleeCam
+0254c0,5a8a78,5dac00	254	877c	snc	game	cDart,cDamageObj,cClimbBoxGOBJ
+02d808,5a8e40	18	296c	snc	game	cSingleton<cDecalMan>,cDecalMan
+02fea0,5a9114	8	57c	snc	game	cSingleton<cDialogBox>,cDialogBox
+0303e0,5a9150	33	f1c	snc	game	cDU_Container
+031230,5a921c	180	27c4	snc	game	cEditorNode,cEdgeBoxGOBJ,cDU_Container
+033998,5a9278	124	4980	snc	game	cElevatorGOBJ,cState,ElevatorReady_DoorsClosed
+0377e4,5a9dac	14	844	snc	game	cElevatorQueueMsg,cElevatorQueue
+037fcc,5db120	156	2800	snc	game	cEnvSettings,cEnvironmentEffectTriggerObj,cAmbientLight
+03a5ec,5a9e08	127	22e8	snc	game	cEscalator,cEnvironmentEffectTriggerObj,cFireObj
+03c878,5a9e64	111	1f44	snc	game	cFireEffectTriggerObj,cFireObj,cDazzleLight
+03e760,5a9ec0,5db300	30	2978	snc	game	cDazzleLight,cProjectedFlashlight,cOmniLight
+040f14,5aa078	42	1670	snc	game	cItemSelectObj,cGadgetSelectObj,cGadgetSelect
+0424f4,5aa108	131	90e8	snc	game	cGameSystem,<unnamed>::cNetSetGlobalTimeEventMsg,cCollisionModelList
+04aee4,5aa800	126	5158	snc	game	cGameCamera,cSplinedMotion_QuaternionLERP,cSplinedMotion_Scalar
+04f3d4,5ab468	32	1368	snc	game	Gui::GuiFrontendCanvas,Gui::GuiCommonCanvas,Gui::GuiGameCanvas
+050684,5ab520	20	9bc	snc	game	Magma::cNode,cCollisionModelList_Game,Magma::cDNode
+050cc8,5ab898	101	615c	snc	game	cOskUtility,cInputEater,nMSGGAME::cInitMsg
+056af0,5abbcc	196	9258	snc	game	cSoundGOBJ,cGameGOBJ,cZipInteractGOBJ
+05fb3c,5db5e8	80	1ce4	snc	game	cGameGobjController,cTimerExpiredMsg,cGlobalTimeEventMessage
+061730,5abdd8	30	3cc	snc	game	cGameLight,cSingleton<cGameIni>,cSingleton<cLevelIni>
+0619ec,5abee8	74	1bc0	snc	game	cGameLight,cGameModeGOBJ,cLightManGame
+06348c,5ac008	35	4e4	snc	game	cGameModeGOBJ
+063914,5ac064	387	9088	snc	game	cGamePlayManager,cGameParticle,cRestartLevelMsg
+06c824,5ac1dc	85	1eec	snc	game	cGamePlayManagerMultiPlayer
+06e678,5ac274	189	53fc	snc	game	cGamePlayManagerPvP,cNewRoundMsg,<unnamed>::cDTUScoreMsg
+0738d8,5ac410	122	55bc	snc	game	cGamePlayMode,cGameSky,Magma::cNodeComposite<Magma::cRNode>
+0781ec,5ad0b8	56	2c2c	snc	game	cGameSky,nMSGGAME::cPlaySoundMsg,nMSGGAME::cPlayVAGMsg
+07adb0,5ad120,5db6d8	79	6310	snc	game	cGameSound,cStopAllQuipsMsg,cPlayQuipMsg
+080f24,5ad280,5db9b8	149	4368	snc	game	cGrenade,cGrateGOBJ,cSingleton<cGrenadeManager>
+08504c,5ad3ac	33	344c	snc	game	Gui::GuiAdHocGameList,Gui::GuiBonusPopup,Gui::ConcreteWidgetClassRep<Gui::GuiAdHocGameList>
+088378,5ad4cc	8	190	snc	game	Gui::GuiCharacterDisplay,Gui::ConcreteWidgetClassRep<Gui::GuiCharacterDisplay>,Gui::GuiChatWindow
+0884ac,5ad528	6	454	snc	game	Gui::GuiChatWindow,Gui::ConcreteWidgetClassRep<Gui::GuiChatWindow>,Gui::GuiCompletedMission
+0888a4,5ad584	9	300	snc	game	Gui::GuiCompletedMission,Gui::ConcreteWidgetClassRep<Gui::GuiCompletedMission>
+088b48,5ad5e0	12	a0c	snc	game	Gui::GuiConceptArt,Gui::ConcreteWidgetClassRep<Gui::GuiConceptArt>
+0894f8,5ad63c	24	2114	snc	game	Gui::GuiControlSelect,Gui::GuiControlSelect_PVP,Gui::ConcreteWidgetClassRep<Gui::GuiControlSelect>
+08b48c,5ad7bc	29	1d4c	snc	game	Gui::GuiDudeDisplay,Gui::ConcreteWidgetClassRep<Gui::GuiDudeDisplay>
+08ced0,5adac4	46	50cc	snc	game	Gui::GuiEquipmentModify,Gui::GuiFailedMission,Gui::ConcreteWidgetClassRep<Gui::GuiEquipmentModify>
+091f40,5adb20	12	b18	snc	game	Gui::GuiGameManual,Gui::ConcreteWidgetClassRep<Gui::GuiGameManual>
+0929fc,5adb7c	24	24ac	snc	game	Gui::GuiGameOptions,Gui::GuiOnlineOptions,Gui::ConcreteWidgetClassRep<Gui::GuiGameOptions>
+094dc0,5adc64	14	700	snc	game	Gui::GuiGameProfileMenu,cChooseMenuListener,Gui::ConcreteWidgetClassRep<Gui::GuiGameProfileMenu>
+095464,5adcc0	143	40a8	snc	game	cGamePlayManagerEditor,Gui::GuiGameScreen,<unnamed>::cDisplayClientInteractMsg
+09940c,5addc0	58	2148	snc	game	Gui::GuiItemSelect,cItemSelectListener,Gui::ConcreteWidgetClassRep<Gui::GuiItemSelect>
+09b49c,5ade78	36	4708	snc	game	Gui::GuiKeyboard,Gui::GuiMLEditBox,Gui::ConcreteWidgetClassRep<Gui::GuiMLEditBox>
+09f5c0,5ae45c	34	2128	snc	game	Gui::GuiKeypad,Gui::GuiLanguageSelect,cKeypadMsg
+0a168c,5ae4b8	16	cb0	snc	game	Gui::GuiLoadingScreen,Gui::ConcreteWidgetClassRep<Gui::GuiLoadingScreen>
+0a22e0,5ae514	125	5d90	snc	game	GuiLobbyState,cSingleton<GuiLobbyState>,GuiLobbyState::cSettingsIni
+0a77fc,5aed88	18	9cc	snc	game	Gui::GuiMainMenu,Gui::ConcreteWidgetClassRep<Gui::GuiMainMenu>,Gui::GuiCreditRoll
+0a816c,5aede4	23	14d0	snc	game	Gui::GuiCreditRoll,Gui::GuiCredits,Gui::ConcreteWidgetClassRep<Gui::GuiCreditRoll>
+0a95e0,5aee40	14	ab4	snc	game	Gui::GuiMessageBox,Gui::ConcreteWidgetClassRep<Gui::GuiMessageBox>
+0aa038,5aee9c	37	20ac	snc	game	Gui::GuiNetIssue,Gui::GuiNetDisconnect,Gui::GuiObjectives
+0ac088,5aeef8	36	2964	snc	game	Gui::GuiOnlineAccount,Gui::GuiOnlineAgencyCell,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineAccount>
+0ae750,5af194	27	1ad8	snc	game	Gui::GuiOnlineAgencyCell,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineAgencyCell>,Gui::GuiOnlineBase
+0aff74,5af448	52	36d4	snc	game	Gui::GuiOnlineBuddyList,Gui::GuiOnlineCellCreate,Gui::GuiOnlineBase
+0b3580,5af510	22	1c64	snc	game	Gui::GuiOnlineCellOpsMenu,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineCellOpsMenu>,nLobbyEvent::SendCellMessage
+0b4f98,5af75c	43	24d8	snc	game	Gui::GuiOnlineCellProfile,Gui::GuiOnlineConnectBase,Gui::GuiOnlineUniverseSelect
+0b7314,5af8b8	70	6704	snc	game	Gui::GuiOnlineGameBase,nLobbyEvent::Sleep
+0bd95c,5af974	32	1ec4	snc	game	Gui::GuiOnlineHostGame,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineHostGame>
+0bf794,5afa00	42	269c	snc	game	Gui::GuiOnlineJoinGame,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineJoinGame>
+0c1c94,5afb9c	34	17d8	snc	game	Gui::GuiOnlineNav,cSingleton<Gui::GuiOnlineNav>,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineNav>
+0c3304,5afd04	19	edc	snc	game	Gui::GuiOnlinePolicy,Gui::ConcreteWidgetClassRep<Gui::GuiOnlinePolicy>,nLobbyEvent::PrivacyPolicy
+0c3fd0,5aff14	36	2778	snc	game	Gui::GuiOnlineProfile,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineProfile>
+0c66e0,5aff7c	16	b9c	snc	game	Gui::GuiOnlineQuickPlay,cSingleton<Gui::GuiOnlineQuickPlay>,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineQuickPlay>
+0c71d0,5b0028	18	1238	snc	game	Gui::GuiOnlineRewards,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineRewards>,Gui::GuiOnlineSplash
+0c8394,5b009c	6	218	snc	game	Gui::GuiOnlineSplash,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSplash>
+0c8550,5b00f8	15	9bc	snc	game	Gui::GuiOnlineType,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineType>
+0c8eb0,5b0154	28	1db8	snc	game	Gui::GuiOnlineSlot,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSlot>
+0cab98,5b0224	68	43f4	snc	game	Gui::GuiPlayerStats,cPatternMsg,Gui::GuiPattern
+0cef30,5b0280	13	bf0	snc	game	Gui::GuiPlaySelect,Gui::ConcreteWidgetClassRep<Gui::GuiPlaySelect>
+0cfac4,5b02dc	24	14e0	snc	game	Gui::GuiPostLoad,Gui::GuiQuickChat,Gui::ConcreteWidgetClassRep<Gui::GuiPostLoad>
+0d0f48,5b0338	45	44e8	snc	game	Gui::GuiReadyScreen,Gui::GuiReadyScreenPopup,Gui::GuiReadyScreen::GuiReadyScreenPlayerGridController
+0d5070,5b06f8	29	1818	snc	game	Gui::GuiReadyScreenCharacter,Gui::GuiRedHealth,Gui::ConcreteWidgetClassRep<Gui::GuiReadyScreenCharacter>
+0d682c,5b0754	35	2f10	snc	game	Gui::GuiScoresEquip,Gui::GuiSplashScreen,Gui::GuiMemcardPop
+0d9684,5b080c	127	ceec	snc	game	Gui::GuiStagingArea,Gui::GuiStartMenu,Gui::GuiBriefingPane
+0e63a4,5b09d8	33	21d0	snc	game	Gui::GuiSvoWidget,Gui::GuiSubTitleDisplay,Gui::ConcreteWidgetClassRep<Gui::GuiSubTitleDisplay>
+0e84ec,5b0a60	30	1a94	snc	game	Gui::TableElement,Gui::CheckmarkTableElement,Gui::IconTableElement
+0e9f18,5b0ac8	15	3ac	snc	game	Gui::GuiThrobberWidget,Gui::GuiTextSystem,Gui::ConcreteWidgetClassRep<Gui::GuiThrobberWidget>
+0ea268,5b0b24	15	1358	snc	game	Gui::GuiWeaponDisplay,cHeadSetListener,Gui::ConcreteWidgetClassRep<Gui::GuiWeaponDisplay>
+0eb564,5b0b80	93	3970	snc	game	cHeavyObject,cNetDUMsg,cHeadSetListener
+0eee04,5b0c50,5dbae8	135	669c	snc	game	cHotbox,cHotboxMan,cCommunicationMsg
+0f5288,5dbb44	193	d60c	snc	game	cHud,<unnamed>::cTeamObjMarkerMsg,cStartMenuListener
+102870,5b0e5c	685	2f4fc	snc	game	cHuman,cRADAR_GOBJ,cHudWeapon
+13144c,5b177c	24	12e8	snc	game	nProjectSpecific::cHumanCollisionRoutine,cSkaAnimAnchor::cDeltaPosModificationFunction,cArray_FixedSize<const cGOBJ *, 3U>
+132640,5b1870,5dbd08	186	9e28	snc	game	cWpnRiotShield,cHuman,cNetSetArmorMsg
+13c210,5b1a14,5dbed4	49	ba20	snc	unknown	
+147938,5b1c7c,5dc094	68	f450	snc	game	cNetMeleeTieMsg,cMeleeContextMsg,cNetMeleeMsg
+156bcc,5dc13c	35	1d14	snc	game	Human
+1588d4,5b1d90	111	1fc4	snc	game	Human,cNetForceHolsterMsg
+15a7ac,5b1e7c	20	f54	snc	unknown	
+15b664,5b1f18	37	2414	snc	game	cInputMapLoadMsg,cInteractListener,cInputMap
+15da1c,5b1f74	22	dd0	snc	game	<unnamed>::cNetInventoryMsg
+15e750,5b2010	63	f64	snc	game	cLadderGOBJ,cItemSelect,cSingleton<cSinglePlayerLevelData>
+15f644,5b2080	119	b6d8	snc	game	Magma::cNodeComposite<Magma::cDNode>,cLifeTimeStatsPvP,cLifeTimeStatsMsg
+16a848,5b2554	108	37e0	snc	game	cMachineState,cMachineState_GsStartLevelFrontEnd,cMachineState_GsInitGame
+16d6d0,5dc148	8	548	snc	unknown	
+16dbdc,5b2eac	7	3f0	snc	game	cSingleton<cMaterialManager>,cMaterialManager
+16df28,5b2f50	5	30c	snc	game	cMaterialTemplate
+16e1d8,5b2fac	4	4ac	snc	game	cMeleeTemplate
+16e628,5dc198	19	2748	snc	game	cMeleeContextMsg,cNetMeleeMsg,cNetMeleeTieMsg
+170d64,5b3008	15	2000	snc	game	<unnamed>::cLevelDictInfoTemplate
+172d08,5b3064	66	391c	snc	game	cMissionServer,cMissionServer::cCallback,cMissionInfo
+1762e4,5b33a4	74	4088	snc	game	cMissionServerProxy,cSingleton<cMissionServerProxy>
+179ef4,5b381c	164	b8a0	snc	game	cNetLevelAndThemeMsg,cNetBackpackMsg,cNetCalloutMsg
+1856dc,5b38d4	19	13bc	snc	game	cNetGrenadeMsg
+186844,5b3b28	32	2c2c	snc	game	cNetLabelMsg,cNetMineMsg,cNetDeploySensorMsg
+18933c,5b3c5c	305	10bdc	snc	game	cNIEventBase,cNIEventOBJ,cNetPlayer
+199d04,5b3e70	69	15f4	snc	game	cNode,cFXKey,cScreenEffectKey
+19b18c,5b3fdc,5dc1b8	352	abb8	snc	game	cPlayer,cPGOBJ,cNode
+1a5b48,5b41b4,5dc280	127	4888	snc	game	cPlayerCamera,cBlendingStack<cRefCountPtr<cCameraPose>, cCameraPose::cInt>,cMaxActiveNpcCountMsg
+1a9e6c,5b46d0,5e7b4c	1138	2cc2c	snc	game	cPlayerController,nCamera::cParam_WithLag<cVector, cVector, nCamera::cLimits_XYZ, cSplinedMotion_Vector>,nCamera::cParam_WithLag<float, float, nCamera::cLimits<float>, cSplinedMotion_Scalar>
+1cc69c,5b5630	37	2394	snc	game	cPlayerController,<unnamed>::cPlayerRespawnCB,nMSGLIB::cCharActionMsg_DestinationParams
+1ce974,5b56ec,5f1060	140	1265c	snc	game	cPlayerControls,<unnamed>::cAimedAtMsg,cArray_FixedSize<cVirtualStick::cAngularDeadZone, 4U>
+1df7a0,5b6ed4,5f1338	47	142c	snc	game	cPlayerControlsBaseListener
+1e0984,5b6fcc,5f14e8	151	a214	snc	game	cPlayerControlsListener,cTargetLockListener,cManualAimListener
+1ea2c0,5b788c	33	9d0	snc	game	cPlayerMultiPlayer,cPlayerDeathMsg
+1eabe4,5b7938	299	7af8	snc	game	cPlayerPvP,cPlayerMultiPlayer,cPopCamera
+1f2624,5b79f0	133	1e5c	snc	game	cPopFluidObj,cPopCamera,cPopGOBJ
+1f3e98,5b7fd8	67	1e1c	snc	game	cPopGOBJ,cPopulationIDMgr,cTerrain
+1f56c8,5f1500	6	27c	snc	game	cSingleton<cMemCard>,cMemCard
+1f58c4,5b85c4	9	1bc	snc	game	cRemotePropertyStore,cSingleton<cRemotePropertyStore>,cRemotePropertyTagModule
+1f59f8,5b864c,5f16a0	108	7878	snc	game	cScene,cRemotePropertyTagModule,Magma::cSkyGObjListNode
+1fd0d8,5b8778	12	5f8	snc	game	cSingleton<cSceneManager>,cSceneManager
+1fd5cc,5b887c	102	4040	snc	game	cScriptMineMsg,cNetSendSKATEventMsg,cScriptSensorMsg
+200f60,5b8f28	48	1f64	snc	game	cSludgeEffectTriggerObj,cSKATlevel,cAssocArray<cString, char *>
+202a48,5b93a4	39	2b4	snc	game	cSludgeEffectTriggerObj,cSnapToWallListener
+202ca0,5b9400,5f170c	34	4d9c	snc	game	cSnapToWallListener,cSnapToWallClassicListener
+2079d4,5b945c	139	3f54	snc	game	cHumanParticleGroup,cSpectatorCamera,cParticleFx
+20b8cc,5b94b8	94	3608	snc	game	cSpectatorCamera,cStartRespawnNode,cSpectatorRespawnMsg
+20eea0,5b94ec	120	1d5c	snc	game	cStickyGrenade,cStartRespawnNode,SVO::cAudioContext
+210ba0,5b9548	17	494	snc	game	SVO::cBaseContext,cSingleton<SVO::cBaseContext>
+210fac,5b95d0	43	19bc	snc	game	cSingleton<SVO::cBrowser>,cSingleton<SVO::cMemoryContext>,SVO::cBrowser
+2128a4,5b9694	50	5358	snc	game	SVO::cDrawContext,cAssocArray<int, SVO::cDrawContext::ImageInfo>
+217a98,5b97f8	43	910	snc	game	SVO::LobbyPluginTag,SVO::cInputContext,CInputContextBase
+2182ac,5b98f4	10	4c8	snc	game	SVO::LobbyNotifyTag,SVO::LobbyPluginTag
+2186bc,5b99ac	7	2ac	snc	game	SVO::LobbyEnginePlugin,SVO::LobbyPluginTagModule,SVO::SFPluginBase
+218760,5b9bb4	31	680	snc	game	SVO::LobbyViewPlayerTag,SVO::LobbyPluginTagModule,SVO::SFPluginTagModule
+218d84,5b9c10	22	438	snc	game	SVO::LobbyViewCellTag,SVO::LobbyViewPlayerTag
+21913c,5b9c90	18	328	snc	game	SVO::LobbyPatchTag,SVO::LobbyViewCellTag
+2193e4,5b9d10	142	4cd0	snc	game	SVO::SFPluginBase,SVO::SFPluginTag,SVO::LobbyPatchTag
+21dfe4,5b9de0	52	f30	snc	game	SVO::StylePluginTag,SVO::cSystemContext,SVO::StylePluginTagModule
+21eeb8,5b9e3c	21	5cc	snc	game	SVO::cSystemContext
+21f444,5b9e7c	101	6204	snc	game	TdxImageTag,TdxImageTagModule,SVO::cEventHandler
+22532c,5ba198	267	10d10	snc	game	cTurretBase,cTurret,cTurretPlayer
+235fe0,5ba1f4	5	708	snc	game	cTurretTemplate
+23668c,5ba250	22	1610	snc	game	cSingleton<cUILightBlockMan>,cUILightBlockMan
+237b88,5ba364,5f1758	75	79c0	snc	game	cSyncBar,cScreenTile,cSingleton<cVisionFxMan>
+23f4d4,5ba3c0	23	b94	snc	game	cVirtualMissionServer,cSingleton<cVirtualMissionServer>
+23ff38,5ba4f0,5f1770	77	48d0	snc	game	cWaterFx,cStringSaveable,cString16NSaveable<1>
+244674,5ba66c	8	1094	snc	game	cWpnTemplate
+2456ac,5ba6c8	38	25c0	snc	game	cFlakJacketTemplate,cHelmetTemplate,cSingleton<cWeaponDB>
+247bb4,5ba780,5f17c0	169	6dc8	snc	game	cWpnMelee,cWeaponManager,cWpnFireExtinguisher
+24e6fc,5ba9e8	16	1914	snc	game	cWeaponSelectObj,cWeaponSelect
+24ff80,5baa78	442	a6b0	snc	game	cWpnBase,cWpnDTU,cFlameBullet
+25a5d4,5baad4,5f1a68	131	526c	snc	game	cWpnGun,cShotgunBullet,cWpnMedKit
+25f590,5f1b4c	86	2020	snc	game	cWpnMedKit,cWpnTorch,cMedKitMsg
+2615a4,5f1c0c	369	6fa4	snc	game	cWpnDeployable,cDeployable,cWpnMineAP
+26850c,5f1d84	141	3b14	snc	game	cWpnMineBB,cMineBB,cMineClaymore
+26bfb4,5f1e98	130	3fd8	snc	game	cWpnMineClaymore,cMineClaymore,cStickyMine
+26ff5c,5f1ec8	49	1218	snc	game	cStickyMine
+271168,5f1ed4	151	7a38	snc	game	cMineTripwire,cWpnMineTripwire,cLaser
+278b64,5baca0,5f1f10	191	86e0	snc	game	cWpnRadarSensor,cRadarSensor,cWpnOverUnder
+281194,5bad14,5f2054	124	5b00	snc	game	cWpnRTL,cSoundDecoy,cRTL
+286b58,5f21c8	169	6e24	snc	game	cWpnSoundDecoy,cSpear,cSoundDecoy
+28d934,5badcc	108	1b78	snc	game	cWpnTaser,cWpnSpeargun,cSpear
+28f380,5baef8	98	29f8	snc	game	cWpnThrown,cWpnTaser,cWpnGrenade
+291ca8,5f23b4	59	1efc	snc	game	cWpnUberRifle,cNetDartMsg
+293af0,5bafc8,5f2498	102	2f14	snc	game	cWpnZipline,cSpawnObject,cZipline
+296990,5bb024	112	2160	snc	game	cBeacon,cSpawnObject,cRetrievalMsg
+298a38,5bb0dc	94	1b90	snc	game	cBombSite,cCarryObject,cBombSiteMsg
+29a4dc,5bb1c8	78	28f4	snc	game	cCarryObject,cCarryObjectResetCB
+29cd9c,5bb1fc	143	28b8	snc	game	cDetCode,cConnectorGOBJ,cDetCodeMsg
+29f59c,5bb2b4	100	5324	snc	game	cEditorHotbox,cFeedbackHandler_Multiplayer,cFeedbackHandler_Deathmatch
+2a488c,5bb2e8,5f24b0	157	62d4	snc	game	cGamePlayMode_Multiplayer,cGamePlayMode_Deathmatch,cGamePlayMode_Retrieval
+2aaa84,5bb3b8	106	4550	snc	game	cGamePlayMode_RogueAgent,cGamePlayMode_Sabotage,cGamePlayMode_Retrieval
+2aefa0,5bb3ec	105	1f10	snc	game	cNetSharedLock,cGamePlayMode_TeamDeathmatch,cObjectiveSite
+2b0de0,5bb4bc	259	a5f0	snc	game	cPlayerEditor,cObjectiveSite,cRogueCredentials
+2bae04,5bba88	54	cf0	snc	game	cRogueCredentials,cRogueAgentMsg
+2bba3c,5bbb40	135	31d4	snc	game	cTeamBase,cVantageGOBJ,Gui::GuiGameScreenEditor
+2bebb4,5bbb9c	31	2670	snc	game	Gui::GuiMisModEnviro,Gui::ConcreteWidgetClassRep<Gui::GuiMisModEnviro>
+2c1134,5bbc8c	17	4cc	snc	game	Gui::GuiMisModIGGameObj,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGGameObj>,Gui::GuiMisModInGame
+2c1554,5bbd38	24	19f0	snc	game	Gui::GuiMisModIGGameType,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGGameType>
+2c2e98,5bbde4	25	29ac	snc	game	Gui::GuiMisModIGInteractList,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGInteractList>
+2c56fc,5bbf2c	41	1e24	snc	game	Gui::GuiMisModIGLevelObj,Gui::GuiMisModIGMapStats,Gui::GuiMisModIGMissionReview
+2c74c4,5bbf88	46	2c28	snc	game	Gui::GuiMisModIGObjective,Gui::GuiMisModIGOverviewMap,Gui::GuiMisModIGSaveMap
+2ca090,5bbfe4	24	cd4	snc	game	Gui::GuiMisModIGSpawn,Gui::GuiMisModIGStartMenu,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGSpawn>
+2cad08,5bc040	9	2b4	snc	game	Gui::GuiMisModIGWelcome,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGWelcome>
+2caf60,5bc09c	54	2d40	snc	game	Gui::GuiMisModInGame,Gui::GuiMisModSlot,Gui::ConcreteWidgetClassRep<Gui::GuiMisModInGame>
+2cdbd0,5bc16c	30	1e24	snc	game	Gui::GuiMisModIGSlot,Gui::ConcreteWidgetClassRep<Gui::GuiMisModIGSlot>
+2cf924,5bc23c	41	3810	snc	game	Gui::GuiMisModMapBuilder,Gui::ConcreteWidgetClassRep<Gui::GuiMisModMapBuilder>
+2d3024,5bc34c	37	2ee4	snc	game	Gui::GuiMisModTeam,<unnamed>::cTeamInfoTemplate,Gui::ConcreteWidgetClassRep<Gui::GuiMisModTeam>
+2d5dec,5bc468	24	1670	snc	game	Gui::GuiMisModTheme,Gui::ConcreteWidgetClassRep<Gui::GuiMisModTheme>,Gui::GuiMModSplash
+2d73a4,5bc520	8	274	snc	game	Gui::GuiMModSplash,Gui::ConcreteWidgetClassRep<Gui::GuiMModSplash>
+2d75bc,5bc57c	11	9ac	snc	game	Gui::GuiMModNew,Gui::ConcreteWidgetClassRep<Gui::GuiMModNew>
+2d7f0c,5bc5d8	12	e9c	snc	game	Gui::GuiOnlineFavorites,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineFavorites>
+2d8d4c,5bc634	16	1254	snc	game	Gui::GuiOnlineMapProfile,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMapProfile>
+2d9f44,5bc690	21	2530	snc	game	Gui::GuiOnlineMissionList,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMissionList>
+2dc35c,5bc7a8	18	be0	snc	game	Gui::GuiOnlineMemstickProfile,Gui::GuiOnlinePlayerList,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineMemstickProfile>
+2dcee0,5bc804	20	dd4	snc	game	Gui::GuiOnlinePlayerList,Gui::ConcreteWidgetClassRep<Gui::GuiOnlinePlayerList>
+2ddc34,5bc884	19	3a50	snc	game	Gui::GuiOnlineScores,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineScores>
+2e1628,5bc8e0	11	448	snc	game	Gui::GuiOnlineSearch,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineSearch>
+2e1a14,5bc93c	23	1570	snc	game	Gui::GuiOnlineVoting,Gui::GuiOnlineEndGame,Gui::ConcreteWidgetClassRep<Gui::GuiOnlineVoting>
+2e2f28,5bc998	172	9030	snc	game	SKAT989,SKAT,SKAT989Sync
+2eb7f0,5bd100	9	49c	snc	game	cAnimSoundCsv,cSingleton<cAnimSoundCsv>
+2ebc04,5bd188	82	47e4	snc	game	cBlendingStack<cBone::cIkTarget, cHash>,cBone::cIkStack,cBaseLiquidCollision
+2efe64,5bd70c,5f24bc	295	14bd0	snc	game	cCAMERA_GOBJ,cCameraPoseBlendingStack,cBpmModel
+303b80,5be5b4	121	3ba8	snc	game	cTransitionCam,nMSGLIB::cCharActionMsg_Int,nMSGLIB::cCharActionMsg_VectorVector
+307614,5be6c8	110	338c	snc	game	cCharacterProxy,cCharacterProxy_Owner,cHavokProxyListenerOwner
+30a944,5be724	100	67bc	snc	game	cCharacterProxyPointMass,nMSGLIB::cCharActionMsg
+310a40,5bede4	40	1640	snc	game	cRefCountObj<cCollisionFace>
+311b08,5bf35c	130	8a70	snc	game	cCollectorRayMatrixProbe,cCollectorBoxProbe,cCollisionOctree
+3191e0,5c06f4	2	d0	snc	unknown	
+319214,5c0790	34	134c	snc	game	cSingleton<cTemplateManager>,cTemplateManager
+31a490,5c0860	17	f2c	snc	game	nMSGLIB::cDamageMsg,nMSGLIB::cDestroyedMsg
+31b304,5c0918	102	3798	snc	game	cDummyMessageTarget,nMSGLIB::cDisableMsg,cDebug
+31e964,5c0a50	395	133b8	snc	game	cVUM_GOBJ,cFluidObj,cPARTICLE_GOBJ
+331ac4,5c0ca8	37	1fc4	snc	game	cAssocArray<cHash, signed int>
+333730,5c1000	129	346c	snc	game	cGOBJ,cGobjController,cEDSUMsg
+336ae4,5c10b8	76	2668	snc	game	cGobjController,cAssocArray<cObjectId, char *>,cAssocArray<cObjectId, cSystem *>
+338cf4,5c1510	46	291c	snc	game	Gui::GuiArrayWidget,Gui::ConcreteWidgetClassRep<Gui::GuiArrayWidget>,Gui::GuiBitmapWidget
+33b4f8,5c1628	13	85c	snc	game	Gui::GuiBitmapWidget,Gui::ConcreteWidgetClassRep<Gui::GuiBitmapWidget>
+33bcec,5c1690	11	5bc	snc	game	Gui::GuiButtonWidget,Gui::ConcreteWidgetClassRep<Gui::GuiButtonWidget>
+33c24c,5c16ec	113	5fc8	snc	game	Gui::GuiInterfaceDecorator,Gui::GuiCanvas,Gui::GuiCommandConsoleWidget
+341df4,5c1b0c	28	10d4	snc	game	Gui::GuiMLTextWidget,Gui::GuiScrollBarWidget,Gui::ConcreteWidgetClassRep<Gui::GuiMLTextWidget>
+342e6c,5c1b68	13	660	snc	game	Gui::GuiSliderWidget,Gui::ConcreteWidgetClassRep<Gui::GuiSliderWidget>
+343470,5c1bc4	40	1b78	snc	game	Gui::GuiTextArrayWidget,Gui::GuiTextEditWidget,Gui::ConcreteWidgetClassRep<Gui::GuiTextArrayWidget>
+344f64,5c1c48	172	7d18	snc	game	Gui::GuiWidget,Gui::GuiTextWidget,Gui::GuiTextListWidget
+34cb98,5c1d2c	8	8b4	snc	game	cSingleton<cHogList>,cHogList
+34d348,5c1e30	561	36158	snc	game	cHumanBase,cBlendingStack<float, cString4>,cAngleBlendingStack
+3824f0,5c2de0	17	1948	snc	game	cHumanBase,cBlindedMsg
+383ddc,5c2e3c	289	179c0	snc	game	cHumanCollisionRoutine,cLiquidMsg,cHumanCollisionEventMsg
+39b594,5c3044	51	3330	snc	game	cHumanDeathMsg,cGeometricContextDetector,cAssocArray<cString4, cGeometricContextDetector *>
+39dfe8,5c3920	138	10d88	snc	game	nLib::nHumanIk::cHumanIkRoutine,cIkRoutine,cArray_FixedSize<nLib::nHumanIk::cAimComponent, 2U>
+3ae788,5c3f08	11	f2c	snc	game	cAssocArray<tSkaNodeName::tHash, float>,cHumanInteractionEventLookup
+3af2ac,5c4310,5f2520	140	fe40	snc	game	cConstraint_Angular,cHumanRagDoll::cConstraint_FirstJointBeyondTorso_SideLimb,cHumanRagDoll::cConstraint_FirstJointBeyondTorso_SideLimb_XZBoxConstraint
+3becc8,5c4704	11	20a0	snc	unknown	
+3c0ccc,5f28b0	23	e58	snc	unknown	
+3c1a1c,5c47a0	16	c64	snc	unknown	
+3c2620,5c4800	42	19cc	snc	game	cIni,cHashTable<cIni::sKeyValueData, char *>,cHashTableBase<cIni::sKeyValueData, char *>
+3c391c,5c4ed0	35	2864	snc	game	cInputListener,cSingleton<cInputSys>,cInputSys
+3c60bc,5c4f94	99	2900	snc	game	cIE_GOBJ,cMAP_PROJECTED_GOBJ
+3c8960,5c4ff0	82	4de0	snc	game	cJournal,cSingleton<cInterfaceManager>,cInterfaceManager
+3cd704,5c502c	144	646c	snc	game	cLightSrc,cLosManager,cLightMan
+3d3b34,5c5068	105	6a48	snc	game	cCharacterBase,cSingleton<cMonster>,cMonster
+3d9df4,5c57f0	40	2de8	snc	game	cSingleton<cMediaMissing>,cMediaMissing
+3dcba0,5c582c	211	6468	snc	game	cMountableObj,cNetCharActionEventMsg,cNetFileTransferMsg
+3e2fac,5c5888	25	109c	snc	game	cAssocArray<unsigned int, cSystem *>
+3e3d10,5c5bc0	146	7510	snc	game	cNetGameManager,cNetGameManagerListener,cHeartbeatMsg
+3eabf0,5c61f0	60	4c18	snc	game	cNetMsg,cParamList::cParam<unsigned int>,cParamList::cParam<signed int>
+3ee958,5c70a0	33	22e4	snc	game	cSwitchControllersMsg,cAssocArray<unsigned int, tNetObject *>,cAssocArray<unsigned int, cMessage *>
+3f05cc,5c7710	54	2e4c	snc	game	cNetSetGobjMsg,cNetPlayGameMsg,cAssocArray<int, cNetTeam *>
+3f2d5c,5c7dcc	194	552c	snc	game	cNonPopFluidObj,cNetTeleportMsg,cNetTransferRecvMsg
+3f81fc,5c7e58	55	34e0	snc	game	cOctree,cParticleSphere,cParticleListItem<cParticleBase>
+3fb6a8,5c7e8c	29	3b3c	snc	game	cParticleSphere,cSingleton<cParticleSystem>,cParticleSystem
+3ff0e0,5c7f90	296	13674	snc	game	cPointMass,cCollidingPointMass,cPhysicsObject
+40ea08,5cbcdc	42	1c20	snc	game	cPhysicsFluidMultiPiece,cPhysicsFluid,cArray_FixedCapacity<cSafePtr<cPhysicsFluidPiece>, 10U>
+410594,5cbd70	104	5ae8	snc	game	nPhysicsFxDefs::cMyPhysicsFluidWater,nPhysicsFxDefs::cMyPhysicsFluidAir,cRefCountObj<nPhysicsFxDefs::cMyPhysicsFluidWater>
+412fb0,5cee3c	38	1038	snc	game	cPropertyStore,PROPERTY_TWEAKER::Field<__typeof__(float)>,cSingleton<PROPERTY_TWEAKER::PropertyManager>
+413f8c,5cee98	108	4158	snc	game	Magma::cDNodeComposite,Magma::cRNodeComposite,Magma::cGObjListNode
+418048,5cef34	49	3f48	snc	game	cSingleton<cProjTexMan>,cProjTexMan
+41bf08,5cefbc	596	24c14	snc	game	cSplinedMotion_Scalar0To1,cBlendingStack<cSkaRequestStream_Layer *, int>,cSkaRequestStream_LayerBlendingStack
+43a880,5d5258	36	37e8	snc	unknown	
+43d808,5d5ab8	106	57a8	snc	game	cSkeleton,cRefCountObj<char>,cSingleton<cSkeletonDataBank>
+442e14,5d5c54	71	2e20	snc	game	cSKM_GOBJ,cSkpModel,cSkinModel
+445b9c,5d5cec	301	88b8	snc	game	cSKM_GOBJ,cSKYBOX_GOBJ,cMemoryStream
+44e3ac,5d5d94	73	5448	snc	game	cTextureHal,cTexture,cSingleton<cTextSystem>
+453648,5d5f40	37	a34	snc	game	cTexture,cSingleton<cTimer>,cTimer
+454040,5d5f7c	47	3124	snc	game	cTransparencyMsg,cSingleton<cUiFrameMan>,cUiFrameMan
+456c60,5d6480	38	16d0	snc	game	cSingleton<cVBlankThreadHandler>,cVBlankThreadHandler,cSingleton<cVolatileMemMan>
+4582f4,5d64bc	33	1004	snc	game	cWaterFxBase,cSingleton<cWeatherFXMgr>,cWeatherFXMgr
+4590b4,5d6700	80	5140	snc	game	cXform,cXform_FasterButBulkierIfNotAttachedToTree
+45df44,5d69b0	52	3b54	snc	game	cScreenFilter,cZoomBlurFilter,cBlurFilter
+461928,5d6b20	61	2048	snc	game	cXModel,nCrypt::cXTea,nCrypt::cCipher
+4638bc,5d6bd4	124	597c	snc	game	cBloodModel,cScrollAnimTexture,cCellAnimTexture
+46919c,5d6c70	17	1868	snc	game	cCollisionOctree,cCurrent,cCollisionInsertionHeuristicProbe
+46a8ec,5d6d88	45	b70	snc	game	cCurrent,cCurrent_Sphere,cRefCountObj<cCurrent_Tube>
+46ae10,5d73d4	32	1370	snc	game	cCurrent_Sphere,nGenericFactory::cAutoRegistration<cHashSaveable, cPhysicsFx, cCurrent_Sphere>
+46be64,5d76f0	103	7f54	snc	game	cMonochromeFilter,cZoomBlurFilter,cPolygonDetector_UsingSphereSweptRay
+4729f4,5d8ab4	121	1747c	snc	game	Gui::GuiDecorator,nHumanActionSystem::cDefault,nHumanActionSystem::cFalling
+489944,5d8fe0	9	1468	snc	unknown	
+48ac18,5d9174	31	3130	snc	game	cCharacter,cCharacterPartBase
+48d330,5d9b8c	158	d10c	snc	game	cCurrent_Tube,cParticleSpray,cParticleSpline
+49a118,5d9eb0	10	368	snc	game	std::bad_alloc,cSplinedMotion<cVector>
+49a3a4	806	2da3c	mixed	game	swCallbacksDME,swTokenRegistryStub,std::exception
+5d9f8c	1	7c	snc	unknown	
+4c7de0,5da008	656	14fd8	snc	game	LobbyEvent,nLobbyEvent::GetBuddyListExtra,nLobbyEvent::Callbacks
+4dcc40,5da180	189	7484	snc	game	nLobbyEvent::CreateGame,nLobbyEvent::LoadOnlineFile,nLobbyEvent::SaveOnlineFile
+4e3e00,5da444	3042	88b84	mixed	game	nLobbyEvent::Sleep,nLobbyEvent::AddIgnore,swCallbacksClan
+56c9ac,5da494	493	ae34	snc	game	SVTag,ImageTag,LineTag
+577784,5da4f0	375	93c8	snc	game	PageIDTag,SVDownloadManager,TickerTag
+580af0,5da54c	66	1ca8	snc	game	MultiScreenPluginTag,MultiScreenPlugin,MultiScreenPluginTagModule
+58273c,5da5a8	709	15328	snc	game	TextInputTag,ListBoxTag,GenericListBoxTag
+597a08	239	f300	mixed	game	PSWorkerThreadMgr,IWorkerThread,IWorkerThreadMgr

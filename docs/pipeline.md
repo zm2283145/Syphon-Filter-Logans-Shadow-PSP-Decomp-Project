@@ -47,8 +47,9 @@ python3 tools/progress.py --verify
 ```
 
 `split.py` leaves the functions in `matched.tsv` out of the assembly, and
-`build.py` links the compiler's own code in their place. **With the first 133 C
-functions linked this way, `LS.PRX` is still byte-identical.**
+`build.py` links the compiler's own code in their place. **Both modules stay
+byte-identical with all matched functions linked this way.** See
+[HANDOFF.md](HANDOFF.md) for the current numbers.
 
 The compiler is a Windows program, so run these steps in WSL. Put it in
 `local/compilers/pspsnc_1.2.7503.0/`.

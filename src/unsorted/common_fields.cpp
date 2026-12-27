@@ -18,6 +18,12 @@ void func_00000C8C(SC8C *self) { self->unk28 |= 1; }
 struct SC9C { PAD(0, 0x28); s8 unk28; };
 void func_00000C9C(SC9C *self) { self->unk28 &= ~1; }
 
+struct SCB0 { PAD(0, 0x28); s8 unk28; };
+s32 func_00000CB0(SCB0 *self) { return self->unk28 & 1; }
+
+struct SD0C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00000D0C(SD0C *self, u8 value) { self->flag = value; }
+
 struct S10CC { PAD(0, 0x40); s32 unk40; };
 s32 func_000010CC(S10CC *self) { return self->unk40; }
 
@@ -34,6 +40,12 @@ void func_0000401C(S401C *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S4070 { PAD(0, 0x28); s8 unk28; };
+s32 func_00004070(S4070 *self) { return self->unk28 & 1; }
+
+struct S40CC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000040CC(S40CC *self, u8 value) { self->flag = value; }
 
 struct S4598 { PAD(0, 0x28); s8 unk28; };
 void func_00004598(S4598 *self) { self->unk28 &= ~1; }
@@ -78,6 +90,12 @@ void func_0000F8B0(SF8B0 *self) { self->unk28 |= 1; }
 struct SF8C0 { PAD(0, 0x28); s8 unk28; };
 void func_0000F8C0(SF8C0 *self) { self->unk28 &= ~1; }
 
+struct SF8D4 { PAD(0, 0x28); s8 unk28; };
+s32 func_0000F8D4(SF8D4 *self) { return self->unk28 & 1; }
+
+struct SF930 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0000F930(SF930 *self, u8 value) { self->flag = value; }
+
 struct S11548 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_00011548(S11548 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -85,6 +103,9 @@ void func_00011548(S11548 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S115DC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000115DC(S115DC *self, u8 value) { self->flag = value; }
 
 void *func_0001C2B8(char *self) { return self + 0xE4; }
 
@@ -101,6 +122,12 @@ void func_0001DB28(S1DB28 *self) { self->unk28 |= 1; }
 
 struct S1DB38 { PAD(0, 0x28); s8 unk28; };
 void func_0001DB38(S1DB38 *self) { self->unk28 &= ~1; }
+
+struct S1DB4C { PAD(0, 0x28); s8 unk28; };
+s32 func_0001DB4C(S1DB4C *self) { return self->unk28 & 1; }
+
+struct S1DBA8 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0001DBA8(S1DBA8 *self, u8 value) { self->flag = value; }
 
 struct S1F514 { PAD(0, 0x54); f32 unk54; };
 f32 func_0001F514(S1F514 *self) { return self->unk54; }
@@ -129,6 +156,12 @@ void func_00028C40(S28C40 *self) { self->unk28 |= 1; }
 struct S28C50 { PAD(0, 0x28); s8 unk28; };
 void func_00028C50(S28C50 *self) { self->unk28 &= ~1; }
 
+struct S28C64 { PAD(0, 0x28); s8 unk28; };
+s32 func_00028C64(S28C64 *self) { return self->unk28 & 1; }
+
+struct S28CC0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00028CC0(S28CC0 *self, u8 value) { self->flag = value; }
+
 struct S28E90 { PAD(0, 0x78); f32 unk78; };
 f32 func_00028E90(S28E90 *self) { return self->unk78; }
 
@@ -152,6 +185,12 @@ void func_0002BC54(S2BC54 *self, s32 value, u8 flag) {
     }
 }
 
+struct S2BCA8 { PAD(0, 0x28); s8 unk28; };
+s32 func_0002BCA8(S2BCA8 *self) { return self->unk28 & 1; }
+
+struct S2BCF4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0002BCF4(S2BCF4 *self, u8 value) { self->flag = value; }
+
 struct S2C85C { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0002C85C(S2C85C *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -166,6 +205,12 @@ void func_0002C8B0(S2C8B0 *self) { self->unk28 |= 1; }
 struct S2C8C0 { PAD(0, 0x28); s8 unk28; };
 void func_0002C8C0(S2C8C0 *self) { self->unk28 &= ~1; }
 
+struct S2C8D4 { PAD(0, 0x28); s8 unk28; };
+s32 func_0002C8D4(S2C8D4 *self) { return self->unk28 & 1; }
+
+struct S2C930 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0002C930(S2C930 *self, u8 value) { self->flag = value; }
+
 struct S2D1FC { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0002D1FC(S2D1FC *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -179,6 +224,12 @@ void func_0002D250(S2D250 *self) { self->unk28 |= 1; }
 
 struct S2D260 { PAD(0, 0x28); s8 unk28; };
 void func_0002D260(S2D260 *self) { self->unk28 &= ~1; }
+
+struct S2D274 { PAD(0, 0x28); s8 unk28; };
+s32 func_0002D274(S2D274 *self) { return self->unk28 & 1; }
+
+struct S2D2D0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0002D2D0(S2D2D0 *self, u8 value) { self->flag = value; }
 
 struct S2D4A0 { PAD(0, 0x78); f32 unk78; };
 f32 func_0002D4A0(S2D4A0 *self) { return self->unk78; }
@@ -202,6 +253,12 @@ void func_00031CC4(S31CC4 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S31CF8 { PAD(0, 0x28); s8 unk28; };
+s32 func_00031CF8(S31CF8 *self) { return self->unk28 & 1; }
+
+struct S31D3C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00031D3C(S31D3C *self, u8 value) { self->flag = value; }
 
 struct S31EBC { PAD(0, 0x28); s8 unk28; };
 void func_00031EBC(S31EBC *self) { self->unk28 |= 1; }
@@ -232,6 +289,12 @@ void func_00032964(S32964 *self, s32 value, u8 flag) {
     }
 }
 
+struct S329A8 { PAD(0, 0x28); s8 unk28; };
+s32 func_000329A8(S329A8 *self) { return self->unk28 & 1; }
+
+struct S32A04 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00032A04(S32A04 *self, u8 value) { self->flag = value; }
+
 struct S32C64 { PAD(0, 0x28); s8 unk28; };
 void func_00032C64(S32C64 *self) { self->unk28 |= 1; }
 
@@ -254,6 +317,12 @@ void func_000340B8(S340B8 *self) { self->unk28 |= 1; }
 
 struct S340C8 { PAD(0, 0x28); s8 unk28; };
 void func_000340C8(S340C8 *self) { self->unk28 &= ~1; }
+
+struct S340DC { PAD(0, 0x28); s8 unk28; };
+s32 func_000340DC(S340DC *self) { return self->unk28 & 1; }
+
+struct S34130 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00034130(S34130 *self, u8 value) { self->flag = value; }
 
 void *func_000342A4(char *self) { return self + 0xD0; }
 
@@ -282,6 +351,12 @@ void func_0003D070(S3D070 *self, s32 value, u8 flag) {
     }
 }
 
+struct S3D0C4 { PAD(0, 0x28); s8 unk28; };
+s32 func_0003D0C4(S3D0C4 *self) { return self->unk28 & 1; }
+
+struct S3D110 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0003D110(S3D110 *self, u8 value) { self->flag = value; }
+
 struct S3DCE8 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0003DCE8(S3DCE8 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -296,6 +371,12 @@ void func_0003DD3C(S3DD3C *self) { self->unk28 |= 1; }
 struct S3DD4C { PAD(0, 0x28); s8 unk28; };
 void func_0003DD4C(S3DD4C *self) { self->unk28 &= ~1; }
 
+struct S3DD60 { PAD(0, 0x28); s8 unk28; };
+s32 func_0003DD60(S3DD60 *self) { return self->unk28 & 1; }
+
+struct S3DDBC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0003DDBC(S3DDBC *self, u8 value) { self->flag = value; }
+
 struct S3E6DC { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0003E6DC(S3E6DC *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -303,6 +384,12 @@ void func_0003E6DC(S3E6DC *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S3E728 { PAD(0, 0x28); s8 unk28; };
+s32 func_0003E728(S3E728 *self) { return self->unk28 & 1; }
+
+struct S3E774 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0003E774(S3E774 *self, u8 value) { self->flag = value; }
 
 struct S3E900 { PAD(0, 0x28); s8 unk28; };
 void func_0003E900(S3E900 *self) { self->unk28 |= 1; }
@@ -348,6 +435,12 @@ void func_000432A0(S432A0 *self) { self->unk28 |= 1; }
 struct S432B0 { PAD(0, 0x28); s8 unk28; };
 void func_000432B0(S432B0 *self) { self->unk28 &= ~1; }
 
+struct S432C4 { PAD(0, 0x28); s8 unk28; };
+s32 func_000432C4(S432C4 *self) { return self->unk28 & 1; }
+
+struct S43320 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00043320(S43320 *self, u8 value) { self->flag = value; }
+
 struct S434F8 { PAD(0, 8); s16 unk8; };
 void func_000434F8(S434F8 *self) { self->unk8 = 0x80; }
 
@@ -368,6 +461,12 @@ void func_00045660(S45660 *self, s32 value, u8 flag) {
     }
 }
 
+struct S456A4 { PAD(0, 0x28); s8 unk28; };
+s32 func_000456A4(S456A4 *self) { return self->unk28 & 1; }
+
+struct S45700 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00045700(S45700 *self, u8 value) { self->flag = value; }
+
 struct S45D00 { PAD(0, 0x28); s8 unk28; };
 void func_00045D00(S45D00 *self) { self->unk28 |= 1; }
 
@@ -381,6 +480,12 @@ void func_00046344(S46344 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S46378 { PAD(0, 0x28); s8 unk28; };
+s32 func_00046378(S46378 *self) { return self->unk28 & 1; }
+
+struct S463C4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000463C4(S463C4 *self, u8 value) { self->flag = value; }
 
 struct S46550 { PAD(0, 0x28); s8 unk28; };
 void func_00046550(S46550 *self) { self->unk28 |= 1; }
@@ -411,6 +516,12 @@ void func_00047668(S47668 *self, s32 value, u8 flag) {
     }
 }
 
+struct S476AC { PAD(0, 0x28); s8 unk28; };
+s32 func_000476AC(S476AC *self) { return self->unk28 & 1; }
+
+struct S47708 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00047708(S47708 *self, u8 value) { self->flag = value; }
+
 struct S47DDC { PAD(0, 0x28); s8 unk28; };
 void func_00047DDC(S47DDC *self) { self->unk28 |= 1; }
 
@@ -427,6 +538,12 @@ void func_000492E4(S492E4 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S49328 { PAD(0, 0x28); s8 unk28; };
+s32 func_00049328(S49328 *self) { return self->unk28 & 1; }
+
+struct S49384 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00049384(S49384 *self, u8 value) { self->flag = value; }
 
 struct S4955C { PAD(0, 0x28); s8 unk28; };
 void func_0004955C(S4955C *self) { self->unk28 |= 1; }
@@ -467,6 +584,12 @@ void func_00057C88(S57C88 *self) { self->unk28 |= 1; }
 struct S57C98 { PAD(0, 0x28); s8 unk28; };
 void func_00057C98(S57C98 *self) { self->unk28 &= ~1; }
 
+struct S57CAC { PAD(0, 0x28); s8 unk28; };
+s32 func_00057CAC(S57CAC *self) { return self->unk28 & 1; }
+
+struct S57D08 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00057D08(S57D08 *self, u8 value) { self->flag = value; }
+
 struct S57FCC { PAD(0, 0x78); f32 unk78; };
 f32 func_00057FCC(S57FCC *self) { return self->unk78; }
 
@@ -496,6 +619,12 @@ void func_00063A5C(S63A5C *self) { self->unk28 |= 1; }
 
 struct S63A6C { PAD(0, 0x28); s8 unk28; };
 void func_00063A6C(S63A6C *self) { self->unk28 &= ~1; }
+
+struct S63A80 { PAD(0, 0x28); s8 unk28; };
+s32 func_00063A80(S63A80 *self) { return self->unk28 & 1; }
+
+struct S63ADC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00063ADC(S63ADC *self, u8 value) { self->flag = value; }
 
 struct S645F4 { PAD(0, 0x28); s8 unk28; };
 void func_000645F4(S645F4 *self) { self->unk28 |= 1; }
@@ -555,6 +684,12 @@ void func_0006F5B0(S6F5B0 *self) { self->unk28 |= 1; }
 struct S6F5C0 { PAD(0, 0x28); s8 unk28; };
 void func_0006F5C0(S6F5C0 *self) { self->unk28 &= ~1; }
 
+struct S6F5D4 { PAD(0, 0x28); s8 unk28; };
+s32 func_0006F5D4(S6F5D4 *self) { return self->unk28 & 1; }
+
+struct S6F630 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0006F630(S6F630 *self, u8 value) { self->flag = value; }
+
 struct S7142C { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0007142C(S7142C *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -562,6 +697,12 @@ void func_0007142C(S7142C *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S71460 { PAD(0, 0x28); s8 unk28; };
+s32 func_00071460(S71460 *self) { return self->unk28 & 1; }
+
+struct S714AC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000714AC(S714AC *self, u8 value) { self->flag = value; }
 
 struct S7162C { PAD(0, 0x28); s8 unk28; };
 void func_0007162C(S7162C *self) { self->unk28 |= 1; }
@@ -597,6 +738,12 @@ void func_000725FC(S725FC *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S72640 { PAD(0, 0x28); s8 unk28; };
+s32 func_00072640(S72640 *self) { return self->unk28 & 1; }
+
+struct S7268C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0007268C(S7268C *self, u8 value) { self->flag = value; }
 
 struct S72874 { PAD(0, 0x4c); f32 unk4C; };
 void func_00072874(S72874 *self, f32 value) { self->unk4C = value; }
@@ -684,6 +831,12 @@ void func_0007E454(S7E454 *self) { self->unk28 |= 1; }
 struct S7E464 { PAD(0, 0x28); s8 unk28; };
 void func_0007E464(S7E464 *self) { self->unk28 &= ~1; }
 
+struct S7E478 { PAD(0, 0x28); s8 unk28; };
+s32 func_0007E478(S7E478 *self) { return self->unk28 & 1; }
+
+struct S7E4D4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0007E4D4(S7E4D4 *self, u8 value) { self->flag = value; }
+
 struct S7FC18 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_0007FC18(S7FC18 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -702,6 +855,12 @@ void func_00086B40(S86B40 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S86B94 { PAD(0, 0x28); s8 unk28; };
+s32 func_00086B94(S86B94 *self) { return self->unk28 & 1; }
+
+struct S86BF0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00086BF0(S86BF0 *self, u8 value) { self->flag = value; }
 
 struct S877CC { PAD(0, 0xc0); s8 unkC0; };
 void func_000877CC(S877CC *self) { self->unkC0 |= 1; }
@@ -732,6 +891,12 @@ void func_0008B534(S8B534 *self) { self->unk28 |= 1; }
 struct S8B544 { PAD(0, 0x28); s8 unk28; };
 void func_0008B544(S8B544 *self) { self->unk28 &= ~1; }
 
+struct S8B558 { PAD(0, 0x28); s8 unk28; };
+s32 func_0008B558(S8B558 *self) { return self->unk28 & 1; }
+
+struct S8B5AC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0008B5AC(S8B5AC *self, u8 value) { self->flag = value; }
+
 void *func_0008B728(char *self) { return self + 0xD0; }
 
 void *func_0008B730(char *self) { return self + 0xD0; }
@@ -757,6 +922,12 @@ void func_000C40B4(SC40B4 *self, s32 value, u8 flag) {
     }
 }
 
+struct SC4108 { PAD(0, 0x28); s8 unk28; };
+s32 func_000C4108(SC4108 *self) { return self->unk28 & 1; }
+
+struct SC4154 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000C4154(SC4154 *self, u8 value) { self->flag = value; }
+
 struct SC6ACC { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_000C6ACC(SC6ACC *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -764,6 +935,12 @@ void func_000C6ACC(SC6ACC *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct SC6B38 { PAD(0, 0x28); s8 unk28; };
+s32 func_000C6B38(SC6B38 *self) { return self->unk28 & 1; }
+
+struct SC6B8C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000C6B8C(SC6B8C *self, u8 value) { self->flag = value; }
 
 void *func_000C7458(char *self) { return self + 0x50; }
 
@@ -819,6 +996,12 @@ void func_000DA6AC(SDA6AC *self) { self->unk28 |= 1; }
 struct SDA6BC { PAD(0, 0x28); s8 unk28; };
 void func_000DA6BC(SDA6BC *self) { self->unk28 &= ~1; }
 
+struct SDA6D0 { PAD(0, 0x28); s8 unk28; };
+s32 func_000DA6D0(SDA6D0 *self) { return self->unk28 & 1; }
+
+struct SDA72C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000DA72C(SDA72C *self, u8 value) { self->flag = value; }
+
 struct SDBFD8 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_000DBFD8(SDBFD8 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -833,6 +1016,12 @@ void func_000DC02C(SDC02C *self) { self->unk28 |= 1; }
 struct SDC03C { PAD(0, 0x28); s8 unk28; };
 void func_000DC03C(SDC03C *self) { self->unk28 &= ~1; }
 
+struct SDC050 { PAD(0, 0x28); s8 unk28; };
+s32 func_000DC050(SDC050 *self) { return self->unk28 & 1; }
+
+struct SDC0A4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000DC0A4(SDC0A4 *self, u8 value) { self->flag = value; }
+
 struct SDDA90 { PAD(0, 0x34); s32 unk34; };
 s32 func_000DDA90(SDDA90 *self) { return self->unk34; }
 
@@ -846,6 +1035,15 @@ void func_000E0570(SE0570 *self) { self->unk28 |= 1; }
 
 struct SE0580 { PAD(0, 0x28); s8 unk28; };
 void func_000E0580(SE0580 *self) { self->unk28 &= ~1; }
+
+struct SE0594 { PAD(0, 0x28); s8 unk28; };
+s32 func_000E0594(SE0594 *self) { return self->unk28 & 1; }
+
+struct SE05C8 { PAD(0, 0x28); s8 bits : 3; s8 flag : 1; };
+void func_000E05C8(SE05C8 *self, u8 value) { self->flag = value; }
+
+struct SE05EC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_000E05EC(SE05EC *self, u8 value) { self->flag = value; }
 
 struct SE0648 { PAD(0, 0x34); s32 unk34; };
 s32 func_000E0648(SE0648 *self) { return self->unk34; }
@@ -871,6 +1069,12 @@ struct SE1678 { PAD(0, 0x1c); s32 unk1C; };
 void func_000E1678(SE1678 *self, s32 value) { self->unk1C = value; }
 
 void *func_000E1680(char *self) { return self + 0x120; }
+
+struct SE2674 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_000E2674(SE2674 *self, u8 value) { self->flag = value; }
+
+struct SE26A8 { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_000E26A8(SE26A8 *self, u8 value) { self->flag = value; }
 
 struct SE2874 { PAD(0, 0x664); f32 unk664; };
 void func_000E2874(SE2874 *self, f32 value) { self->unk664 = value; }
@@ -945,6 +1149,9 @@ void func_000EC618(SEC618 *self, s32 value) { self->unk5C = value; }
 struct S1004DC { PAD(0, 0x11a0); s8 unk11A0; };
 void func_001004DC(S1004DC *self) { self->unk11A0 = 0; }
 
+struct S102E0C { PAD(0, 0x5A0); s8 bits : 1; s8 flag : 1; };
+void func_00102E0C(S102E0C *self, u8 value) { self->flag = value; }
+
 struct S102ED0_8E4 { PAD(0, 0x118); f32 unk118; };
 struct S102ED0 { PAD(0, 0x8e4); S102ED0_8E4 *unk8E4; };
 f32 func_00102ED0(S102ED0 *self) { return self->unk8E4->unk118; }
@@ -963,6 +1170,18 @@ void func_001259EC(S1259EC *self) { self->unk28 |= 1; }
 
 struct S1259FC { PAD(0, 0x28); s8 unk28; };
 void func_001259FC(S1259FC *self) { self->unk28 &= ~1; }
+
+struct S125A10 { PAD(0, 0x28); s8 unk28; };
+s32 func_00125A10(S125A10 *self) { return self->unk28 & 1; }
+
+struct S125A44 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00125A44(S125A44 *self, u8 value) { self->flag = value; }
+
+struct S1269B4 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_001269B4(S1269B4 *self, u8 value) { self->flag = value; }
+
+struct S1269E8 { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_001269E8(S1269E8 *self, u8 value) { self->flag = value; }
 
 struct S126A0C { PAD(0, 0x664); f32 unk664; };
 void func_00126A0C(S126A0C *self, f32 value) { self->unk664 = value; }
@@ -1022,6 +1241,12 @@ void func_0012F178(S12F178 *self, s32 value, u8 flag) {
     }
 }
 
+struct S12F1AC { PAD(0, 0x28); s8 unk28; };
+s32 func_0012F1AC(S12F1AC *self) { return self->unk28 & 1; }
+
+struct S12F1F0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0012F1F0(S12F1F0 *self, u8 value) { self->flag = value; }
+
 struct S12F370 { PAD(0, 0x28); s8 unk28; };
 void func_0012F370(S12F370 *self) { self->unk28 |= 1; }
 
@@ -1056,6 +1281,12 @@ void func_0013F400(S13F400 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S13F458 { PAD(0, 0x28); s8 unk28; };
+s32 func_0013F458(S13F458 *self) { return self->unk28 & 1; }
+
+struct S13F4A4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0013F4A4(S13F4A4 *self, u8 value) { self->flag = value; }
 
 void *func_001416EC(char *self) { return self + 0x50; }
 
@@ -1096,6 +1327,12 @@ void func_00151650(S151650 *self) { self->unk28 |= 1; }
 struct S151660 { PAD(0, 0x28); s8 unk28; };
 void func_00151660(S151660 *self) { self->unk28 &= ~1; }
 
+struct S151674 { PAD(0, 0x28); s8 unk28; };
+s32 func_00151674(S151674 *self) { return self->unk28 & 1; }
+
+struct S1516D0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001516D0(S1516D0 *self, u8 value) { self->flag = value; }
+
 struct S1530BC { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_001530BC(S1530BC *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -1131,6 +1368,9 @@ void func_0015BAE0(S15BAE0 *self, s32 value) { self->unk1FC = value; }
 struct S15C828 { PAD(0, 0xec); s32 unkEC; };
 void func_0015C828(S15C828 *self, s32 value) { self->unkEC = value; }
 
+struct S15D08C { PAD(0, 0x210); s8 bits : 2; s8 flag : 1; };
+void func_0015D08C(S15D08C *self, u8 value) { self->flag = value; }
+
 struct S15D234 { PAD(0, 0xa4); f32 unkA4; };
 f32 func_0015D234(S15D234 *self) { return self->unkA4; }
 
@@ -1157,6 +1397,18 @@ void func_00175174(S175174 *self) { self->unk28 |= 1; }
 
 struct S175184 { PAD(0, 0x28); s8 unk28; };
 void func_00175184(S175184 *self) { self->unk28 &= ~1; }
+
+struct S175198 { PAD(0, 0x28); s8 unk28; };
+s32 func_00175198(S175198 *self) { return self->unk28 & 1; }
+
+struct S1751CC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001751CC(S1751CC *self, u8 value) { self->flag = value; }
+
+struct S176290 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_00176290(S176290 *self, u8 value) { self->flag = value; }
+
+struct S1762C4 { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_001762C4(S1762C4 *self, u8 value) { self->flag = value; }
 
 struct S1762E8 { PAD(0, 0x664); f32 unk664; };
 void func_001762E8(S1762E8 *self, f32 value) { self->unk664 = value; }
@@ -1202,17 +1454,29 @@ f32 func_0017FE5C(S17FE5C *self) { return self->unk0; }
 struct S1802F0 { PAD(0, 0x2c); s32 unk2C; };
 s32 func_001802F0(S1802F0 *self) { return self->unk2C; }
 
+struct S180354 { PAD(0, 0x34); s8 unk34; };
+s32 func_00180354(S180354 *self) { return self->unk34 & 1; }
+
+struct S1806F4 { PAD(0, 0x34); s8 unk34; };
+s32 func_001806F4(S1806F4 *self) { return self->unk34 & 1; }
+
 struct S180700 { PAD(0, 0x30); s32 unk30; };
 s32 func_00180700(S180700 *self) { return self->unk30; }
 
 struct S1808B8 { PAD(0, 0x10); s8 unk10; };
 void func_001808B8(S1808B8 *self) { self->unk10 |= 1; }
 
+struct S180928 { PAD(0, 0x10); s8 unk10; };
+s32 func_00180928(S180928 *self) { return self->unk10 & 1; }
+
 struct S18099C { PAD(0, 8); s32 unk8; };
 s32 func_0018099C(S18099C *self) { return self->unk8; }
 
 struct S18594C { PAD(0, 0x14); s8 unk14; };
 void func_0018594C(S18594C *self) { self->unk14 |= 1; }
+
+struct S188A24 { PAD(0, 0x34); s8 unk34; };
+s32 func_00188A24(S188A24 *self) { return self->unk34 & 1; }
 
 struct S192A48 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_00192A48(S192A48 *self, s32 value, u8 flag) {
@@ -1253,11 +1517,29 @@ void func_0019FE04(S19FE04 *self, s32 value, u8 flag) {
     }
 }
 
+struct S19FE58 { PAD(0, 0x28); s8 unk28; };
+s32 func_0019FE58(S19FE58 *self) { return self->unk28 & 1; }
+
+struct S19FEB4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0019FEB4(S19FEB4 *self, u8 value) { self->flag = value; }
+
 struct S1A12F8 { PAD(0, 0x28); s8 unk28; };
 void func_001A12F8(S1A12F8 *self) { self->unk28 |= 1; }
 
 struct S1A1308 { PAD(0, 0x28); s8 unk28; };
 void func_001A1308(S1A1308 *self) { self->unk28 &= ~1; }
+
+struct S1A131C { PAD(0, 0x28); s8 unk28; };
+s32 func_001A131C(S1A131C *self) { return self->unk28 & 1; }
+
+struct S1A1350 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001A1350(S1A1350 *self, u8 value) { self->flag = value; }
+
+struct S1A20F4 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_001A20F4(S1A20F4 *self, u8 value) { self->flag = value; }
+
+struct S1A2128 { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_001A2128(S1A2128 *self, u8 value) { self->flag = value; }
 
 struct S1A214C { PAD(0, 0x664); f32 unk664; };
 void func_001A214C(S1A214C *self, f32 value) { self->unk664 = value; }
@@ -1307,6 +1589,12 @@ void func_001A72A0(S1A72A0 *self) { self->unk28 |= 1; }
 
 struct S1A72B0 { PAD(0, 0x28); s8 unk28; };
 void func_001A72B0(S1A72B0 *self) { self->unk28 &= ~1; }
+
+struct S1A72C4 { PAD(0, 0x28); s8 unk28; };
+s32 func_001A72C4(S1A72C4 *self) { return self->unk28 & 1; }
+
+struct S1A7320 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001A7320(S1A7320 *self, u8 value) { self->flag = value; }
 
 void *func_001AAC10(char *self) { return self + 4; }
 
@@ -1364,6 +1652,12 @@ void func_001CF4E4(S1CF4E4 *self) { self->unk28 |= 1; }
 struct S1CF4F4 { PAD(0, 0x28); s8 unk28; };
 void func_001CF4F4(S1CF4F4 *self) { self->unk28 &= ~1; }
 
+struct S1CF508 { PAD(0, 0x28); s8 unk28; };
+s32 func_001CF508(S1CF508 *self) { return self->unk28 & 1; }
+
+struct S1CF55C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001CF55C(S1CF55C *self, u8 value) { self->flag = value; }
+
 struct S1CF898 { PAD(0, 0x54); s32 unk54; };
 s32 func_001CF898(S1CF898 *self) { return self->unk54; }
 
@@ -1376,6 +1670,9 @@ s32 func_001CFE08(S1CFE08 *self) { return self->unk104->unk270; }
 struct S1D4E00_104 { PAD(0, 0x28); s32 unk28; };
 struct S1D4E00 { PAD(0, 0x104); S1D4E00_104 *unk104; };
 s32 func_001D4E00(S1D4E00 *self) { return self->unk104->unk28; }
+
+struct S1D4F0C { PAD(0, 0x10A); s8 bits : 6; s8 flag : 1; };
+void func_001D4F0C(S1D4F0C *self, u8 value) { self->flag = value; }
 
 struct S1E034C_C { PAD(0, 0x104); s32 unk104; };
 struct S1E034C { PAD(0, 0xc); S1E034C_C *unkC; };
@@ -1400,6 +1697,18 @@ void func_001EA40C(S1EA40C *self) { self->unk28 |= 1; }
 
 struct S1EA41C { PAD(0, 0x28); s8 unk28; };
 void func_001EA41C(S1EA41C *self) { self->unk28 &= ~1; }
+
+struct S1EA430 { PAD(0, 0x28); s8 unk28; };
+s32 func_001EA430(S1EA430 *self) { return self->unk28 & 1; }
+
+struct S1EA464 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001EA464(S1EA464 *self, u8 value) { self->flag = value; }
+
+struct S1EB1C0 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_001EB1C0(S1EB1C0 *self, u8 value) { self->flag = value; }
+
+struct S1EB1F4 { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_001EB1F4(S1EB1F4 *self, u8 value) { self->flag = value; }
 
 struct S1EB218 { PAD(0, 0x664); f32 unk664; };
 void func_001EB218(S1EB218 *self, f32 value) { self->unk664 = value; }
@@ -1453,6 +1762,12 @@ void func_001EC504(S1EC504 *self) { self->unk28 |= 1; }
 struct S1EC514 { PAD(0, 0x28); s8 unk28; };
 void func_001EC514(S1EC514 *self) { self->unk28 &= ~1; }
 
+struct S1EC528 { PAD(0, 0x28); s8 unk28; };
+s32 func_001EC528(S1EC528 *self) { return self->unk28 & 1; }
+
+struct S1EC584 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001EC584(S1EC584 *self, u8 value) { self->flag = value; }
+
 struct S1ECE00 { PAD(0, 0x78); f32 unk78; };
 f32 func_001ECE00(S1ECE00 *self) { return self->unk78; }
 
@@ -1466,6 +1781,9 @@ void func_001ED028(S1ED028 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S1ED09C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001ED09C(S1ED09C *self, u8 value) { self->flag = value; }
 
 struct S1ED21C { PAD(0, 0x28); s8 unk28; };
 void func_001ED21C(S1ED21C *self) { self->unk28 |= 1; }
@@ -1490,6 +1808,9 @@ s32 func_001ED2DC(S1ED2DC *self) { return self->unk4C; }
 
 void *func_001EDD3C(char *self) { return self + 0x90; }
 
+struct S1EDDB8 { PAD(0, 0x28); s8 unk28; };
+s32 func_001EDDB8(S1EDDB8 *self) { return self->unk28 & 1; }
+
 struct S1EDDC4 { PAD(0, 0x34); s32 unk34; };
 s32 func_001EDDC4(S1EDDC4 *self) { return self->unk34; }
 
@@ -1509,6 +1830,12 @@ void func_001EDF4C(S1EDF4C *self) { self->unk28 |= 1; }
 
 struct S1EDF5C { PAD(0, 0x28); s8 unk28; };
 void func_001EDF5C(S1EDF5C *self) { self->unk28 &= ~1; }
+
+struct S1EDF70 { PAD(0, 0x28); s8 unk28; };
+s32 func_001EDF70(S1EDF70 *self) { return self->unk28 & 1; }
+
+struct S1EDFCC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_001EDFCC(S1EDFCC *self, u8 value) { self->flag = value; }
 
 void *func_001F5984(char *self) { return self + 0x1C; }
 
@@ -1536,6 +1863,12 @@ void func_002075C0(S2075C0 *self, s32 value, u8 flag) {
     }
 }
 
+struct S207604 { PAD(0, 0x28); s8 unk28; };
+s32 func_00207604(S207604 *self) { return self->unk28 & 1; }
+
+struct S207660 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00207660(S207660 *self, u8 value) { self->flag = value; }
+
 struct S207838 { PAD(0, 0x28); s8 unk28; };
 void func_00207838(S207838 *self) { self->unk28 |= 1; }
 
@@ -1555,6 +1888,12 @@ void func_0020CDA8(S20CDA8 *self) { self->unk28 |= 1; }
 
 struct S20CDB8 { PAD(0, 0x28); s8 unk28; };
 void func_0020CDB8(S20CDB8 *self) { self->unk28 &= ~1; }
+
+struct S20CDCC { PAD(0, 0x28); s8 unk28; };
+s32 func_0020CDCC(S20CDCC *self) { return self->unk28 & 1; }
+
+struct S20CE18 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0020CE18(S20CE18 *self, u8 value) { self->flag = value; }
 
 struct S20CFAC { PAD(0, 0x4c); f32 unk4C; };
 void func_0020CFAC(S20CFAC *self, f32 value) { self->unk4C = value; }
@@ -1581,6 +1920,12 @@ void func_0021011C(S21011C *self) { self->unk28 |= 1; }
 struct S21012C { PAD(0, 0x28); s8 unk28; };
 void func_0021012C(S21012C *self) { self->unk28 &= ~1; }
 
+struct S210140 { PAD(0, 0x28); s8 unk28; };
+s32 func_00210140(S210140 *self) { return self->unk28 & 1; }
+
+struct S21019C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0021019C(S21019C *self, u8 value) { self->flag = value; }
+
 struct S210374 { PAD(0, 0x78); f32 unk78; };
 f32 func_00210374(S210374 *self) { return self->unk78; }
 
@@ -1604,6 +1949,12 @@ void func_00212784(S212784 *self) { self->unk28 |= 1; }
 struct S212794 { PAD(0, 0x28); s8 unk28; };
 void func_00212794(S212794 *self) { self->unk28 &= ~1; }
 
+struct S2127A8 { PAD(0, 0x28); s8 unk28; };
+s32 func_002127A8(S2127A8 *self) { return self->unk28 & 1; }
+
+struct S2127FC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002127FC(S2127FC *self, u8 value) { self->flag = value; }
+
 void *func_00212978(char *self) { return self + 0xD0; }
 
 void *func_00212980(char *self) { return self + 0xD0; }
@@ -1622,6 +1973,12 @@ void func_00213204(S213204 *self) { self->unk28 |= 1; }
 struct S213214 { PAD(0, 0x28); s8 unk28; };
 void func_00213214(S213214 *self) { self->unk28 &= ~1; }
 
+struct S213228 { PAD(0, 0x28); s8 unk28; };
+s32 func_00213228(S213228 *self) { return self->unk28 & 1; }
+
+struct S213284 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00213284(S213284 *self, u8 value) { self->flag = value; }
+
 struct S213760 { PAD(0, 0x4c); s32 unk4C; };
 void func_00213760(S213760 *self, s32 value) { self->unk4C = value; }
 
@@ -1632,6 +1989,9 @@ void func_00223224(S223224 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S223268 { PAD(0, 0x28); s8 unk28; };
+s32 func_00223268(S223268 *self) { return self->unk28 & 1; }
 
 struct S2244E4 { PAD(0, 0x40); s32 unk40; };
 s32 func_002244E4(S2244E4 *self) { return self->unk40; }
@@ -1713,6 +2073,12 @@ void func_00245F08(S245F08 *self) { self->unk28 |= 1; }
 struct S245F18 { PAD(0, 0x28); s8 unk28; };
 void func_00245F18(S245F18 *self) { self->unk28 &= ~1; }
 
+struct S245F2C { PAD(0, 0x28); s8 unk28; };
+s32 func_00245F2C(S245F2C *self) { return self->unk28 & 1; }
+
+struct S245F78 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00245F78(S245F78 *self, u8 value) { self->flag = value; }
+
 struct S246160 { PAD(0, 0x4c); f32 unk4C; };
 void func_00246160(S246160 *self, f32 value) { self->unk4C = value; }
 
@@ -1738,6 +2104,12 @@ void func_0024E598(S24E598 *self) { self->unk28 |= 1; }
 
 struct S24E5A8 { PAD(0, 0x28); s8 unk28; };
 void func_0024E5A8(S24E5A8 *self) { self->unk28 &= ~1; }
+
+struct S24E5BC { PAD(0, 0x28); s8 unk28; };
+s32 func_0024E5BC(S24E5BC *self) { return self->unk28 & 1; }
+
+struct S24E618 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0024E618(S24E618 *self, u8 value) { self->flag = value; }
 
 struct S24E8B0 { PAD(0, 0x10); s32 unk10; };
 s32 func_0024E8B0(S24E8B0 *self) { return self->unk10; }
@@ -1772,6 +2144,12 @@ void func_0024F1B4(S24F1B4 *self) { self->unk28 |= 1; }
 struct S24F1C4 { PAD(0, 0x28); s8 unk28; };
 void func_0024F1C4(S24F1C4 *self) { self->unk28 &= ~1; }
 
+struct S24F1D8 { PAD(0, 0x28); s8 unk28; };
+s32 func_0024F1D8(S24F1D8 *self) { return self->unk28 & 1; }
+
+struct S24F234 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0024F234(S24F234 *self, u8 value) { self->flag = value; }
+
 struct S24FB90 { PAD(0, 0x28); s8 unk28; };
 void func_0024FB90(S24FB90 *self) { self->unk28 &= ~0x20; }
 
@@ -1801,6 +2179,12 @@ void func_002557D0(S2557D0 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S255804 { PAD(0, 0x28); s8 unk28; };
+s32 func_00255804(S255804 *self) { return self->unk28 & 1; }
+
+struct S255848 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00255848(S255848 *self, u8 value) { self->flag = value; }
 
 struct S2559C8 { PAD(0, 0x28); s8 unk28; };
 void func_002559C8(S2559C8 *self) { self->unk28 |= 1; }
@@ -1855,6 +2239,12 @@ void func_00257750(S257750 *self, s32 value, u8 flag) {
     }
 }
 
+struct S257784 { PAD(0, 0x28); s8 unk28; };
+s32 func_00257784(S257784 *self) { return self->unk28 & 1; }
+
+struct S2577C8 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002577C8(S2577C8 *self, u8 value) { self->flag = value; }
+
 struct S257D6C { PAD(0, 0x28); s8 unk28; };
 void func_00257D6C(S257D6C *self) { self->unk28 |= 1; }
 
@@ -1902,6 +2292,12 @@ void func_0025B228(S25B228 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S25B25C { PAD(0, 0x28); s8 unk28; };
+s32 func_0025B25C(S25B25C *self) { return self->unk28 & 1; }
+
+struct S25B2A0 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0025B2A0(S25B2A0 *self, u8 value) { self->flag = value; }
 
 struct S25B844 { PAD(0, 0x28); s8 unk28; };
 void func_0025B844(S25B844 *self) { self->unk28 |= 1; }
@@ -1951,6 +2347,12 @@ void func_0025E73C(S25E73C *self, s32 value, u8 flag) {
     }
 }
 
+struct S25E770 { PAD(0, 0x28); s8 unk28; };
+s32 func_0025E770(S25E770 *self) { return self->unk28 & 1; }
+
+struct S25E7B4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0025E7B4(S25E7B4 *self, u8 value) { self->flag = value; }
+
 struct S25E9F8 { PAD(0, 0x28); s8 unk28; };
 void func_0025E9F8(S25E9F8 *self) { self->unk28 |= 1; }
 
@@ -1999,6 +2401,12 @@ void func_00261EC4(S261EC4 *self, s32 value, u8 flag) {
     }
 }
 
+struct S261EF8 { PAD(0, 0x28); s8 unk28; };
+s32 func_00261EF8(S261EF8 *self) { return self->unk28 & 1; }
+
+struct S261F3C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00261F3C(S261F3C *self, u8 value) { self->flag = value; }
+
 struct S26241C { PAD(0, 0x28); s8 unk28; };
 void func_0026241C(S26241C *self) { self->unk28 |= 1; }
 
@@ -2031,6 +2439,12 @@ void func_00263E1C(S263E1C *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S263E50 { PAD(0, 0x28); s8 unk28; };
+s32 func_00263E50(S263E50 *self) { return self->unk28 & 1; }
+
+struct S263E94 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00263E94(S263E94 *self, u8 value) { self->flag = value; }
 
 struct S264438 { PAD(0, 0x28); s8 unk28; };
 void func_00264438(S264438 *self) { self->unk28 |= 1; }
@@ -2088,6 +2502,12 @@ void func_0026A904(S26A904 *self, s32 value, u8 flag) {
     }
 }
 
+struct S26A960 { PAD(0, 0x28); s8 unk28; };
+s32 func_0026A960(S26A960 *self) { return self->unk28 & 1; }
+
+struct S26A9A4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0026A9A4(S26A9A4 *self, u8 value) { self->flag = value; }
+
 struct S26ABE8 { PAD(0, 0x28); s8 unk28; };
 void func_0026ABE8(S26ABE8 *self) { self->unk28 |= 1; }
 
@@ -2132,6 +2552,12 @@ void func_00277444(S277444 *self, s32 value, u8 flag) {
         self->unk8 = 1;
     }
 }
+
+struct S277478 { PAD(0, 0x28); s8 unk28; };
+s32 func_00277478(S277478 *self) { return self->unk28 & 1; }
+
+struct S2774BC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002774BC(S2774BC *self, u8 value) { self->flag = value; }
 
 struct S277700 { PAD(0, 0x28); s8 unk28; };
 void func_00277700(S277700 *self) { self->unk28 |= 1; }
@@ -2186,6 +2612,12 @@ void func_0027D7D8(S27D7D8 *self) { self->unk28 |= 1; }
 
 struct S27D7E8 { PAD(0, 0x28); s8 unk28; };
 void func_0027D7E8(S27D7E8 *self) { self->unk28 &= ~1; }
+
+struct S27D7FC { PAD(0, 0x28); s8 unk28; };
+s32 func_0027D7FC(S27D7FC *self) { return self->unk28 & 1; }
+
+struct S27D858 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0027D858(S27D858 *self, u8 value) { self->flag = value; }
 
 struct S27DAFC { PAD(0, 0x10); s32 unk10; };
 s32 func_0027DAFC(S27DAFC *self) { return self->unk10; }
@@ -2268,6 +2700,12 @@ void func_00293FB0(S293FB0 *self) { self->unk28 |= 1; }
 struct S293FC0 { PAD(0, 0x28); s8 unk28; };
 void func_00293FC0(S293FC0 *self) { self->unk28 &= ~1; }
 
+struct S293FD4 { PAD(0, 0x28); s8 unk28; };
+s32 func_00293FD4(S293FD4 *self) { return self->unk28 & 1; }
+
+struct S294030 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00294030(S294030 *self, u8 value) { self->flag = value; }
+
 struct S294B38 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_00294B38(S294B38 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -2277,6 +2715,9 @@ void func_00294B38(S294B38 *self, s32 value, u8 flag) {
 }
 
 void *func_00299938(char *self) { return self + 4; }
+
+struct S29C46C { PAD(0, 0x14); s8 unk14; };
+s32 func_0029C46C(S29C46C *self) { return self->unk14 & 1; }
 
 void *func_0029C6A8(char *self) { return self + 0x20; }
 
@@ -2312,6 +2753,12 @@ void func_002A50B8(S2A50B8 *self) { self->unk28 |= 1; }
 
 struct S2A50C8 { PAD(0, 0x28); s8 unk28; };
 void func_002A50C8(S2A50C8 *self) { self->unk28 &= ~1; }
+
+struct S2A50DC { PAD(0, 0x28); s8 unk28; };
+s32 func_002A50DC(S2A50DC *self) { return self->unk28 & 1; }
+
+struct S2A5138 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002A5138(S2A5138 *self, u8 value) { self->flag = value; }
 
 struct S2A56AC { PAD(0, 0x6c); f32 unk6C; };
 f32 func_002A56AC(S2A56AC *self) { return self->unk6C; }
@@ -2410,9 +2857,15 @@ s32 func_002C19C4(S2C19C4 *self) { return self->unk8; }
 struct S2C19CC { PAD(0, 0x94); s32 unk94; };
 s32 func_002C19CC(S2C19CC *self) { return self->unk94; }
 
+struct S2C6544 { PAD(0, 0x100); s8 bits : 2; s8 flag : 1; };
+void func_002C6544(S2C6544 *self, u8 value) { self->flag = value; }
+
 void *func_002C6670(char *self) { return self + 0xC0; }
 
 void *func_002C6678(char *self) { return self + 0xE0; }
+
+struct S2C6CB4 { PAD(0, 0x120); s8 bits : 1; s8 flag : 1; };
+void func_002C6CB4(S2C6CB4 *self, u8 value) { self->flag = value; }
 
 struct S2C6D90 { PAD(0, 0x148); f32 unk148; };
 void func_002C6D90(S2C6D90 *self, f32 value) { self->unk148 = value; }
@@ -2445,6 +2898,9 @@ f32 func_002C6E14(S2C6E14 *self) { return self->unk154; }
 
 struct S2C6E1C { PAD(0, 0x15c); f32 unk15C; };
 f32 func_002C6E1C(S2C6E1C *self) { return self->unk15C; }
+
+struct S2C7670 { PAD(0, 0x100); s8 unk100; };
+s32 func_002C7670(S2C7670 *self) { return self->unk100 & 1; }
 
 struct S2C78F8 { PAD(0, 0x20); s32 unk20; };
 s32 func_002C78F8(S2C78F8 *self) { return self->unk20; }
@@ -2484,6 +2940,12 @@ void func_002D34B4(S2D34B4 *self) { self->unk28 |= 1; }
 struct S2D34C4 { PAD(0, 0x28); s8 unk28; };
 void func_002D34C4(S2D34C4 *self) { self->unk28 &= ~1; }
 
+struct S2D34D8 { PAD(0, 0x28); s8 unk28; };
+s32 func_002D34D8(S2D34D8 *self) { return self->unk28 & 1; }
+
+struct S2D352C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002D352C(S2D352C *self, u8 value) { self->flag = value; }
+
 struct S2D4958 { PAD(0, 0x54); s32 unk54; };
 s32 func_002D4958(S2D4958 *self) { return self->unk54; }
 
@@ -2503,6 +2965,21 @@ void func_002D9158(S2D9158 *self) { self->unk28 |= 1; }
 
 struct S2D9168 { PAD(0, 0x28); s8 unk28; };
 void func_002D9168(S2D9168 *self) { self->unk28 &= ~1; }
+
+struct S2D917C { PAD(0, 0x28); s8 unk28; };
+s32 func_002D917C(S2D917C *self) { return self->unk28 & 1; }
+
+struct S2D9374 { PAD(0, 0x28); s8 bits : 5; s8 flag : 1; };
+void func_002D9374(S2D9374 *self, u8 value) { self->flag = value; }
+
+struct S2D9398 { PAD(0, 0x28); s8 bits : 6; s8 flag : 1; };
+void func_002D9398(S2D9398 *self, u8 value) { self->flag = value; }
+
+struct S2D93BC { PAD(0, 0x28); s8 bits : 7; s8 flag : 1; };
+void func_002D93BC(S2D93BC *self, u8 value) { self->flag = value; }
+
+struct S2D942C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002D942C(S2D942C *self, u8 value) { self->flag = value; }
 
 struct S2DBE30 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_002DBE30(S2DBE30 *self, s32 value, u8 flag) {
@@ -2533,6 +3010,12 @@ void func_002F48A0(S2F48A0 *self) { self->unk28 |= 1; }
 struct S2F48B0 { PAD(0, 0x28); s8 unk28; };
 void func_002F48B0(S2F48B0 *self) { self->unk28 &= ~1; }
 
+struct S2F48C4 { PAD(0, 0x28); s8 unk28; };
+s32 func_002F48C4(S2F48C4 *self) { return self->unk28 & 1; }
+
+struct S2F4918 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_002F4918(S2F4918 *self, u8 value) { self->flag = value; }
+
 struct S2F4A4C { PAD(0, 0x1c); s32 unk1C; };
 void func_002F4A4C(S2F4A4C *self, s32 value) { self->unk1C = value; }
 
@@ -2549,8 +3032,26 @@ void *func_002F69EC(char *self) { return self + 0xD0; }
 struct S2F892C { PAD(0, 0xfc); f32 unkFC; };
 f32 func_002F892C(S2F892C *self) { return self->unkFC; }
 
+struct S2F89C4 { PAD(0, 0xA8); s8 bits : 2; s8 flag : 1; };
+void func_002F89C4(S2F89C4 *self, u8 value) { self->flag = value; }
+
+struct S2F9814 { PAD(0, 0xc); s8 unkC; };
+s32 func_002F9814(S2F9814 *self) { return self->unkC & 1; }
+
+struct S2F9880 { PAD(0, 0xd); s8 unkD; };
+s32 func_002F9880(S2F9880 *self) { return self->unkD & 1; }
+
 struct S2F988C { PAD(0, 0x10); s32 unk10; };
 s32 func_002F988C(S2F988C *self) { return self->unk10; }
+
+struct S305D58 { PAD(0, 0x59E); s8 bits : 4; s8 flag : 1; };
+void func_00305D58(S305D58 *self, u8 value) { self->flag = value; }
+
+struct S305D8C { PAD(0, 0x59E); s8 bits : 5; s8 flag : 1; };
+void func_00305D8C(S305D8C *self, u8 value) { self->flag = value; }
+
+struct S305DF0 { PAD(0, 0x59E); s8 bits : 7; s8 flag : 1; };
+void func_00305DF0(S305DF0 *self, u8 value) { self->flag = value; }
 
 struct S305F28 { PAD(0, 0x664); f32 unk664; };
 void func_00305F28(S305F28 *self, f32 value) { self->unk664 = value; }
@@ -2608,6 +3109,9 @@ void *func_0030E638(char *self) { return self + 0x30; }
 struct S30E640 { PAD(0, 0x34); s32 unk34; };
 s32 func_0030E640(S30E640 *self) { return self->unk34; }
 
+struct S329030 { PAD(0, 0x5A0); s8 bits : 3; s8 flag : 1; };
+void func_00329030(S329030 *self, u8 value) { self->flag = value; }
+
 struct S32A5C4 { f32 unk0; };
 f32 func_0032A5C4(S32A5C4 *self) { return self->unk0; }
 
@@ -2647,13 +3151,25 @@ s32 func_003310C8(S3310C8 *self) { return self->unk10; }
 struct S3312DC { PAD(0, 0x10c); f32 unk10C; };
 f32 func_003312DC(S3312DC *self) { return self->unk10C; }
 
+struct S332D68 { PAD(0, 0x101); s8 unk101; };
+s32 func_00332D68(S332D68 *self) { return self->unk101 & 1; }
+
 void *func_00335CC8(char *self) { return self + 0x50; }
+
+struct S3366AC { PAD(0, 0x158); s8 bits : 4; s8 flag : 1; };
+void func_003366AC(S3366AC *self, u8 value) { self->flag = value; }
+
+struct S3366D0 { PAD(0, 0x158); s8 bits : 7; s8 flag : 1; };
+void func_003366D0(S3366D0 *self, u8 value) { self->flag = value; }
 
 void *func_003366F4(char *self) { return self + 0x30; }
 
 void *func_003366FC(char *self) { return self + 0xC0; }
 
 void *func_00336704(char *self) { return self + 0x70; }
+
+struct S33670C { PAD(0, 0x159); s8 unk159; };
+s32 func_0033670C(S33670C *self) { return self->unk159 & 1; }
 
 void *func_00345C48(char *self) { return self + 0x10; }
 
@@ -2737,6 +3253,12 @@ void func_0036F300(S36F300 *self) { self->unk28 |= 1; }
 struct S36F310 { PAD(0, 0x28); s8 unk28; };
 void func_0036F310(S36F310 *self) { self->unk28 &= ~1; }
 
+struct S36F324 { PAD(0, 0x28); s8 unk28; };
+s32 func_0036F324(S36F324 *self) { return self->unk28 & 1; }
+
+struct S36F380 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0036F380(S36F380 *self, u8 value) { self->flag = value; }
+
 struct S370908 { PAD(0, 0x504); s32 unk504; };
 void func_00370908(S370908 *self, s32 value) { self->unk504 = value; }
 
@@ -2777,6 +3299,12 @@ void func_003855BC(S3855BC *self) { self->unk28 |= 1; }
 struct S3855CC { PAD(0, 0x28); s8 unk28; };
 void func_003855CC(S3855CC *self) { self->unk28 &= ~1; }
 
+struct S3855E0 { PAD(0, 0x28); s8 unk28; };
+s32 func_003855E0(S3855E0 *self) { return self->unk28 & 1; }
+
+struct S38563C { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_0038563C(S38563C *self, u8 value) { self->flag = value; }
+
 struct S387AC4 { PAD(0, 8); s8 unk8; PAD(9, 0xa); s16 unkA; };
 void func_00387AC4(S387AC4 *self, s32 value, u8 flag) {
     self->unkA = value;
@@ -2791,7 +3319,13 @@ void func_00387B18(S387B18 *self) { self->unk28 |= 1; }
 struct S387B28 { PAD(0, 0x28); s8 unk28; };
 void func_00387B28(S387B28 *self) { self->unk28 &= ~1; }
 
+struct S387B84 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_00387B84(S387B84 *self, u8 value) { self->flag = value; }
+
 void *func_00387F74(char *self) { return self + 0x50; }
+
+struct S387FF0 { PAD(0, 0x28); s8 unk28; };
+s32 func_00387FF0(S387FF0 *self) { return self->unk28 & 1; }
 
 struct S387FFC { PAD(0, 0x34); s32 unk34; };
 s32 func_00387FFC(S387FFC *self) { return self->unk34; }
@@ -2822,6 +3356,9 @@ void *func_003940DC(char *self) { return self + 0x90; }
 
 void *func_003940E4(char *self) { return self + 0xA0; }
 
+struct S394278 { s8 bits : 2; s8 flag : 1; };
+void func_00394278(S394278 *self, u8 value) { self->flag = value; }
+
 struct S3942E0 { PAD(0, 0x28); s32 unk28; };
 void func_003942E0(S3942E0 *self, s32 value) { self->unk28 = value; }
 
@@ -2839,6 +3376,9 @@ f32 func_00395B08(S395B08 *self) { return self->unkC0; }
 
 struct S398D84 { PAD(0, 0x50); f32 unk50; };
 void func_00398D84(S398D84 *self, f32 value) { self->unk50 = value; }
+
+struct S39B964 { PAD(0, 0x20); s8 bits : 7; s8 flag : 1; };
+void func_0039B964(S39B964 *self, u8 value) { self->flag = value; }
 
 struct S39D0D4 { PAD(0, 0x21); s8 unk21; };
 void func_0039D0D4(S39D0D4 *self) { self->unk21 &= ~2; }
@@ -2951,6 +3491,12 @@ void func_003E5F40(S3E5F40 *self) { self->unk28 |= 1; }
 struct S3E5F50 { PAD(0, 0x28); s8 unk28; };
 void func_003E5F50(S3E5F50 *self) { self->unk28 &= ~1; }
 
+struct S3E5F64 { PAD(0, 0x28); s8 unk28; };
+s32 func_003E5F64(S3E5F64 *self) { return self->unk28 & 1; }
+
+struct S3E5FB8 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_003E5FB8(S3E5FB8 *self, u8 value) { self->flag = value; }
+
 struct S3E65B8 { PAD(0, 0x50); s32 unk50; };
 s32 func_003E65B8(S3E65B8 *self) { return self->unk50; }
 
@@ -2971,6 +3517,12 @@ void func_003E7074(S3E7074 *self) { self->unk28 |= 1; }
 
 struct S3E7084 { PAD(0, 0x28); s8 unk28; };
 void func_003E7084(S3E7084 *self) { self->unk28 &= ~1; }
+
+struct S3E7098 { PAD(0, 0x28); s8 unk28; };
+s32 func_003E7098(S3E7098 *self) { return self->unk28 & 1; }
+
+struct S3E70F4 { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
+void func_003E70F4(S3E70F4 *self, u8 value) { self->flag = value; }
 
 struct S3E85C8 { PAD(0, 0xcc); s32 unkCC; };
 void func_003E85C8(S3E85C8 *self, s32 value) { self->unkCC = value; }

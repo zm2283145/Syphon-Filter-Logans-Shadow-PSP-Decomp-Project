@@ -88,6 +88,9 @@ def c_functions(m, layout, objs):
             text += f'.section .c.{addr:08X},"ax",@progbits\n' \
                     f'.type {label}, @function\n.globl {label}\n{label}:\n'
             for i, w in enumerate(f.words):
+                inner = labels.get(addr + i * 4)
+                if i and inner:     # an address inside it is used elsewhere
+                    text += f'.globl {inner}\n{inner}:\n'
                 if i * 4 in f.rels:
                     typ, sym = f.rels[i * 4]
                     a = m.c_address(sym)

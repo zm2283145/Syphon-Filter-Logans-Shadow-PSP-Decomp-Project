@@ -18,8 +18,11 @@ ISO MD5: `BD6E1501E67429622D9C99A0BB45B317`
 
 - `EBOOT.BIN` is a small loader; the game itself is the relocatable module `USRDIR/LS.PRX` (plain ELF on disc).
 - Other modules: `USRDIR/LS_PVP/LS_PVP.PRX` (multiplayer) and `USRDIR/COMBAT_OPS/COMBAT_OPS_DEMO.PRX`.
-- Under PPSSPP `LS.PRX` is loaded at **0x08812200** (`.rodata.sceModuleInfo` at 0x08DCFE84).
-- Shares most of its engine with Dark Mirror (see the sibling Dark Mirror decomp project); most gameplay functions map 1:1.
+- Both modules can be rebuilt byte-identically from your own ISO, see [docs/pipeline.md](docs/pipeline.md).
+- The modules still contain C++ class names, see [docs/classes.md](docs/classes.md).
+- Current state and next steps: [docs/HANDOFF.md](docs/HANDOFF.md).
+- From an earlier session, not checked: under PPSSPP `LS.PRX` is loaded at **0x08812200** (`.rodata.sceModuleInfo` at 0x08DCFE84).
+- Shares much of its engine with Dark Mirror and Combat Ops.
 
 ## Ground rules
 
