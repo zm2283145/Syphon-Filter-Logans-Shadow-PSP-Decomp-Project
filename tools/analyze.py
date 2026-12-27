@@ -131,7 +131,8 @@ class Analysis:
                 self.addr_taken.add(r.target)
             prev = r
         self.islands = {}       # start -> end of data kept inside .text
-        for t in self.addr_taken:
+        inside = {t for site, t in self.pointers.items() if site < size}
+        for t in self.addr_taken | inside:
             end = self._island(t)
             if end:
                 self.islands[t] = end
@@ -139,10 +140,15 @@ class Analysis:
             self.addr_taken.discard(t)
 
     def _island(self, addr):
-        """End of a NUL-terminated string stored in .text at addr, or 0."""
+        """End of the string or variable stored in .text at addr, or 0."""
         data = self.text.data
+        r = self.relocs.get(addr)
+        w = self.words[addr >> 2] if addr & 3 == 0 else 1
+        if w == 0 or r is not None and r.type == R_32 or \
+                (w < 0x800 and w & 0x20):
+            return (addr & ~3) + 4      # a variable, not an instruction
         end = data.find(b'\0', addr, addr + 512)
-        if end < addr + 1 or \
+        if end < addr + 3 or \
                 any(c < 32 or c > 126 for c in data[addr:end]):
             return 0
         end += 1
@@ -175,8 +181,9 @@ class Analysis:
 
     def _sweep(self):
         words, size = self.words, self.text.size
-        self.data_targets = {r.target for r in self.text_relocs
-                             if r.type == R_LO16}
+        lst = self.text_relocs
+        self.data_targets = {b.target for a, b in zip(lst, lst[1:])
+                             if a.type == R_HI16 and b.type == R_LO16}
         self.funcs = []
         entries = self.entries
         # First pass uses calls only.  Pointers that are not jump table
@@ -234,12 +241,16 @@ class Analysis:
                         break
                     if kind in 'Bjrt' and limit == a and a in entries:
                         break
+                # SNC leaves an unreachable `b .; nop` after some functions.
+                while a + 8 <= size and words[a >> 2] == 0x1000FFFF and \
+                        words[(a >> 2) + 1] == 0 and a not in entries:
+                    a += 8
                 f.end = min(a, size)
                 self.funcs.append(f)
                 pos = f.end
             if attempt == 0:
                 for t in self.pointers.values():
-                    if t not in table_targets:
+                    if t not in table_targets and t not in self.islands:
                         entries.setdefault(t, set()).add('pointer')
                 for t in self.addr_taken:
                     if t not in table_targets:
