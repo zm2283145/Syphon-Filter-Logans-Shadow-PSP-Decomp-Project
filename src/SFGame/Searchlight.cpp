@@ -220,3 +220,103 @@ void func_0054A260(S54A260 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SD30 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_00000D30(SD30 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct SE6C {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_00000E6C(SE6C *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct SF48 {
+    VEntry *unk0;
+};
+s32 func_00000F48(SF48 *self) {
+    VEntry *entry;
+
+    entry = &self->unk0[1];
+    return (s32)*(u8 *)((char *)((void *(*)(void *))entry->func)((char *)self + entry->adjust) + 8);
+}
+
+s32 func_00000FD0(s32 arg0, s32 arg1) {
+    return arg1;
+}
+
+void func_00223C70(s32, s32);
+void func_000010DC(s32 arg0) {
+    func_00223C70(arg0, 0);
+}
+
+struct S1130_1;
+struct S1130;
+struct S1130_1 {
+    s32 unk0;
+    s32 unk4;
+};
+struct S1130 {
+    PAD(0, 0x130);
+    S1130_1 *unk130;
+    s32 unk134;
+};
+void *func_00001130(S1130 *self) {
+    S1130_1 *temp_a1;
+    S1130_1 *var_v0;
+
+    temp_a1 = self->unk130;
+    var_v0 = 0;
+    if (temp_a1 != 0 && ((temp_a1->unk4 ^ 0xBEBAAFDE) | (temp_a1->unk0 ^ self->unk134)) == 0) {
+        var_v0 = temp_a1;
+    }
+    return var_v0;
+}
+
+struct S19E4;
+struct S19E4_1;
+struct S19E4_2;
+struct S19E4 {
+    f32 unk0;
+};
+struct S19E4_1 {
+    f32 unk0;
+};
+struct S19E4_2 {
+    f32 unk0;
+};
+void func_000019E4(s32 arg0, S19E4 *arg1, S19E4_1 *arg2, S19E4_2 *arg3, f32 fparg0) {
+    arg1->unk0 = (arg3->unk0 - arg2->unk0) * fparg0;
+}
+
+extern s32 D_006765BC;
+s32 func_00145C20(void);
+void func_003ABCB4(s32, s32);
+void func_00001AE4(void) {
+    func_003ABCB4(*(s32 *)((char *)func_00145C20()), D_006765BC);
+}
+
+}

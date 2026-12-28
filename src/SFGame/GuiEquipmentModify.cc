@@ -1,6 +1,6 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
-#include "types.h"
+#include "script.h"
 
 extern "C" {
 
@@ -35,6 +35,102 @@ void func_00551DE4(S551DE4 *self, s32 flags) {
             func_003844E4(self);
         }
     }
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S97864_1;
+struct S97864;
+struct S97864_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S97864 {
+    PAD(0, 0x50);
+    S97864_1 *unk50;
+};
+void func_003EEEDC(void *, f32);
+void func_00097864(S97864 *self, f32 fparg0) {
+    VEntry *entry;
+    S97864_1 *temp_a0;
+
+    temp_a0 = self->unk50;
+    if (temp_a0 != 0) {
+        entry = &temp_a0->unk10[26];
+        ((void (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+        func_003EEEDC(self->unk50, 0.1f);
+        self->unk50 = 0;
+    }
+}
+
+extern char D_005C8330[];
+extern s32 D_0062FA20;
+void func_0022C2D8(s32, void *, s32);
+void func_002EBE34(s32);
+void func_00097940(s32 arg0) {
+    func_002EBE34(arg0);
+    func_0022C2D8(D_0062FA20, D_005C8330, 0);
+}
+
+void func_0022C348(s32, void *);
+void func_002EC060(s32);
+void func_000981A0(s32 arg0) {
+    func_002EC060(arg0);
+    func_0022C348(D_0062FA20, D_005C8330);
+}
+
+extern char D_005C83C0[];
+s32 func_000975BC(s32);
+s32 operator_new_tracked(s32, s32, void *, s32);
+s32 func_00099B10(void) {
+    s32 temp_v0;
+    s32 var_s1;
+
+    var_s1 = 0;
+    temp_v0 = operator_new_tracked(0x9B0, 0, D_005C83C0, 0x3A);
+    if (temp_v0 != 0) {
+        func_000975BC(temp_v0);
+        var_s1 = temp_v0;
+    }
+    return var_s1;
+}
+
+struct S9BBC4 {
+    PAD(0, 0x4C);
+    s32 unk4C;
+};
+void func_002EACF0(s32, s32, s32);
+void func_0009BBC4(S9BBC4 *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk4C;
+    if (temp_a1 != 0) {
+        func_002EACF0(temp_a1, arg1, 0);
+    }
+}
+
+struct S9BDE0 {
+    void *unk0;
+};
+extern char D_005C871C[];
+s32 func_002EB824(void *);
+void *func_0009BDE0(void) {
+    S9BDE0 *temp_v0;
+    S9BDE0 *var_s1;
+
+    var_s1 = 0;
+    temp_v0 = (S9BDE0 *)operator_new_tracked(0x50, 0, D_005C871C, 0x3A);
+    if (temp_v0 != 0) {
+        func_002EB824(temp_v0);
+        temp_v0->unk0 = (void *)D_00634B20;
+        var_s1 = temp_v0;
+    }
+    return var_s1;
 }
 
 }

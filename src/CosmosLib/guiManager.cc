@@ -29,3 +29,15 @@ void *GuiManager_LoadWidget(GuiManager *self, void *type) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_002EB740(s32);
+s32 func_002E61A4(s32 arg0, s32 arg1) {
+    return func_002EB740(arg1 + 1);
+}
+
+}

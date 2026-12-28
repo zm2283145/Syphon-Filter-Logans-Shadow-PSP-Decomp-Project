@@ -18,3 +18,28 @@ void func_002D7450(void *);
 void func_002D7468(void) { func_002D7450(D_0061435C); }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_002D6954(s32);
+s32 func_002D6998(s32 arg0) {
+    if (arg0 == 0) {
+        return -1;
+    }
+    return func_002D6954(arg0);
+}
+
+extern s32 D_0066BBD8;
+s32 func_002D6AB8(s32 arg0) {
+    return *(s32 *)((char *)(D_0066BBD8 + arg0 * 4));
+}
+
+extern char D_00614384[];
+s32 func_002D7488(s32 arg0) {
+    return *(s32 *)((char *)((char *)D_00614384 + arg0 * 4));
+}
+
+}

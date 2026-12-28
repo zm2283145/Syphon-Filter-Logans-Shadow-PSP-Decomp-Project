@@ -144,3 +144,83 @@ void func_0055CFD8(S55CFD8 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S27DAE4 {
+    PAD(0, 0x28);
+    s8 unk28;
+};
+s32 func_0027DAE4(S27DAE4 *self) {
+    return (self->unk28 & 0x20) != 0;
+}
+
+struct S27DB0C {
+    PAD(0, 0x14);
+    s32 unk14;
+};
+void func_0027DB0C(S27DB0C *self, s32 arg1) {
+    self->unk14 = self->unk14 + arg1;
+}
+
+struct S27DB24 {
+    PAD(0, 0x10);
+    s32 unk10;
+    s32 unk14;
+};
+void func_0027DB24(S27DB24 *self, s32 arg1, s32 arg2) {
+    self->unk10 = arg1;
+    self->unk14 = arg2;
+}
+
+struct S27DB38 {
+    PAD(0, 0x24);
+    s32 unk24;
+};
+s32 func_0027DB38(S27DB38 *self) {
+    return self->unk24 + 1;
+}
+
+struct S27DB4C {
+    PAD(0, 0x20);
+    s32 unk20;
+    s32 unk24;
+};
+void func_0027DB4C(S27DB4C *self, s32 arg1) {
+    if (self->unk24 >= arg1) {
+        self->unk20 = arg1;
+    }
+}
+
+struct S27F144 {
+    void *unk0;
+    s32 unk4;
+    s16 unk8;
+    s16 unkA;
+};
+extern f32 D_006131A8;
+extern S27F144 D_006131AC;
+extern char D_006131B8[];
+extern char D_006619A4[];
+void func_00437838(void *);
+void func_0027F144(void) {
+    D_0062B410 = (void *)&D_006131AC;
+    D_006131AC.unk0 = (void *)D_006619A4;
+    D_006131AC.unk8 = 0;
+    D_006131AC.unkA = 0;
+    D_006131AC.unk4 = 0;
+    D_006131A8 = 32.0f;
+    func_00437838(D_006131B8);
+}
+
+struct S27F2FC {
+    s8 unk0;
+};
+void func_0027F2FC(s32 arg0, S27F2FC *arg1) {
+    arg1->unk0 = 0;
+}
+
+}

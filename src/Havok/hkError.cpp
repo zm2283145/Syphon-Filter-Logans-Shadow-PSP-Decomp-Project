@@ -26,3 +26,18 @@ struct S45D72C { PAD(0, 0xe); s16 unkE; };
 s16 func_0045D72C(S45D72C *self) { return self->unkE; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S45D3D0 {
+    PAD(0, 0x18);
+    s32 unk18;
+};
+s32 func_0045D3D0(S45D3D0 *self, s32 arg1) {
+    return self->unk18 + arg1 * 0x14;
+}
+
+}

@@ -43,3 +43,37 @@ extern char D_005D0FB0[];
 char *func_00593144(void) { return D_005D0FB0; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S10A734 {
+    PAD(0, 0x3C);
+    s32 unk3C;
+    PAD(0x40, 0x64);
+    s32 unk64;
+};
+void func_0036ADA0(s32);
+s32 func_003844E4(void *);
+void func_0010A734(S10A734 *self, s32 arg1) {
+    s32 temp_a0;
+    s32 temp_a0_2;
+
+    if (self != 0) {
+        temp_a0 = self->unk64;
+        if (temp_a0 != 0) {
+            func_0036ADA0(temp_a0);
+        }
+        temp_a0_2 = self->unk3C;
+        if (temp_a0_2 != 0) {
+            func_0036ADA0(temp_a0_2);
+        }
+        if (arg1 & 1) {
+            func_003844E4(self);
+        }
+    }
+}
+
+}

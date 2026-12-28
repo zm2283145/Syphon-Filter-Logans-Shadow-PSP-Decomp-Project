@@ -404,3 +404,196 @@ s32 cScriptInterpreter_callScheduledFunction(cScriptInterpreter *self, FuncDef *
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3AD530 {
+    PAD(0, 0x24);
+    u8 unk24;
+};
+s32 func_003AD484(s32, s32);
+void *func_003AD530(s32 arg0, s32 arg1, s32 arg2) {
+    S3AD530 *temp_v0;
+
+    temp_v0 = (S3AD530 *)func_003AD484(arg0, arg1);
+    if (temp_v0 != 0 && temp_v0->unk24 != 0) {
+        return temp_v0;
+    }
+    return 0;
+}
+
+struct S3AD56C {
+    s8 unk0;
+};
+extern char D_0066D328[];
+s32 func_0043C160(void *, s32);
+s32 func_0043C1CC(void *, s32);
+s32 func_0043C49C(s32, s32);
+void *func_003AD56C(s32 arg0) {
+    s32 temp_v0;
+    s32 var_a0;
+    S3AD56C *temp_v0_2;
+
+    temp_v0 = func_0043C49C(arg0, 0x5C);
+    var_a0 = arg0;
+    if (temp_v0 != 0) {
+        var_a0 = temp_v0 + 1;
+    }
+    func_0043C1CC(D_0066D328, var_a0);
+    temp_v0_2 = (S3AD56C *)func_0043C160(D_0066D328, 0x2E);
+    if (temp_v0_2 != 0) {
+        temp_v0_2->unk0 = 0;
+    }
+    return D_0066D328;
+}
+
+struct S3ADDA0 {
+    s32 unk0;
+};
+s32 func_003ADDA0(S3ADDA0 *self, s32 arg1) {
+    return self->unk0 + arg1 * 4;
+}
+
+struct S3ADDB0_1;
+struct S3ADDB0;
+struct S3ADDB0_1 {
+    PAD(0, 0x30);
+    s32 unk30;
+};
+struct S3ADDB0 {
+    s32 unk0;
+    S3ADDB0_1 *unk4;
+};
+void func_00384864(s32, s32, s32);
+s32 func_003ADDB0(S3ADDB0 *self, s32 arg1) {
+    s32 temp_a0;
+    s32 temp_a2;
+
+    temp_a2 = self->unk0;
+    if (temp_a2 != 0) {
+        temp_a0 = self->unk4->unk30;
+        if (temp_a0 != 0) {
+            func_00384864(arg1, temp_a2, temp_a0);
+            return 1;
+        }
+    }
+    return 0;
+}
+
+struct S3ADDFC_1;
+struct S3ADDFC;
+struct S3ADDFC_1 {
+    PAD(0, 0x30);
+    s32 unk30;
+};
+struct S3ADDFC {
+    s32 unk0;
+    S3ADDFC_1 *unk4;
+};
+void func_00384BC8(s32, s32, s32);
+void func_003ADDFC(S3ADDFC *self, s32 arg1) {
+    s32 temp_a0;
+    s32 temp_a2;
+
+    temp_a2 = self->unk0;
+    if (temp_a2 != 0) {
+        temp_a0 = self->unk4->unk30;
+        if (temp_a0 != 0) {
+            func_00384BC8(arg1, temp_a2, temp_a0);
+        }
+    }
+}
+
+struct S3ADE78 {
+    PAD(0, 4);
+    s8 unk4;
+};
+void func_003ADE78(S3ADE78 *self, u8 arg1) {
+    self->unk4 = (s8)arg1;
+}
+
+struct S3B02F0 {
+    s32 unk0;
+};
+s32 func_003B02F0(s32 arg0, S3B02F0 *arg1) {
+    s32 var_v0;
+
+    var_v0 = -1;
+    if (arg1 != 0) {
+        var_v0 = arg1->unk0;
+    }
+    return var_v0;
+}
+
+struct S3B0830 {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+};
+s32 func_00384190(s32, s32, void *, s32);
+s32 func_00384504(s32, s32, s32);
+s32 func_0043C210(s32);
+void *func_003B0830(S3B0830 *self, s32 arg1, s32 arg2) {
+    s32 temp_s2;
+    s32 temp_v0;
+
+    self->unk0 = 0;
+    self->unk4 = 0;
+    self->unk8 = arg2;
+    if (arg1 != 0) {
+        temp_s2 = func_0043C210(arg1) + 1;
+        temp_v0 = func_00384190(temp_s2, 0, D_005EB008, 0x8FF);
+        self->unk0 = temp_v0;
+        func_00384504(temp_v0, arg1, temp_s2);
+    }
+    return self;
+}
+
+s32 func_003B2A3C(s32, s32);
+s32 func_003B2A70(s32 arg0, s32 arg1) {
+    return func_003B2A3C(arg0, arg1) + 1 != 0;
+}
+
+struct S3B349C {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+    s32 unkC;
+};
+void func_003B349C(S3B349C *self) {
+    cScriptInterpreter_callScheduledFunction((cScriptInterpreter *)(s32)D_00628A7C, (FuncDef *)self->unk8, (s32 *)self->unk0, self->unk4, self->unkC);
+}
+
+struct S3B4D80 {
+    s32 unk0;
+};
+s32 func_003B4CEC(s32);
+s32 func_003B4D80(S3B4D80 *self) {
+    return func_003B4CEC(self->unk0) & 0xFF;
+}
+
+s32 func_003B2760(s32, s32, s32, s32);
+s32 func_003B28A4(s32, s32, s32, s32, ...);
+s32 func_003B5120(s32 arg0, s32 arg1) {
+    if (func_003B2760((s32)D_00628A7C, arg0, arg1, 1) != 0) {
+        return func_003B28A4((s32)D_00628A7C, arg0, arg1, 1);
+    }
+    return -1;
+}
+
+struct S3B5194 {
+    s32 unk0;
+    s32 unk4;
+};
+s32 func_003B5120(s32, s32);
+void func_003B5194(S3B5194 *self) {
+    s32 temp_s0;
+
+    temp_s0 = self->unk0;
+    func_003B5120(temp_s0, (s32)func_003EF028((void *)self->unk4));
+}
+
+}

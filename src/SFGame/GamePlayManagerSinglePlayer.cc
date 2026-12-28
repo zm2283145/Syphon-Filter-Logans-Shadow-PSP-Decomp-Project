@@ -105,3 +105,20 @@ s32 func_00079CA0(void) { return 0; }
 void func_00079CA8(void) {}
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S79AD8 {
+    PAD(0, 0x58);
+    s32 unk58;
+    PAD(0x5C, 0x60);
+    s32 unk60;
+};
+void func_00079AD8(S79AD8 *self) {
+    self->unk58 = self->unk60;
+}
+
+}

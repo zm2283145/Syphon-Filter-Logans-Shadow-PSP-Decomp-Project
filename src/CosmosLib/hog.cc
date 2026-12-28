@@ -103,3 +103,59 @@ s32 cHogFile_CloseHog(cHogFile *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_002C1854(s32, s32, s32);
+s32 func_002F1D30(s32 arg0, u8 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = arg0 + 0x100;
+    if (arg1) {
+        func_002C1854(temp_a1, arg0, 0x8000);
+    } else {
+        func_002C1854(temp_a1, arg0, 1);
+    }
+    return 0;
+}
+
+struct S2F1DA4 {
+    PAD(0, 0x1B8);
+    s32 unk1B8;
+};
+s32 func_002F1DA4(S2F1DA4 *self, s32 arg1, s32 arg2) {
+    return *(s32 *)((char *)(self->unk1B8 + arg1 * 4));
+}
+
+struct S2F32B8;
+struct S2F32B8_1;
+struct S2F32B8 {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+};
+struct S2F32B8_1 {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+};
+extern char D_00614600[];
+extern char D_0061460C[];
+extern S2F32B8 D_00678900;
+extern S2F32B8_1 D_0067A170;
+void func_00437838(void *);
+void func_002F32B8(void) {
+    D_00678900.unk8 = 0;
+    D_00678900.unk4 = 0;
+    D_00678900.unk0 = 0;
+    func_00437838(D_00614600);
+    D_0067A170.unk8 = 0;
+    D_0067A170.unk4 = 0;
+    D_0067A170.unk0 = 0;
+    func_00437838(D_0061460C);
+}
+
+}

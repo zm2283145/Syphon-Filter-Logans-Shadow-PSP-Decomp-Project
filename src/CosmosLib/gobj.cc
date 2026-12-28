@@ -173,3 +173,353 @@ void func_005613B8(S5613B8 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2D8B54_1;
+struct S2D8B54;
+struct S2D8B54_1 {
+    PAD(0, 0x50);
+    VEntry *unk50;
+};
+struct S2D8B54 {
+    PAD(0, 0x28);
+    s8 unk28;
+    PAD(0x29, 0x34);
+    S2D8B54_1 *unk34;
+};
+extern char D_005E30AC[];
+s32 func_003841C4(void *, s32);
+void func_002D8B54(S2D8B54 *self) {
+    VEntry *entry;
+    S2D8B54_1 *temp_a0;
+
+    if (self->unk34 != 0) {
+        if (self->unk28 & 0x10) {
+            func_003841C4(D_005E30AC, 0x25B);
+            temp_a0 = self->unk34;
+            if (temp_a0 != 0) {
+                entry = &temp_a0->unk50[2];
+                ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, 3);
+            }
+            self->unk28 = (s8)(self->unk28 & ~0x10);
+        }
+        self->unk34 = 0;
+    }
+}
+
+struct S2D8BD4_1;
+struct S2D8BD4;
+struct S2D8BD4_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S2D8BD4 {
+    PAD(0, 0x3C);
+    S2D8BD4_1 *unk3C;
+};
+void func_002D8BD4(S2D8BD4 *self) {
+    VEntry *entry;
+    S2D8BD4_1 *temp_a0;
+
+    temp_a0 = self->unk3C;
+    if (temp_a0 != 0) {
+        entry = &temp_a0->unk10[39];
+        ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, 0);
+        self->unk3C = 0;
+    }
+}
+
+struct S2D8FF0_1;
+struct S2D8FF0;
+struct S2D8FF0_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S2D8FF0 {
+    PAD(0, 0x3C);
+    S2D8FF0_1 *unk3C;
+};
+void func_002D8FF0(S2D8FF0 *self) {
+    VEntry *entry;
+    S2D8FF0_1 *temp_a0;
+
+    temp_a0 = self->unk3C;
+    if (temp_a0 != 0) {
+        entry = &temp_a0->unk10[15];
+        ((void (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+    }
+}
+
+struct S2D9450 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_002D9450(S2D9450 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S2D8B54;
+struct S2D95A8 {
+    PAD(0, 0x28);
+    s8 unk28;
+    PAD(0x29, 0x34);
+    s32 unk34;
+};
+void func_002D8B54(S2D8B54 *);
+void func_002D95A8(S2D95A8 *self, s32 arg1) {
+    func_002D8B54((S2D8B54 *)self);
+    self->unk28 = (s8)(self->unk28 & ~0x10);
+    self->unk34 = arg1;
+}
+
+struct S2D95EC;
+struct S2D95EC_1;
+struct S2D95EC {
+    PAD(0, 0x10);
+    VEntry *unk10;
+    PAD(0x14, 0x34);
+    s32 unk34;
+};
+struct S2D95EC_1 {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+extern char D_00678000[];
+void func_003F9FA0(s32, s32, s32, s32);
+void func_002D95EC(S2D95EC *self, S2D95EC_1 *arg1) {
+    VEntry *entry;
+    s32 temp_s0;
+    VEntry *temp_a0;
+
+    if (arg1 != 0) {
+        if (self->unk34 == 0) {
+            temp_a0 = self->unk10;
+            entry = &temp_a0[43];
+            ((s32 (*)(void *, void *, s32))entry->func)((char *)self + entry->adjust, D_00678000, 1);
+        }
+        temp_s0 = arg1->unk34;
+        if (temp_s0 != 0) {
+            func_003F9FA0(self->unk34, temp_s0, 0, 0);
+        }
+    }
+}
+
+struct S2D966C {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+void func_003F929C(s32, s32);
+void func_002D966C(S2D966C *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk34;
+    if (temp_a1 != 0) {
+        func_003F929C(temp_a1, arg1);
+    }
+}
+
+struct S2D96A0 {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+void func_003F98F8(s32, s32);
+void func_002D96A0(S2D96A0 *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk34;
+    if (temp_a1 != 0) {
+        func_003F98F8(temp_a1, arg1);
+    }
+}
+
+struct S2D96D4 {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+void func_003F99F8(s32, s32);
+void func_002D96D4(S2D96D4 *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk34;
+    if (temp_a1 != 0) {
+        func_003F99F8(temp_a1, arg1);
+    }
+}
+
+struct S2D9708 {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+void func_003F9B14(s32, s32);
+void func_002D9708(S2D9708 *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk34;
+    if (temp_a1 != 0) {
+        func_003F9B14(temp_a1, arg1);
+    }
+}
+
+struct S2D9790 {
+    PAD(0, 0x34);
+    s32 unk34;
+};
+void func_003F9BD8(s32, s32);
+void func_002D9790(S2D9790 *self, s32 arg1) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk34;
+    if (temp_a1 != 0) {
+        func_003F9BD8(temp_a1, arg1);
+    }
+}
+
+struct S2DA194 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+    s32 unk20;
+};
+void func_002DA194(S2DA194 *self, s32 arg1, s32 arg2) {
+    self->unk1C = (f32)arg1;
+    if (self->unk20 < 0) {
+        self->unk20 = arg1;
+    }
+}
+
+struct S2DA654 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_002DA654(S2DA654 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S2DA6A4_1;
+struct S2DA6A4;
+struct S2DA6A4_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S2DA6A4 {
+    PAD(0, 0x3C);
+    S2DA6A4_1 *unk3C;
+};
+s32 func_002DA6A4(S2DA6A4 *self) {
+    VEntry *entry;
+    s32 var_v0;
+    S2DA6A4_1 *temp_a0;
+
+    temp_a0 = self->unk3C;
+    var_v0 = -1;
+    if (temp_a0 != 0) {
+        entry = &temp_a0->unk10[29];
+        var_v0 = ((s32 (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+    }
+    return var_v0;
+}
+
+struct S2DA748 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+s32 func_002DA748(S2DA748 *self, s32 arg1) {
+    VEntry *entry;
+
+    entry = &self->unk10[86];
+    return arg1 != ((s32 (*)(void *))entry->func)((char *)self + entry->adjust);
+}
+
+struct S2DA788_1;
+struct S2DA788;
+struct S2DA788_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S2DA788 {
+    PAD(0, 0x3C);
+    S2DA788_1 *unk3C;
+};
+void func_002DA788(S2DA788 *self) {
+    VEntry *entry;
+    S2DA788_1 *temp_a0;
+
+    if (self->unk3C != 0) {
+        func_003841C4(D_005E30AC, 0x387);
+        temp_a0 = self->unk3C;
+        if (temp_a0 != 0) {
+            entry = &temp_a0->unk10[1];
+            ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, 3);
+        }
+        self->unk3C = 0;
+    }
+}
+
+struct S2DA788;
+struct S2DA7EC_1;
+struct S2DA7EC;
+struct S2DA7EC_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S2DA7EC {
+    PAD(0, 0x3C);
+    S2DA7EC_1 *unk3C;
+};
+void func_002DA788(S2DA788 *);
+void func_002DA7EC(S2DA7EC *self, S2DA7EC_1 *arg1) {
+    VEntry *entry;
+
+    if (self->unk3C != 0) {
+        func_002DA788((S2DA788 *)self);
+    }
+    self->unk3C = arg1;
+    if (arg1 != 0) {
+        entry = &arg1->unk10[39];
+        ((void (*)(void *, void *))entry->func)((char *)arg1 + entry->adjust, self);
+    }
+}
+
+struct S2DA9BC;
+struct S2DA9BC_1;
+struct S2DA9BC {
+    PAD(0, 0x10);
+    void *unk10;
+    PAD(0x14, 0x40);
+    s32 unk40;
+    s8 unk44;
+    PAD(0x45, 0x48);
+    s32 unk48;
+};
+struct S2DA9BC_1 {
+    s32 unk0;
+};
+s32 func_002D8A94(void *, s32, s32, void *);
+void *func_002DA9BC(S2DA9BC *self, s32 arg1, s32 arg2) {
+    S2DA9BC_1 sp0;
+
+    sp0.unk0 = 0;
+    func_002D8A94(self, 0, 0, &sp0);
+    self->unk10 = (void *)D_0064F0F8;
+    self->unk40 = arg1;
+    self->unk48 = arg2;
+    self->unk44 = 0;
+    return self;
+}
+
+}

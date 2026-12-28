@@ -136,3 +136,167 @@ extern char D_0058B714[];
 char *func_0058B748(void) { return D_0058B714; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S231D4 {
+    PAD(0, 0x18);
+    f32 unk18;
+    PAD(0x1C, 0x20);
+    f32 unk20;
+};
+s32 func_002DD79C(void *);
+void func_000231D4(S231D4 *self, f32 fparg0) {
+    f32 temp_f12;
+    f32 temp_f14;
+
+    temp_f14 = self->unk20;
+    if (!(temp_f14 <= 0.0f)) {
+        temp_f12 = temp_f14 - fparg0;
+        self->unk20 = temp_f12;
+        if (temp_f12 <= 0.0f) {
+            self->unk18 = 1.0f;
+        }
+    }
+    if (func_002DD79C(self) == 0) {
+        self->unk18 = 1.0f;
+    }
+}
+
+struct S235D8 {
+    s32 unk0;
+    s32 unk4;
+};
+void *func_000235D8(S235D8 *self) {
+    self->unk0 = 0;
+    self->unk4 = 0;
+    return self;
+}
+
+struct S23980 {
+    s32 unk0;
+    s32 unk4;
+};
+void func_0036ED00(s32, s32, f32);
+void func_00023980(S23980 *self) {
+    s32 temp_a0;
+    s32 temp_s0;
+
+    temp_a0 = self->unk4;
+    if (temp_a0 != 0) {
+        func_0036ED00(temp_a0, 0, 0.5f);
+    }
+    temp_s0 = self->unk0;
+    if (temp_s0 != 0) {
+        func_0036ED00(temp_s0, 0, 0.5f);
+    }
+}
+
+struct S239D4 {
+    s32 unk0;
+    s32 unk4;
+};
+void func_0036ED48(s32, s32, f32);
+void func_000239D4(S239D4 *self) {
+    s32 temp_a0;
+    s32 temp_s0;
+
+    temp_a0 = self->unk4;
+    if (temp_a0 != 0) {
+        func_0036ED48(temp_a0, 0xFF, 0.5f);
+    }
+    temp_s0 = self->unk0;
+    if (temp_s0 != 0) {
+        func_0036ED48(temp_s0, 0xFF, 0.5f);
+    }
+}
+
+struct S23E24 {
+    s32 unk0;
+    s32 unk4;
+};
+void func_0036E438(s32);
+void func_00023E24(S23E24 *self) {
+    s32 temp_a0;
+    s32 temp_a0_2;
+
+    temp_a0 = self->unk0;
+    if (temp_a0 != 0) {
+        func_0036E438(temp_a0);
+    }
+    temp_a0_2 = self->unk4;
+    if (temp_a0_2 != 0) {
+        func_0036E438(temp_a0_2);
+    }
+    self->unk0 = 0;
+    self->unk4 = 0;
+}
+
+s32 func_00022FDC(s32);
+s32 func_00026100(s32 arg0, s32 arg1) {
+    if (func_00022FDC(arg0) != 0) {
+        return 1;
+    }
+    return 0;
+}
+
+struct S264EC {
+    PAD(0, 0x28);
+    s32 unk28;
+    s32 unk2C;
+};
+void func_00022E8C(void *);
+void func_000264EC(S264EC *self, s32 arg1) {
+    s32 temp_a0;
+    s32 temp_s0;
+
+    func_00022E8C(self);
+    temp_a0 = self->unk2C;
+    if (temp_a0 != 0) {
+        func_0036ED00(temp_a0, 0, 0.5f);
+    }
+    temp_s0 = self->unk28;
+    if (temp_s0 != 0) {
+        func_0036ED00(temp_s0, 0, 0.5f);
+    }
+}
+
+struct S26544 {
+    PAD(0, 0x28);
+    s32 unk28;
+    s32 unk2C;
+};
+void func_00022E60(void *);
+void func_00026544(S26544 *self) {
+    s32 temp_a0;
+    s32 temp_s0;
+
+    func_00022E60(self);
+    temp_a0 = self->unk2C;
+    if (temp_a0 != 0) {
+        func_0036ED48(temp_a0, 0xFF, 0.5f);
+    }
+    temp_s0 = self->unk28;
+    if (temp_s0 != 0) {
+        func_0036ED48(temp_s0, 0xFF, 0.5f);
+    }
+}
+
+struct S28CE4 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_00028CE4(S28CE4 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

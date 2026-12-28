@@ -222,3 +222,239 @@ void func_0054D628(S54D628 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S45860 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_00045860(S45860 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S45BC4 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+void func_00045BC4(S45BC4 *self) {
+    VEntry *entry;
+    VEntry *entry2;
+
+    entry = &self->unk10[29];
+    if (((s32 (*)(void *))entry->func)((char *)self + entry->adjust) != 0) {
+        entry2 = &self->unk10[95];
+        ((void (*)(void *))entry2->func)((char *)self + entry2->adjust);
+    }
+}
+
+struct S45D24 {
+    PAD(0, 0x28);
+    s8 unk28;
+    PAD(0x29, 0x74);
+    u8 unk74;
+};
+s32 func_00384764(s32, s32);
+s32 func_00045D24(S45D24 *self, s32 arg1) {
+    func_00384764(arg1, (self->unk28 & 1) & 0xFF);
+    func_00384764(arg1, self->unk74 & 0xFF);
+    return 1;
+}
+
+struct S45F78_1;
+struct S45F78;
+struct S45F78_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S45F78 {
+    PAD(0, 0x40);
+    S45F78_1 *unk40;
+};
+void func_00045F78(S45F78 *self, s32 arg1) {
+    VEntry *entry;
+    S45F78_1 *temp_a0;
+
+    temp_a0 = self->unk40;
+    entry = &temp_a0->unk10[67];
+    ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, arg1);
+}
+
+struct S463E8 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_000463E8(S463E8 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S4650C {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0004650C(S4650C *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S46574_2;
+struct S46574_1;
+struct S46574;
+struct S46574_2 {
+    PAD(0, 0x10);
+    s32 unk10;
+};
+struct S46574_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+    PAD(0x14, 0x48);
+    S46574_2 *unk48;
+};
+struct S46574 {
+    PAD(0, 0x4C);
+    S46574_1 *unk4C;
+    PAD(0x50, 0x7F);
+    s8 unk7F;
+};
+s32 func_00046574(S46574 *self) {
+    VEntry *entry;
+    s32 var_v0;
+    S46574_1 *temp_a0;
+
+    var_v0 = 0;
+    if (self->unk7F & 1) {
+        temp_a0 = self->unk4C;
+        if ((temp_a0->unk48->unk10 != 0) & 0xFF) {
+            entry = &temp_a0->unk10[38];
+            var_v0 = ((s32 (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+        }
+    }
+    return var_v0;
+}
+
+struct S465CC_1;
+struct S465CC;
+struct S465CC_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S465CC {
+    PAD(0, 0x4C);
+    S465CC_1 *unk4C;
+    PAD(0x50, 0x7F);
+    s8 unk7F;
+};
+s32 func_000465CC(S465CC *self) {
+    VEntry *entry;
+    s32 var_v0;
+    S465CC_1 *temp_a0;
+
+    var_v0 = 0;
+    if (self->unk7F & 1) {
+        temp_a0 = self->unk4C;
+        entry = &temp_a0->unk10[56];
+        var_v0 = ((s32 (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+    }
+    return var_v0;
+}
+
+struct S4660C {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+s32 func_0004660C(S4660C *self) {
+    VEntry *entry;
+
+    entry = &self->unk10[79];
+    return ((((s32 (*)(void *))entry->func)((char *)self + entry->adjust) == 3) & 0xFF) == 0;
+}
+
+struct S46678 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+s32 func_00046678(S46678 *self) {
+    VEntry *entry;
+    VEntry *entry2;
+    s32 var_s1;
+
+    entry = &self->unk10[24];
+    var_s1 = 0;
+    if (((s32 (*)(void *))entry->func)((char *)self + entry->adjust) != 0) {
+        entry2 = &self->unk10[24];
+        var_s1 = *(s32 *)((char *)((void *(*)(void *))entry2->func)((char *)self + entry2->adjust) + 0x54);
+    }
+    return var_s1;
+}
+
+struct S466E4 {
+    PAD(0, 0x24);
+    void *unk24;
+    s32 unk28;
+    f32 unk2C;
+    s8 unk30;
+};
+extern char D_0065D254[];
+extern char D_0067A080[];
+s32 func_00384CB8(void *, void *);
+void *func_000466E4(S466E4 *self, s32 arg1, s32 arg2, f32 fparg0) {
+    func_00384CB8(self, D_0067A080);
+    self->unk24 = (void *)D_0065D254;
+    self->unk28 = arg1;
+    self->unk30 = (s8)(arg2 != 0);
+    self->unk2C = fparg0;
+    return self;
+}
+
+struct S47440 {
+    PAD(0, 0x80);
+    s8 unk80;
+    s8 unk81;
+    PAD(0x82, 0xA0);
+    f32 unkA0;
+};
+f32 func_00384A30(s32);
+s32 func_00384A50(s32);
+void func_00384A70(s32, void *);
+void func_00047440(S47440 *self, s32 arg1) {
+    self->unk80 = func_00384A50(arg1);
+    self->unk81 = func_00384A50(arg1);
+    func_00384A70(arg1, (char *)self + 0x90);
+    self->unkA0 = func_00384A30(arg1);
+}
+
+struct S4772C {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0004772C(S4772C *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

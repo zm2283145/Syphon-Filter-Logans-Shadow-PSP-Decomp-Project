@@ -138,3 +138,62 @@ void func_0055E6E4(S55E6E4 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2A515C {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_002A515C(S2A515C *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S2A5298 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_002A5298(S2A5298 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S2A55C0 {
+    PAD(0, 0x28);
+    s8 unk28;
+    PAD(0x29, 0x2C);
+    s8 unk2C;
+    PAD(0x2D, 0xA0);
+    s8 unkA0;
+};
+void func_002A55C0(S2A55C0 *self) {
+    self->unk28 = (s8)(self->unk28 & ~2);
+    self->unkA0 = (s8)(self->unkA0 | 1);
+    self->unk2C = -1;
+}
+
+extern char D_005E2040[];
+extern char D_006138FC[];
+extern s32 D_00686F40;
+extern s32 D_00687024;
+s32 func_003ACBEC(void *, void *, s32);
+void func_002A719C(void) {
+    D_00687024 = func_003ACBEC(D_005E2040, D_006138FC, 0xB);
+    D_00686F40 = -1;
+}
+
+}

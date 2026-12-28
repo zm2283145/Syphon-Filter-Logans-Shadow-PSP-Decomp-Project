@@ -87,3 +87,137 @@ extern char D_005B9A68[];
 char *func_005B9A8C(void) { return D_005B9A68; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S282CD8 {
+    s8 unk0;
+};
+void func_00282CD8(s32 arg0, S282CD8 *arg1) {
+    arg1->unk0 = 0;
+}
+
+struct S282D34 {
+    PAD(0, 8);
+    s32 unk8;
+    PAD(0xC, 0x10);
+    void *unk10;
+    s32 unk14;
+    s32 unk18;
+    s16 unk1C;
+    s16 unk1E;
+    PAD(0x20, 0x84);
+    f32 unk84;
+    s8 unk88;
+    s8 unk89;
+    s8 unk8A;
+};
+extern char D_0064CEA0[];
+s32 func_00130840(void *, s32);
+void *func_00282D34(S282D34 *self, s32 arg1) {
+    func_00130840(self, arg1);
+    self->unk10 = (void *)D_0064CEA0;
+    self->unk1C = 0;
+    self->unk1E = 0;
+    self->unk18 = 0;
+    self->unk14 = 0;
+    self->unk84 = 0.0f;
+    self->unk8 = 0;
+    self->unk8A = 0;
+    self->unk88 = 0;
+    self->unk89 = 0;
+    return self;
+}
+
+struct S2842BC {
+    PAD(0, 0x14);
+    s32 unk14;
+};
+s32 func_002842BC(S2842BC *self) {
+    if (self->unk14 != 2) {
+        self->unk14 = 0;
+        return 1;
+    }
+    return 0;
+}
+
+struct S284B3C_1;
+struct S284B3C;
+struct S284B3C_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S284B3C {
+    PAD(0, 0x10);
+    S284B3C_1 *unk10;
+};
+void func_00284B3C(S284B3C *self) {
+    VEntry *entry;
+    S284B3C_1 *temp_a0;
+
+    temp_a0 = self->unk10;
+    entry = &temp_a0->unk10[5];
+    ((void (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+}
+
+void func_002476A0(s32, s32);
+void func_00284B6C(s32 arg0, u8 arg1) {
+    func_002476A0(arg0, arg1);
+}
+
+struct S284B88_1;
+struct S284B88;
+struct S284B88_1 {
+    PAD(0, 0x14);
+    s32 unk14;
+};
+struct S284B88 {
+    PAD(0, 0x10);
+    S284B88_1 *unk10;
+};
+s32 func_00284B88(S284B88 *self) {
+    s32 var_v0;
+    S284B88_1 *temp_a0;
+
+    temp_a0 = self->unk10;
+    var_v0 = 0;
+    if (temp_a0 != 0) {
+        var_v0 = temp_a0->unk14 == 0;
+    }
+    return var_v0;
+}
+
+struct S285128 {
+    PAD(0, 8);
+    u8 unk8;
+    PAD(9, 0x10);
+    s32 unk10;
+    s8 unk14;
+};
+void func_00284BC4(s32, s32);
+void func_00285128(S285128 *self, s32 arg1) {
+    if (self->unk8 == 0) {
+        self->unk14 = 1;
+        func_00284BC4(self->unk10, arg1);
+    }
+}
+
+struct S28516C {
+    PAD(0, 8);
+    u8 unk8;
+    PAD(9, 0x10);
+    s32 unk10;
+    s8 unk14;
+};
+void func_002844CC(s32, s32, s32);
+void func_0028516C(S28516C *self, s32 arg1, s32 arg2) {
+    if (self->unk8 == 0) {
+        self->unk14 = 1;
+        func_002844CC(self->unk10, arg1, arg2);
+    }
+}
+
+}

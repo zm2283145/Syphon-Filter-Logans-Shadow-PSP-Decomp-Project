@@ -19,3 +19,19 @@ void func_0003A0CC(S3A0CC *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern char D_005C1340[];
+extern char D_006046A0[];
+extern s32 D_006046A4;
+extern char D_00622CF4[];
+s32 func_003AC588(void *, void *, void *);
+void func_0003CA80(void) {
+    D_006046A4 = func_003AC588(D_005C1340, D_006046A0, D_00622CF4);
+}
+
+}

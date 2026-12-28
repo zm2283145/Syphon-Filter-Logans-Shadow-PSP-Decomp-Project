@@ -152,3 +152,62 @@ struct S2C668 { void *unk0; };
 s32 func_0002C668(S2C668 *self) { return ((S2C668_0 *)func_0002C660(self->unk0))->unk28; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2BD18 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0002BD18(S2BD18 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S2BE54 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0002BE54(S2BE54 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S2C140 {
+    PAD(0, 0x154);
+    s32 unk154;
+};
+extern S2C140 *D_0062989C;
+extern char D_006788B0[];
+void *func_0002C140(void) {
+    s32 temp_a0;
+
+    temp_a0 = D_0062989C->unk154;
+    if (temp_a0 != 0) {
+        return (void *)(temp_a0 + 0x490);
+    }
+    return D_006788B0;
+}
+
+struct S2C688 {
+    s32 unk0;
+};
+s32 func_002DA9B4(s32);
+void func_0002C688(S2C688 *self) {
+    func_002DA9B4(*(s32 *)((char *)(s32)func_0002C660((void *)self->unk0) + 0x2C));
+}
+
+}

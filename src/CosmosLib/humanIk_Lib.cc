@@ -96,3 +96,93 @@ void func_0056483C(S56483C *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_003455AC(s32, s32, s32);
+s32 func_00345654(s32 arg0, s32 arg1) {
+    return func_003455AC(arg0, arg1, arg1 + 0x10);
+}
+
+struct S346508 {
+    s32 unk0;
+    PAD(4, 6);
+    u16 unk6;
+};
+s32 func_00346508(S346508 *self) {
+    return self->unk0 + self->unk6 * 0x1D0;
+}
+
+struct S346528 {
+    s32 unk0;
+};
+s32 func_00346528(S346528 *self, s32 arg1) {
+    return self->unk0 + arg1 * 0x1D0;
+}
+
+s32 func_003465EC(s32 arg0, s32 arg1) {
+    return arg0 + (arg1 << 7);
+}
+
+struct S3466BC {
+    PAD(0, 0x18);
+    void *unk18;
+};
+void *func_003466BC(S3466BC *self) {
+    self->unk18 = (void *)D_00662FFC;
+    return self;
+}
+
+struct S347964 {
+    s32 unk0;
+    s32 unk4;
+    s8 unk8;
+    PAD(9, 0xC);
+    s32 unkC;
+};
+void *func_00347964(S347964 *self) {
+    self->unk0 = 0;
+    self->unk4 = 0;
+    self->unk8 = 0;
+    self->unkC = 0;
+    return self;
+}
+
+struct S3485F4 {
+    PAD(0, 8);
+    s8 unk8;
+};
+void func_003485F4(S3485F4 *self, u8 arg1) {
+    self->unk8 = (s8)arg1;
+}
+
+struct S348F24 {
+    PAD(0, 0x60);
+    s32 unk60;
+    s32 unk64;
+};
+s32 func_00348F24(S348F24 *self, s32 arg1) {
+    switch (arg1) {
+    case 0:
+        return self->unk60;
+    case 1:
+        return self->unk64;
+    default:
+        return 0;
+    }
+}
+
+void func_0034BB58(s32, s32, s32, s32);
+void func_0034BE80(s32, s32, s32, s32);
+void func_0034BFC4(s32 arg0, s32 arg1, s32 arg2, s32 arg3, u8 arg4) {
+    s32 temp_s3;
+
+    temp_s3 = arg4;
+    func_0034BB58(arg0, arg1, arg3, temp_s3);
+    func_0034BE80(arg0, arg2, arg3, temp_s3);
+}
+
+}

@@ -19,3 +19,50 @@ void func_002BC330(S2BC330 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern s32 D_0069EFE4;
+extern s32 D_0069EFE8;
+s32 func_002BC254(s32 arg0) {
+    s32 temp_v0;
+    u32 temp_a0;
+
+    temp_a0 = (u32)(arg0 + 0xF) >> 4;
+    temp_v0 = D_0069EFE4;
+    D_0069EFE4 = temp_v0 + temp_a0 * 0x10;
+    D_0069EFE8 -= temp_a0;
+    return temp_v0;
+}
+
+extern s32 D_00613BC8;
+extern s32 D_0069FA88;
+void func_002BC284(void) {
+    D_0069EFE4 = D_0069FA88;
+    D_0069EFE8 = D_00613BC8;
+}
+
+extern s32 D_00613BDC;
+extern s32 D_00613BE0;
+void func_002BC964(s32 arg0, s32 arg1, s32 arg2) {
+    D_00613BDC = arg1;
+    D_00613BE0 = arg2;
+}
+
+struct S2BD124 {
+    PAD(0, 0x3C);
+    s32 unk3C;
+    PAD(0x40, 0x42);
+    u16 unk42;
+};
+s32 func_002BD124(S2BD124 *self, s32 arg1) {
+    if (arg1 >= 0 && arg1 < (s32)self->unk42) {
+        return *(s32 *)((char *)(self->unk3C + arg1 * 4));
+    }
+    return 0;
+}
+
+}

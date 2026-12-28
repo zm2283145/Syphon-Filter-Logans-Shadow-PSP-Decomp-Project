@@ -98,3 +98,38 @@ extern char D_0058ABC8[];
 char *func_0058AC0C(void) { return D_0058ABC8; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SFA90 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0000FA90(SFA90 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct SFF14 {
+    PAD(0, 0xC4);
+    u8 unkC4;
+};
+void func_002DD50C(void *);
+void func_003EEEDC(void *, f32);
+void func_0000FF14(SFF14 *self) {
+    if (self->unkC4 == 0) {
+        self->unkC4 = 1;
+        func_002DD50C(self);
+        func_003EEEDC(self, 0.1f);
+    }
+}
+
+}

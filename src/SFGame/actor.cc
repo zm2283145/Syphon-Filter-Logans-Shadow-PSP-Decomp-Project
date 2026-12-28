@@ -119,3 +119,52 @@ void func_0054B040(S54B040 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S422C {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0000422C(S422C *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S4510 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+    PAD(0x14, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+    PAD(0x2C, 0x60);
+    s8 unk60;
+};
+void func_000043E4(void *);
+void func_00004510(S4510 *self) {
+    VEntry *entry;
+    s8 temp_a0;
+
+    temp_a0 = self->unk60;
+    if (temp_a0 & 1) {
+        if (!(temp_a0 & 2)) {
+            func_000043E4(self);
+        }
+    } else if (!(((self->unk28 & 7) == 3) & 0xFF)) {
+        entry = &self->unk10[25];
+        ((void (*)(void *))entry->func)((char *)self + entry->adjust);
+    }
+    self->unk28_s8 = (s8)(self->unk28_s8 | 1);
+}
+
+}

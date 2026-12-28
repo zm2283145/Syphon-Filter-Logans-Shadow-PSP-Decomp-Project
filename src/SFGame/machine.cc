@@ -52,3 +52,57 @@ void func_00595C64(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S13A2A8 {
+    PAD(0, 0x70);
+    s8 unk70;
+};
+void func_003ED7C4(void *, s32, s32);
+s32 func_0043C04C(s32, void *);
+void func_0013A2A8(S13A2A8 *self, s32 arg1) {
+    void *temp_s2;
+
+    temp_s2 = (void *)((char *)self + 0x4C);
+    if (func_0043C04C(arg1, temp_s2) != 0) {
+        func_003ED7C4(temp_s2, arg1, 0x20);
+        self->unk70 = 1;
+    }
+}
+
+extern s32 D_0062F758;
+void func_00374748(s32);
+void func_003747EC(s32, s32, s32, s32);
+void func_0013A664(s32 arg0) {
+    s32 temp_s0;
+
+    temp_s0 = D_0062F758;
+    func_00374748(temp_s0);
+    func_003747EC(temp_s0, 0, 0, 0x32);
+}
+
+extern s32 D_0062913C;
+extern char D_006765E0[];
+void func_000549BC(void *);
+void func_0021DC0C(s32);
+void func_0013A970(s32 arg0) {
+    func_0021DC0C(D_0062913C);
+    func_000549BC(D_006765E0);
+}
+
+extern s32 D_00687054;
+void func_0013AEF8(s32 arg0, s32 arg1) {
+    D_00687054 += 1;
+}
+
+extern s32 D_0062CF84;
+void func_002EE7A8(s32, s32);
+void func_0013AF88(u8 arg0) {
+    func_002EE7A8(D_0062CF84, arg0);
+}
+
+}

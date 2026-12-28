@@ -111,3 +111,99 @@ char *func_0002B2BC(void) { return D_00678E68; }
 void *func_0002B2C8(void *self) { return self; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S28E20 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_00028E20(S28E20 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S28EA0 {
+    PAD(0, 0x80);
+    s8 unk80;
+};
+s32 func_00028EA0(S28EA0 *self) {
+    return (self->unk80 & 2) != 0;
+}
+
+struct S28ED8 {
+    PAD(0, 0x10);
+    void *unk10;
+};
+extern char D_0062A5AC[];
+void func_00028EB0(void *, s32);
+s32 func_001ECB58(void *, f32);
+void *func_00028ED8(S28ED8 *self, f32 fparg0) {
+    func_001ECB58(self, fparg0);
+    self->unk10 = (void *)D_0062A5AC;
+    func_00028EB0(self, 1);
+    return self;
+}
+
+struct S28F88 {
+    PAD(0, 0x28);
+    s32 unk28;
+};
+void func_001ECC60(void *, f32);
+void func_00028F88(S28F88 *self, f32 fparg0) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        func_001ECC60(self, fparg0);
+    }
+}
+
+struct S2AB60_1;
+struct S2AB60;
+struct S2AB60_1 {
+    s32 unk0;
+};
+struct S2AB60 {
+    PAD(0, 0x10);
+    S2AB60_1 *unk10;
+    PAD(0x14, 0x18);
+    s32 unk18;
+};
+s32 func_0002AB60(S2AB60 *self) {
+    s32 var_v0;
+
+    var_v0 = 0;
+    if (self->unk18 != 0) {
+        var_v0 = self->unk10->unk0;
+    }
+    return var_v0;
+}
+
+struct S2AB7C_1;
+struct S2AB7C;
+struct S2AB7C_1 {
+    s32 unk0;
+};
+struct S2AB7C {
+    PAD(0, 0x10);
+    S2AB7C_1 *unk10;
+    PAD(0x14, 0x18);
+    s32 unk18;
+};
+s32 func_0002AB7C(S2AB7C *self) {
+    s32 var_v0;
+
+    var_v0 = 0;
+    if (self->unk18 != 0) {
+        var_v0 = self->unk10->unk0;
+    }
+    return var_v0;
+}
+
+}

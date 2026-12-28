@@ -200,3 +200,59 @@ extern char D_00590B28[];
 char *func_00590C48(void) { return D_00590B28; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern char D_00605EE4[];
+extern char D_006765E0[];
+s32 func_0004F31C(void *);
+void func_00437838(void *);
+void func_0008B424(void) {
+    func_0004F31C(D_006765E0);
+    func_00437838(D_00605EE4);
+}
+
+struct S8B5D0 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0008B5D0(S8B5D0 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S8B6C0 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0008B6C0(S8B6C0 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S8CB4C {
+    PAD(0, 0x60);
+    f32 unk60;
+    PAD(0x64, 0x138);
+    s8 unk138;
+};
+s32 func_0008CB4C(S8CB4C *self) {
+    self->unk60 = 0.0f;
+    self->unk138 = (s8)(self->unk138 & ~4);
+    return 0;
+}
+
+}

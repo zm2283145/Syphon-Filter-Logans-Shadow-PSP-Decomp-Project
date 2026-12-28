@@ -93,3 +93,74 @@ struct S213760 { PAD(0, 0x4c); s32 unk4C; };
 void func_00213760(S213760 *self, s32 value) { self->unk4C = value; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern char D_005DD024[];
+s32 func_002130EC(s32, s32);
+s32 operator_new_tracked(s32, s32, void *, s32);
+s32 func_00213148(s32 arg0) {
+    s32 temp_v0;
+    s32 var_s2;
+
+    var_s2 = 0;
+    temp_v0 = operator_new_tracked(0x50, 0, D_005DD024, 0x126);
+    if (temp_v0 != 0) {
+        func_002130EC(temp_v0, arg0);
+        var_s2 = temp_v0;
+    }
+    return var_s2;
+}
+
+struct S2132A8 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_002132A8(S2132A8 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S2133E4 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_002133E4(S2133E4 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S213710 {
+    PAD(0, 0x44);
+    s32 unk44;
+    s32 unk48;
+};
+void func_002135D4(s32, f32);
+void func_00213710(S213710 *self, f32 fparg0) {
+    s32 temp_a0;
+    s32 temp_s0;
+
+    temp_a0 = self->unk44;
+    if (temp_a0 != 0) {
+        func_002135D4(temp_a0, fparg0);
+    }
+    temp_s0 = self->unk48;
+    if (temp_s0 != 0) {
+        func_002135D4(temp_s0, fparg0);
+    }
+}
+
+}

@@ -22,3 +22,33 @@ s32 func_001715FC(void) { return 1; }
 void func_00171604(void) {}
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S17197C {
+    PAD(0, 0xC);
+    s32 unkC;
+    s32 unk10;
+};
+void func_0017187C(void *, s32);
+s32 func_003EE294(void *);
+void *func_0017197C(S17197C *self, s32 arg1) {
+    func_003EE294(self);
+    self->unk10 = -2;
+    self->unkC = 0;
+    func_0017187C(self, arg1);
+    return self;
+}
+
+struct S1719C8 {
+    PAD(0, 0x1C);
+    s32 unk1C;
+};
+void func_001719C8(S1719C8 *self) {
+    self->unk1C = self->unk1C + 1;
+}
+
+}

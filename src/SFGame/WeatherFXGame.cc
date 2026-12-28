@@ -133,3 +133,70 @@ s32 func_00246868(S246868 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_0043C018(s32, s32, s32);
+s32 func_00245508(s32 arg0) {
+    func_0043C018(arg0, 0, 0x20);
+    return arg0;
+}
+
+struct S2460A0 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_002460A0(S2460A0 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S2463D0 {
+    PAD(0, 0x5C);
+    s32 unk5C;
+};
+s32 func_002463D0(S2463D0 *self) {
+    return ((self->unk5C == 0) & 0xFF) == 0;
+}
+
+struct S246468 {
+    PAD(0, 0x2E);
+    u16 unk2E;
+    PAD(0x30, 0x44);
+    s32 unk44;
+};
+extern char D_00678000[];
+void func_0038ABB4(s32, s32, void *);
+void func_00246468(S246468 *self) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk44;
+    if (temp_a1 != 0) {
+        func_0038ABB4(temp_a1, (s32)self->unk2E, D_00678000);
+    }
+}
+
+struct S2464A8 {
+    PAD(0, 0x18);
+    f32 unk18;
+};
+void func_002D91E0(void *);
+void func_002464A8(S2464A8 *self) {
+    func_002D91E0(self);
+    self->unk18 = 1024.0f;
+}
+
+s32 func_002D5740(s32, s32, s32);
+void func_002464D8(s32 arg0, s32 arg1) {
+    func_002D5740(arg0, arg1, 1);
+}
+
+}

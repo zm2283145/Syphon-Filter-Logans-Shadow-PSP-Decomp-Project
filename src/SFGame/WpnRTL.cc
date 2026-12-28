@@ -153,3 +153,120 @@ extern char D_005B9624[];
 char *func_005B96B4(void) { return D_005B9624; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S271CEC_1;
+struct S271CEC;
+struct S271CEC_1 {
+    PAD(0, 0x140);
+    s32 unk140;
+};
+struct S271CEC {
+    S271CEC_1 *unk0;
+    s32 unk4;
+    s8 unk8;
+    PAD(9, 0xC);
+    void *unkC;
+    s32 unk10;
+};
+extern char D_0065F5A8[];
+void *func_00271CEC(S271CEC *self, s32 arg1, S271CEC_1 *arg2) {
+    self->unk0 = arg2;
+    self->unk4 = arg1;
+    self->unk8 = 0;
+    self->unkC = (void *)D_0065F5A8;
+    self->unk10 = arg2->unk140;
+    return self;
+}
+
+struct S271D14 {
+    PAD(0, 0x10);
+    s32 unk10;
+};
+s32 func_00271D14(S271D14 *self, s32 arg1, s32 arg2) {
+    s32 temp_a1;
+    s32 temp_a2;
+
+    temp_a2 = self->unk10;
+    temp_a1 = temp_a2 - arg1;
+    if (temp_a2 > 0) {
+        self->unk10 = temp_a1;
+        if (temp_a1 < 0) {
+            self->unk10 = 0;
+            return 1;
+        }
+    }
+    return 0;
+}
+
+struct S272624 {
+    s8 unk0;
+};
+void func_00272624(s32 arg0, S272624 *arg1) {
+    arg1->unk0 = 0;
+}
+
+struct S273D64;
+struct S273D64_2;
+struct S273D64_1;
+struct S273D64 {
+    s32 unk0;
+    void *unk4;
+    s8 unk8;
+    PAD(9, 0xC);
+    void *unkC;
+    s32 unk10;
+    s8 unk14;
+    s8 unk15;
+};
+struct S273D64_2 {
+    PAD(0, 0x5C);
+    s32 unk5C;
+};
+struct S273D64_1 {
+    PAD(0, 0xA10);
+    S273D64_2 *unkA10;
+};
+extern char D_0064B350[];
+void *func_00273D64(S273D64 *self, S273D64_1 *arg1, s32 arg2) {
+    void *var_a3;
+
+    var_a3 = 0;
+    if (arg1 != 0) {
+        var_a3 = (void *)((char *)arg1 + 0x800);
+    }
+    self->unk0 = arg2;
+    self->unk4 = var_a3;
+    self->unk8 = 0;
+    self->unkC = (void *)D_0064B350;
+    self->unk10 = 0;
+    arg1->unkA10->unk5C = 0;
+    self->unk14 = 0;
+    self->unk15 = 0;
+    return self;
+}
+
+void func_002476A0(s32, s32);
+void func_0027413C(s32 arg0, u8 arg1) {
+    func_002476A0(arg0, arg1);
+}
+
+struct S2774E0 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_002774E0(S2774E0 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

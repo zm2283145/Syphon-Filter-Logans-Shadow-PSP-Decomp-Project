@@ -236,3 +236,73 @@ void cCheckpoint_SetString(cCheckpoint *self, const char *text) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2C954 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0002C954(S2C954 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S2CA90 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0002CA90(S2CA90 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S2CDBC {
+    PAD(0, 0x10);
+    void *unk10;
+    PAD(0x14, 0x40);
+    s32 unk40;
+    s32 unk44;
+    PAD(0x48, 0x50);
+    s32 unk50;
+};
+extern char D_0062AD74[];
+extern char D_00678EB4[];
+s32 func_002D8A94(void *, s32, s32, void *);
+void *func_0002CDBC(S2CDBC *self) {
+    func_002D8A94(self, 0, 0, D_00678EB4);
+    self->unk10 = (void *)D_0062AD74;
+    self->unk40 = 0x64;
+    self->unk44 = 0x64;
+    self->unk50 = 0;
+    return self;
+}
+
+struct S2D2F4 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0002D2F4(S2D2F4 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

@@ -1,6 +1,6 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
-#include "types.h"
+#include "script.h"
 
 extern "C" {
 
@@ -199,5 +199,105 @@ char *func_0058F4A4(void) { return D_0058F388; }
 
 extern char D_0058F3A8[];
 char *func_0058F4B0(void) { return D_0058F3A8; }
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_0006D870(s32 arg0, s32 arg1) {
+    return arg1;
+}
+
+struct S6D8B4 {
+    PAD(0, 0x10);
+    void *unk10;
+    PAD(0x14, 0x2C);
+    f32 unk2C;
+    s32 unk30;
+    s32 unk34;
+};
+s32 func_002DBE84(void *);
+void *func_0006D8B4(S6D8B4 *self) {
+    func_002DBE84(self);
+    self->unk10 = (void *)D_00631930;
+    self->unk2C = 1.0f;
+    self->unk30 = -1;
+    self->unk34 = 0;
+    return self;
+}
+
+struct S6D96C {
+    PAD(0, 0x24);
+    f32 unk24;
+};
+void func_0006D96C(S6D96C *self, f32 fparg0) {
+    f32 temp_f12;
+    f32 temp_f14;
+
+    temp_f14 = self->unk24;
+    if (!(temp_f14 <= 0.0f)) {
+        temp_f12 = temp_f14 - fparg0;
+        self->unk24 = temp_f12;
+        if (temp_f12 < 0.0f) {
+            self->unk24 = 0.0f;
+        }
+    }
+}
+
+struct S6DB1C_1;
+struct S6DB1C;
+struct S6DB1C_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S6DB1C {
+    PAD(0, 0x28);
+    S6DB1C_1 *unk28;
+};
+void func_0006DB1C(S6DB1C *self, s32 arg1) {
+    VEntry *entry;
+    S6DB1C_1 *temp_a0;
+
+    temp_a0 = self->unk28;
+    entry = &temp_a0->unk10[89];
+    ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, arg1);
+}
+
+struct S6DB4C_1;
+struct S6DB4C;
+struct S6DB4C_1 {
+    PAD(0, 0x10);
+    VEntry *unk10;
+};
+struct S6DB4C {
+    PAD(0, 0x28);
+    S6DB4C_1 *unk28;
+};
+void func_0006DB4C(S6DB4C *self, s32 arg1) {
+    VEntry *entry;
+    S6DB4C_1 *temp_a0;
+
+    temp_a0 = self->unk28;
+    entry = &temp_a0->unk10[88];
+    ((void (*)(void *, s32))entry->func)((char *)temp_a0 + entry->adjust, arg1);
+}
+
+struct S6DB7C {
+    PAD(0, 0x30);
+    f32 unk30;
+};
+extern S6DB7C *D_006053F0;
+f32 func_0006DB7C(s32 arg0) {
+    f32 var_f0;
+
+    var_f0 = 12.0f;
+    if (D_006053F0 != 0) {
+        var_f0 = D_006053F0->unk30;
+    }
+    return var_f0;
+}
 
 }

@@ -98,3 +98,99 @@ extern char D_00593264[];
 char *func_0059331C(void) { return D_00593264; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S114C50 {
+    PAD(0, 0xA0C);
+    s32 unkA0C;
+};
+void func_00114B24(s32, s32, f32);
+s32 func_002DDD60(void);
+void func_00114C50(s32 arg0, u8 arg1, f32 fparg0) {
+    S114C50 *temp_v0;
+
+    temp_v0 = (S114C50 *)func_002DDD60();
+    if (temp_v0 != 0) {
+        func_00114B24(temp_v0->unkA0C, arg1, fparg0);
+    }
+}
+
+struct S115C84 {
+    PAD(0, 0x60);
+    s32 unk60;
+    s32 unk64;
+    s32 unk68;
+    s32 unk6C;
+    s32 unk70;
+};
+extern s32 D_006092CC;
+s32 func_00115BC0(void *, s32, s32, s32, s32);
+s32 func_0013D88C(s32, s32);
+void func_00115C84(S115C84 *self, s32 arg1) {
+    s32 var_a0;
+
+    var_a0 = arg1;
+    if (arg1 == 0) {
+        var_a0 = func_00115BC0(self, self->unk60, self->unk64, self->unk68, self->unk6C);
+    }
+    self->unk70 = func_0013D88C(D_006092CC, var_a0);
+}
+
+struct S117450_2;
+struct S117450_1;
+struct S117450;
+struct S117450_2 {
+    PAD(0, 0x98);
+    f32 unk98;
+    f32 unk9C;
+};
+struct S117450_1 {
+    s32 unk0;
+    s32 unk4;
+    PAD(8, 0xA0C);
+    S117450_2 *unkA0C;
+};
+struct S117450 {
+    PAD(0, 4);
+    S117450_1 *unk4;
+    s32 unk8;
+};
+void func_00117450(S117450 *self) {
+    S117450_1 *temp_a1;
+    S117450_2 *temp_a1_2;
+    S117450_1 *var_a2;
+
+    temp_a1 = self->unk4;
+    var_a2 = 0;
+    if (temp_a1 != 0 && ((temp_a1->unk4 ^ 0xBEBAAFDE) | (temp_a1->unk0 ^ self->unk8)) == 0) {
+        var_a2 = temp_a1;
+    }
+    if (var_a2 != 0) {
+        temp_a1_2 = temp_a1->unkA0C;
+        if (temp_a1_2 != 0) {
+            temp_a1_2->unk98 = temp_a1_2->unk9C * 2.0f;
+        }
+    }
+}
+
+struct S1174C8 {
+    PAD(0, 0x50);
+    f32 unk50;
+    PAD(0x54, 0x5C);
+    s32 unk5C;
+};
+void func_001174C8(S1174C8 *self) {
+    s32 temp_a1;
+
+    temp_a1 = self->unk5C;
+    if (temp_a1 != -1 && temp_a1 != 0xB) {
+        self->unk5C = 0xB;
+        self->unk50 = 0.0f;
+    }
+}
+
+}

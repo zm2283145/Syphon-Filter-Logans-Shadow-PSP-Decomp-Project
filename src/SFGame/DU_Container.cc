@@ -175,3 +175,76 @@ struct S3DDBC { PAD(0, 0x29); s8 bits : 3; s8 flag : 1; };
 void func_0003DDBC(S3DDBC *self, u8 value) { self->flag = value; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3D134 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0003D134(S3D134 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S3D270 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0003D270(S3D270 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S3D468 {
+    PAD(0, 0x154);
+    s32 unk154;
+};
+extern S3D468 *D_0062989C;
+extern char D_006788B0[];
+void *func_0003D468(void) {
+    s32 temp_a0;
+
+    temp_a0 = D_0062989C->unk154;
+    if (temp_a0 != 0) {
+        return (void *)(temp_a0 + 0x490);
+    }
+    return D_006788B0;
+}
+
+struct S3DBA8 {
+    s32 unk0;
+};
+s32 func_002DA9B4(s32);
+void func_0003DBA8(S3DBA8 *self) {
+    func_002DA9B4(*(s32 *)((char *)(s32)func_0003DB80((void *)self->unk0) + 0x2C));
+}
+
+struct S3DDE0 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0003DDE0(S3DDE0 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

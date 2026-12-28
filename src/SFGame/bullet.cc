@@ -84,3 +84,63 @@ void func_0054BFD8(S54BFD8 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S1DD08 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0001DD08(S1DD08 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+struct S1E0D8 {
+    PAD(0, 0x40);
+    f32 unk40;
+    PAD(0x44, 0x58);
+    f32 unk58;
+};
+s32 func_0001E0D8(S1E0D8 *self) {
+    s32 var_a0;
+
+    var_a0 = 0;
+    if (self->unk40 < self->unk58) {
+        var_a0 = 1;
+    }
+    return var_a0 & 0xFF;
+}
+
+struct S1FA9C {
+    void *unk0;
+    s8 unk4;
+    PAD(5, 8);
+    s32 unk8;
+    PAD(0xC, 0x10);
+    s32 unk10;
+    s16 unk14;
+    s16 unk16;
+};
+extern char D_0065CA2C[];
+void *func_0001FA9C(S1FA9C *self) {
+    self->unk0 = (void *)D_0065CA1C;
+    D_0062A1A4 = self;
+    self->unk0 = (void *)D_0065CA2C;
+    self->unk14 = 0;
+    self->unk16 = 0;
+    self->unk10 = 0;
+    self->unk4 = 0;
+    self->unk8 = -1;
+    return self;
+}
+
+}

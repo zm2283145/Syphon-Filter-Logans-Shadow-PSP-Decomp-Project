@@ -99,3 +99,148 @@ void func_00575020(S575020 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3E4210_1;
+struct S3E4210;
+struct S3E4210_2;
+struct S3E4210_1 {
+    PAD(0, 0x2C);
+    u32 unk2C;
+};
+struct S3E4210 {
+    PAD(0, 0x1C);
+    S3E4210_1 *unk1C;
+    u32 unk20;
+};
+struct S3E4210_2 {
+    PAD(0, 0x30);
+    s8 unk30;
+};
+void func_003E4210(S3E4210 *self, u32 arg1) {
+    s32 var_a3;
+    S3E4210_2 *temp_a4;
+
+    if (arg1 < self->unk1C->unk2C) {
+        var_a3 = 0;
+        if (arg1 != self->unk20) {
+            do {
+                temp_a4 = (S3E4210_2 *)((char *)self + var_a3);
+                var_a3 += 1;
+                temp_a4->unk30 = 1;
+            } while (var_a3 < 2);
+        }
+        self->unk20 = arg1;
+    }
+}
+
+struct S3E4920 {
+    PAD(0, 0x18);
+    void *unk18;
+    PAD(0x1C, 0x48);
+    s32 unk48;
+    s16 unk4C;
+    s16 unk4E;
+};
+extern char D_00654184[];
+void func_003E4578(void *);
+s32 func_003E47C4(void *, s32);
+void func_00400898(void *);
+void *func_003E4920(S3E4920 *self, s32 arg1) {
+    func_00400898(self);
+    self->unk18 = (void *)D_00654184;
+    self->unk4C = 0;
+    self->unk4E = 0;
+    self->unk48 = 0;
+    func_003E4578(self);
+    func_003E47C4(self, arg1);
+    return self;
+}
+
+struct S3E5028 {
+    PAD(0, 0x1450);
+    s32 unk1450;
+};
+extern s32 D_00622EFC;
+extern S3E5028 *D_00628A80;
+void func_00400870(s32, s32);
+void func_003E5028(s32 arg0, s32 arg1) {
+    if (D_00622EFC == 0) {
+        D_00628A80->unk1450 = D_00628A80->unk1450 - 1;
+    }
+    func_00400870(arg0, arg1);
+}
+
+struct S3E521C;
+struct S3E521C_1;
+struct S3E521C {
+    PAD(0, 0x38);
+    s32 unk38;
+};
+struct S3E521C_1 {
+    PAD(0, 0x30);
+    s8 unk30;
+};
+void func_003E521C(S3E521C *self, s32 arg1) {
+    s32 var_a2;
+    S3E521C_1 *temp_a3;
+
+    if (self->unk38 != arg1) {
+        self->unk38 = arg1;
+        var_a2 = 0;
+        do {
+            temp_a3 = (S3E521C_1 *)((char *)self + var_a2);
+            var_a2 += 1;
+            temp_a3->unk30 = 1;
+        } while (var_a2 < 2);
+    }
+}
+
+void func_003E4258(s32);
+void func_003E5D9C(s32 arg0) {
+    func_003E4258(arg0);
+    D_00622EFC = arg0;
+}
+
+void func_003E5DC8(void) {
+    D_00622EFC = 0;
+}
+
+struct S3E5DD4 {
+    PAD(0, 0x1C);
+    s32 unk1C;
+};
+s32 func_003E5DD4(S3E5DD4 *self) {
+    return self->unk1C + 0x40;
+}
+
+struct S3E5E38 {
+    s32 unk0;
+    PAD(4, 0x60);
+    s8 unk60;
+};
+void *func_003E5E38(S3E5E38 *self) {
+    self->unk0 = 0;
+    self->unk60 = 0;
+    return self;
+}
+
+struct S3E5FDC {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_003E5FDC(S3E5FDC *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+}

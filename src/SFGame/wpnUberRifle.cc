@@ -94,3 +94,31 @@ extern char D_005B9980[];
 char *func_005B9A44(void) { return D_005B9980; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S281F80 {
+    PAD(0, 0x28);
+    s8 unk28;
+};
+s32 func_00281F80(S281F80 *self) {
+    return (self->unk28 & 0x20) != 0;
+}
+
+struct S281F98 {
+    PAD(0, 0x14);
+    s32 unk14;
+};
+void func_00281F98(S281F98 *self, s32 arg1) {
+    self->unk14 = self->unk14 + arg1;
+}
+
+extern char D_006133A8[];
+s32 func_00282430(s32 arg0, s32 arg1) {
+    return *(s32 *)((char *)((char *)D_006133A8 + arg1 * 4));
+}
+
+}

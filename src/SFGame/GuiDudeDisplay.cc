@@ -28,3 +28,58 @@ void func_00096600(void) {}
 void func_00096608(void) {}
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern s32 D_0062EE0C;
+void func_00095434(s32, s32);
+s32 func_0037ACB4(s32, s32);
+void func_000955F4(s32 arg0, s32 arg1) {
+    func_00095434(arg0, func_0037ACB4(D_0062EE0C, arg1));
+}
+
+struct S95A04 {
+    PAD(0, 0x10);
+    u8 unk10;
+    PAD(0x11, 0x24A);
+    u8 unk24A;
+};
+extern S95A04 *D_00628ED4;
+extern s32 D_0062EE08;
+s32 func_0004D428(s32, s32);
+void func_002EBE34(s32);
+void func_00095A04(s32 arg0) {
+    func_002EBE34(arg0);
+    if (D_00628ED4->unk10 == 0 && D_00628ED4->unk24A != 0) {
+        func_0004D428(D_0062EE08, 0);
+    }
+}
+
+extern char D_005C8064[];
+s32 func_000952C4(s32);
+s32 operator_new_tracked(s32, s32, void *, s32);
+s32 func_00095D5C(void) {
+    s32 temp_v0;
+    s32 var_s1;
+
+    var_s1 = 0;
+    temp_v0 = operator_new_tracked(0x90, 0, D_005C8064, 0x3A);
+    if (temp_v0 != 0) {
+        func_000952C4(temp_v0);
+        var_s1 = temp_v0;
+    }
+    return var_s1;
+}
+
+struct S965E0 {
+    PAD(0, 0x8C);
+    s32 unk8C;
+};
+s32 func_000965E0(S965E0 *self, s32 arg1) {
+    return (self->unk8C & (1 << arg1)) != 0;
+}
+
+}

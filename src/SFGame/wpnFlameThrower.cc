@@ -144,3 +144,115 @@ void func_0055CC84(S55CC84 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S24E898 {
+    PAD(0, 0x28);
+    s8 unk28;
+};
+s32 func_0024E898(S24E898 *self) {
+    return (self->unk28 & 0x20) != 0;
+}
+
+struct S24E8C0 {
+    PAD(0, 0x14);
+    s32 unk14;
+};
+void func_0024E8C0(S24E8C0 *self, s32 arg1) {
+    self->unk14 = self->unk14 + arg1;
+}
+
+struct S24E8D8 {
+    PAD(0, 0x10);
+    s32 unk10;
+    s32 unk14;
+};
+void func_0024E8D8(S24E8D8 *self, s32 arg1, s32 arg2) {
+    self->unk10 = arg1;
+    self->unk14 = arg2;
+}
+
+struct S24E8F4 {
+    PAD(0, 0x20);
+    s32 unk20;
+    s32 unk24;
+};
+void func_0024E8F4(S24E8F4 *self, s32 arg1) {
+    if (self->unk24 >= arg1) {
+        self->unk20 = arg1;
+    }
+}
+
+struct S24E90C {
+    PAD(0, 0xC);
+    void *unkC;
+    PAD(0x10, 0x4C);
+    s32 unk4C;
+    s32 unk50;
+};
+extern char D_00646AB4[];
+s32 func_0024F4C0(void *, s32, s32, s32, s32, s32);
+void *func_0024E90C(S24E90C *self, s32 arg1, s32 arg2, s32 arg3) {
+    func_0024F4C0(self, arg1, arg2, 0, arg3, 0);
+    self->unkC = (void *)D_00646AB4;
+    self->unk4C = 0;
+    self->unk50 = 0;
+    return self;
+}
+
+struct S24EB90 {
+    PAD(0, 0x4C);
+    s32 unk4C;
+    s32 unk50;
+};
+void func_0024FB58(void *);
+void func_0024EB90(S24EB90 *self) {
+    self->unk4C = 0;
+    self->unk50 = 0;
+    func_0024FB58(self);
+}
+
+void func_0024ECDC(s32);
+s32 func_0024EFB8(s32 arg0) {
+    func_0024ECDC(arg0);
+    return 1;
+}
+
+s32 func_0024EFD8(s32 arg0) {
+    func_0024ECDC(arg0);
+    return 1;
+}
+
+struct S24F258 {
+    PAD(0, 0x28);
+    union {
+        s32 unk28;
+        s8 unk28_s8;
+    };
+};
+s32 func_0024F258(S24F258 *self) {
+    if (((self->unk28 & 7) == 3) & 0xFF) {
+        return (self->unk28_s8 & 8) != 0;
+    }
+    return 0;
+}
+
+struct S24F348 {
+    PAD(0, 0x1C);
+    f32 unk1C;
+};
+s32 func_0024F348(S24F348 *self) {
+    s32 var_v0;
+
+    var_v0 = 3;
+    if ((s32)self->unk1C != 0) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
+}

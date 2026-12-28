@@ -62,3 +62,26 @@ extern char D_005C2088[];
 char *func_0058D51C(void) { return D_005C2088; }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S4BF9C {
+    u8 unk0;
+};
+void func_0004B844(void *, s32);
+s32 func_00384A50(s32);
+void func_0004BF9C(S4BF9C *self, s32 arg1) {
+    s32 temp_v0;
+    u8 temp_s1;
+
+    temp_s1 = self->unk0;
+    temp_v0 = func_00384A50(arg1);
+    if (temp_s1 != temp_v0) {
+        func_0004B844(self, temp_v0);
+    }
+}
+
+}
