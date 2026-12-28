@@ -171,3 +171,66 @@ void func_005900E4(void) {
 }
 
 }
+
+/* Written from the PSP code with Omega Strain as a guide. See
+   docs/tos-comparison.md. */
+struct cGameSound;
+struct cHud;
+struct cMessage { PAD(0, 0x28); u8 unk28; PAD(0x29, 0x30); s32 unk30; };
+
+extern "C" {
+
+extern s32 D_0067A184;
+extern s32 D_0067A194;
+extern s32 D_0067A198;
+extern s32 D_0067C734;
+extern s32 D_0067C73C;
+extern s32 D_0067C740;
+extern s32 D_0067C744;
+extern char D_005C66C0[]; /* "PDAMsg" */
+extern cHud *D_00629D18;
+s32 *func_00384D34(cMessage *);
+void func_00081680(cGameSound *, s32 *);
+void func_00081FF8(cGameSound *, s32 *);
+void func_000822A4(cGameSound *);
+void func_000827C4(cGameSound *, s32);
+void func_00082C00(cGameSound *);
+void func_00083398(cGameSound *, u8);
+u8 func_003EEAD8(cGameSound *, cMessage *);
+void func_000D03C8(cHud *, const char *, const char *);
+void cHud_Message(cHud *, const char *);
+const char *func_002D712C(const char *);
+
+/* cGameSound::HandleMessage */
+u8 cGameSound_HandleMessage(cGameSound *self, cMessage *message) {
+    u8 handled = 1;
+    if (*func_00384D34(message) == D_0067C734) {
+        func_00081680(self, &message->unk30);
+    } else if (*func_00384D34(message) == D_0067C73C) {
+        func_00081680(self, &message->unk30);
+    } else if (*func_00384D34(message) == D_0067C740) {
+        func_00081FF8(self, &message->unk30);
+    } else if (*func_00384D34(message) == D_0067A194) {
+        func_000822A4(self);
+    } else if (*func_00384D34(message) == D_0067A198) {
+        func_000827C4(self, 1);
+    } else if (*func_00384D34(message) == D_0067A184) {
+        func_00082C00(self);
+    } else if (*func_00384D34(message) == D_0067C744) {
+        func_00083398(self, message->unk28);
+    } else {
+        handled = func_003EEAD8(self, message);
+    }
+    return handled;
+}
+
+/* nGameSound::AddPDAQuip */
+void nGameSound_AddPDAQuip(const char *name, const char *text) {
+    if (name) {
+        text = (text && *text) ? text : D_005C66C0;
+        func_000D03C8(D_00629D18, name, text);
+        cHud_Message(D_00629D18, func_002D712C(D_005C66C0));
+    }
+}
+
+}

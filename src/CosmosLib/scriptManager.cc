@@ -19,14 +19,40 @@ struct cScriptInterpreter {
     s32 unk14;
     PAD(0x18, 0x20);
     s32 unk20;
-    PAD(0x24, 0x4E70);
+    PAD(0x24, 0x4E48);
+    s32 *groups;
+    PAD(0x4E4C, 0x4E70);
     s32 unk4E70;
     s32 unk4E74;
-    PAD(0x4E78, 0x4EA0);
+    void *instruction;
+    s32 unk4E7C;
+    s32 *stack;
+    PAD(0x4E84, 0x4E90);
+    s32 unk4E90;
+    PAD(0x4E94, 0x4EA0);
     void *hog;
     PAD(0x4EA4, 0x4EB0);
     s32 reloads;
 };
+
+struct ParamType { s32 type; }; /* 1000 and up are classes */
+struct FuncDef {
+    char *name;
+    s32 unk4;
+    ParamType **params;
+    s32 unkC;
+    void *script;
+    s32 (*native)(s32 *args, s32 count);
+    bool IsScript() const { return script != 0; }
+};
+struct ClassInfo {
+    char *name;
+    PAD(4, 0x2D);
+    u8 owned;
+    PAD(0x2E, 0x34);
+    u8 isObject;
+};
+struct cOwned { PAD(0, 0x24); VEntry *table; };
 
 struct cGroup {
     cObjectId *items;
@@ -299,6 +325,82 @@ u8 cScriptInterpreter_ReloadScript(cScriptInterpreter *self, const char *name) {
         self->reloads++;
     }
     return ok;
+}
+
+extern char D_005EB008[]; /* "Source/scriptManager.cc" */
+extern char D_005EB020[]; /* "group" */
+extern char D_005EB210[]; /* "null pointer param %d in call to %s" */
+extern char D_005EB2F0[]; /* "ignoring scheduled %s call (scheduled before reload)" */
+void func_003841C4(const char *file, s32 line);
+void func_003B02E4(cScriptInterpreter *self, const char *format, ...);
+s32 func_003B0A78(cScriptInterpreter *self, FuncDef *function);
+ClassInfo *func_003AA8B4(s32 type);
+s32 func_0043C04C(const char *, const char *);
+
+/* cScriptInterpreter::pushInt */
+void cScriptInterpreter_pushInt(cScriptInterpreter *self, s32 value) {
+    self->stack--;
+    *self->stack = value;
+}
+
+/* cScriptInterpreter::callFunction */
+s32 cScriptInterpreter_callFunction(cScriptInterpreter *self, FuncDef *function, s32 *args, s32 count) {
+    s32 result;
+    if (function->IsScript()) {
+        for (s32 i = 0; i < count; i++) {
+            cScriptInterpreter_pushInt(self, args[count - i - 1]);
+        }
+        self->instruction = function->script;
+        result = func_003B0A78(self, function);
+    } else {
+        for (s32 i = 0; i < count; i++) {
+            if (function->params[i]->type >= 1000 && args[i] < 1000) {
+                func_003B02E4(self, D_005EB210, i, function->name);
+                return 0;
+            }
+        }
+        result = function->native(args, count);
+    }
+    return result;
+}
+
+/* cScriptInterpreter::callScheduledFunction */
+s32 cScriptInterpreter_callScheduledFunction(cScriptInterpreter *self, FuncDef *function, s32 *args, s32 count, s32 reloads) {
+    s32 result = 0;
+    if (reloads >= 0 && reloads != self->reloads) {
+        func_003B02E4(self, D_005EB2F0, function->name);
+    } else {
+        for (s32 i = 0; i < count; i++) {
+            s32 type = function->params[i]->type;
+            if (type >= 1000) {
+                ClassInfo *info = func_003AA8B4(type);
+                if (info) {
+                    if (info->isObject) {
+                        args[i] = (s32)cScriptInterpreter_getObjPtr(self, args[i]);
+                    } else if (func_0043C04C(info->name, D_005EB020) == 0) {
+                        args[i] = self->groups[args[i]];
+                    }
+                }
+            }
+        }
+        self->unk4E90 = -1;
+        result = cScriptInterpreter_callFunction(self, function, args, count);
+        for (s32 j = 0; j < count; j++) {
+            s32 type = function->params[j]->type;
+            if (type >= 1000) {
+                ClassInfo *info = func_003AA8B4(type);
+                if (info && info->owned) {
+                    cOwned *object = (cOwned *)args[j];
+                    func_003841C4(D_005EB008, 0xACB);
+                    if (object) {
+                        VEntry *entry = &object->table[1];
+                        ((void (*)(void *, s32))entry->func)((char *)object + entry->adjust, 3);
+                    }
+                }
+            }
+        }
+    }
+    return result;
 }
 
 }

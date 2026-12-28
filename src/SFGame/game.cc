@@ -1,6 +1,6 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
-#include "types.h"
+#include "script.h"
 
 extern "C" {
 
@@ -291,6 +291,44 @@ void func_00052298(void);
 extern char D_005C2B20[];
 void func_0058D7A0(void) {
     func_003ACAC8((void *)func_00052298, D_00622CFC, D_005C2B20, (void *)1, D_00622CF4);
+}
+
+}
+
+/* Written from the PSP code with Omega Strain as a guide. See
+   docs/tos-comparison.md. */
+struct cHud { VEntry *table; };
+struct cGameSystem { PAD(0, 0x110); cHud *hud; };
+
+extern "C" {
+
+extern char D_005C285C[]; /* "../SFGame/Source/game.cc" */
+extern char D_005C2944[]; /* "IARCADEN" */
+extern char D_005C2950[]; /* "IAMAPN" */
+void func_000D4E3C(void *, const char *, const char *);
+void *operator_new_tracked(u32 size, s32 heap, const char *file, s32 line);
+void func_003841C4(const char *file, s32 line);
+void func_003841F4(void *memory);
+
+/* cGameSystem::LoadHud */
+s32 cGameSystem_LoadHud(cGameSystem *self) {
+    if (self->hud) {
+        func_003841C4(D_005C285C, 0x1391);
+        cHud *hud = self->hud;
+        if (hud) {
+            VEntry *entry = &hud->table[1];
+            ((void (*)(void *, s32))entry->func)((char *)hud + entry->adjust, 3);
+        }
+        self->hud = 0;
+    }
+    cHud *hud = 0;
+    void *memory = operator_new_tracked(0x1C0, 0, D_005C285C, 0x1396);
+    if (memory) {
+        func_000D4E3C(memory, D_005C2944, D_005C2950);
+        hud = (cHud *)memory;
+    }
+    self->hud = hud;
+    return 1;
 }
 
 }

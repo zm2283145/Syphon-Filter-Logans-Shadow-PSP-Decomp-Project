@@ -367,3 +367,35 @@ void func_0056380C(S56380C *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with Omega Strain as a guide. See
+   docs/tos-comparison.md. */
+struct Monster { PAD(0, 0x59C); u32 gender : 3; };
+
+extern "C" {
+
+extern char D_005E59F4[]; /* "FEMALE" */
+extern char D_005E59FC[]; /* "BAGLADY" */
+extern char D_005E5A04[]; /* "CHEERLEADER" */
+extern char D_005E5A10[]; /* "HOOKER" */
+extern char D_005E5A18[]; /* "MALE" */
+const char *func_003E6E54(Monster *);
+const char *func_003E6E64(Monster *);
+char *func_0043C4D8(const char *, const char *);
+
+/* The matching text comes from Monster::LoadFaceHog in Omega Strain. Here it only
+   sets the gender. */
+void func_00308B78(Monster *self) {
+    const char *skin = func_003E6E54(self);
+    const char *name = func_003E6E64(self);
+    if (func_0043C4D8(skin, D_005E59F4) || func_0043C4D8(name, D_005E59FC) ||
+        func_0043C4D8(name, D_005E5A04) || func_0043C4D8(name, D_005E5A10)) {
+        self->gender = 1;
+    } else if (func_0043C4D8(skin, D_005E5A18)) {
+        self->gender = 2;
+    } else {
+        self->gender = 1;
+    }
+}
+
+}

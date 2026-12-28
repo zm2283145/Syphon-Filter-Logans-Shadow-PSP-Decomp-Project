@@ -786,5 +786,13 @@
   {
     "source": "src/unsorted/common_virtual_calls_1.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/guiManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_gui.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

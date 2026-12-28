@@ -1,6 +1,6 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
-#include "types.h"
+#include "script.h"
 
 extern "C" {
 
@@ -139,5 +139,70 @@ char *func_00591EBC(void) { return D_00591BB8; }
 
 extern char D_00591BD4[];
 char *func_00591EC8(void) { return D_00591BD4; }
+
+}
+
+/* Written from the PSP code with Omega Strain as a guide. See
+   docs/tos-comparison.md. */
+struct cInterfaceManager;
+struct GuiManager;
+struct GuiWidget;
+struct GuiCanvas { VEntry *table; };
+struct cHud { PAD(0, 0xE8); cInterfaceManager *unkE8; PAD(0xEC, 0x15C); s32 unk15C; u8 unk160; };
+struct S628ED4 { PAD(0, 8); u8 unk8; };
+struct S629D80 { PAD(0, 0x6E); u8 unk6E; };
+struct S676A40 { PAD(0, 0x204); f32 unk204; };
+
+extern "C" {
+
+extern S628ED4 *D_00628ED4;
+extern S629D80 *D_00629D80;
+extern S676A40 D_00676A40;
+extern char D_006765E0[];
+extern char D_005CE450[]; /* "GuiCompletedMission" */
+extern char D_005CE464[]; /* "COMPLETE" */
+void func_0036928C(cInterfaceManager *, const char *, s32, s32, s32, f32, f32);
+s32 func_000782C8(void);
+s32 func_000782F8(void);
+GuiManager *func_002DE1E4(void);
+GuiWidget *func_002E6E34(GuiManager *, const char *, const char *);
+void func_00050D7C(void *, s32);
+void func_0036942C(cInterfaceManager *, s32);
+void func_000CF5BC(cHud *, s32, s32);
+void func_00050928(void *, s32, s32);
+GuiCanvas *func_002DE1D8(void);
+void func_002EBF30(GuiCanvas *, GuiCanvas *, s32, s32, s32);
+
+/* cHud::Message */
+void cHud_Message(cHud *self, const char *text) {
+    if (text) {
+        func_0036928C(self->unkE8, text, self->unk15C, 2, 0, -1.0f, -1.0f);
+    }
+}
+
+void func_000CFB3C(cHud *self) {
+    if (!self->unk160) {
+        self->unk160 = 1;
+        if (!func_000782C8() && func_000782F8() != 1 && !D_00628ED4->unk8) {
+            func_00050D7C(D_006765E0, 0);
+            return;
+        }
+        GuiWidget *widget = func_002E6E34(func_002DE1E4(), D_005CE450, D_005CE464);
+        if (!widget) {
+            func_00050D7C(D_006765E0, 0);
+            return;
+        }
+    if (D_00629D80->unk6E) {
+        D_00676A40.unk204 = 0.0f;
+    }
+    func_0036942C(self->unkE8, 0);
+    func_000CF5BC(self, 0, 0);
+    func_00050928(D_006765E0, 1, 0);
+    func_002EBF30(func_002DE1D8(), func_002DE1D8(), 0x10, 5, 0);
+    GuiCanvas *canvas = func_002DE1D8();
+    VEntry *entry = &canvas->table[33];
+    ((void (*)(void *, GuiWidget *, s32))entry->func)((char *)canvas + entry->adjust, widget, 50);
+    }
+}
 
 }

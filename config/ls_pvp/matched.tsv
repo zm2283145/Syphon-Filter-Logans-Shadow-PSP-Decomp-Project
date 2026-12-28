@@ -738,6 +738,7 @@ address	size	name
 0e4998	c	func_000BD6D8
 0e4dc0	30	func_000BDB00
 0e4fe8	c	func_000BDD28
+0e554c	22c	GuiEquipmentPane_onAdd
 0e5ce8	c	func_000BE9EC
 0e639c	8	func_000BF1D0
 0e7964	c	func_000C08A0
@@ -2761,6 +2762,7 @@ address	size	name
 33e560	8	func_002E37CC
 33eea0	1c	func_002E410C
 33f150	c	func_002E43BC
+340f54	7c	GuiManager_LoadWidget
 341b0c	1c	func_002E6D78
 341dec	8	func_002E7058
 342af0	c	func_002E7CB8
@@ -2774,7 +2776,10 @@ address	size	name
 346470	c	func_002EB550
 3471b8	8	func_002EC214
 349098	c	func_002EE06C
+34b400	50	cHogFile_ctor
+34b450	50	cHogFile_dtor
 34b828	8	func_002F1FE8
+34bbd0	154	cHogFile_CloseHog
 34cb98	3c	func_002F330C
 350568	8	func_002F69E4
 350c2c	34	func_002F708C
@@ -2817,6 +2822,7 @@ address	size	name
 360ef8	1c	func_00307588
 360f14	8	func_003075A4
 361ca0	8	func_00308170
+3626c0	dc	func_00308B78
 36279c	34	func_00308C54
 36347c	8	func_003098E4
 3660fc	8	func_0030C470

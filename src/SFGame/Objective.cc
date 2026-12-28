@@ -29,8 +29,8 @@ void func_00192A9C(S192A9C *self) { self->unk48 = 1; }
 s32 func_00192B5C(void) { return -1; }
 
 extern void *D_00629D18;
-void func_000CF56C(void *);
-void func_00192B64(void) { func_000CF56C(D_00629D18); }
+void cHud_Message(void *);
+void func_00192B64(void) { cHud_Message(D_00629D18); }
 
 struct S192DA0 { PAD(0, 0x48); s8 unk48; };
 void func_00192DA0(S192DA0 *self) { self->unk48 = 1; }

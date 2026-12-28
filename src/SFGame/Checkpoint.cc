@@ -205,3 +205,34 @@ void func_0054C128(S54C128 *self, s32 flags) {
 }
 
 }
+
+/* Written from the PSP code with Omega Strain as a guide. See
+   docs/tos-comparison.md. */
+struct cCheckpoint { PAD(0, 0x4C); f32 unk4C; char *text; };
+
+extern "C" {
+
+extern char D_005C077C[]; /* "../SFGame/Source/Checkpoint.cc" */
+extern char D_005C079C[]; /* "Checkpoint" */
+void func_003841C4(const char *file, s32 line);
+void func_003841F4(void *memory);
+const char *func_002D712C(const char *);
+char *func_003ED87C(const char *);
+
+/* cCheckpoint::SetString */
+void cCheckpoint_SetString(cCheckpoint *self, const char *text) {
+    if (self->text) {
+        func_003841C4(D_005C077C, 0x5A);
+        func_003841F4(self->text);
+        self->text = 0;
+    }
+    if (!text) {
+        text = func_002D712C(D_005C079C);
+    }
+    if (*text) {
+        self->text = func_003ED87C(text);
+    }
+    self->unk4C = 5.0f;
+}
+
+}

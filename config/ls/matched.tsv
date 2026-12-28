@@ -698,6 +698,7 @@ address	size	name
 02ce90	8	func_0002CE90
 02ce98	8	func_0002CE98
 02cfac	8	func_0002CFAC
+02cfb4	88	cCheckpoint_SetString
 02d03c	c	func_0002D03C
 02d048	20	func_0002D048
 02d068	28	func_0002D068
@@ -1459,6 +1460,7 @@ address	size	name
 04fdc4	30	func_0004FDC4
 050658	c	func_00050658
 0507b0	2c	func_000507B0
+0507dc	bc	cGameSystem_LoadHud
 050898	1c	func_00050898
 050fa4	8	func_00050FA4
 051054	38	func_00051054
@@ -2303,6 +2305,7 @@ address	size	name
 080580	3c	func_00080580
 0805bc	2c	func_000805BC
 080750	8	func_00080750
+0835b8	180	cGameSound_HandleMessage
 083ea0	14	func_00083EA0
 084198	8	func_00084198
 0842c8	1c	func_000842C8
@@ -2317,6 +2320,7 @@ address	size	name
 0848bc	20	func_000848BC
 085928	20	func_00085928
 085984	20	func_00085984
+0859a4	74	nGameSound_AddPDAQuip
 086b40	1c	func_00086B40
 086b5c	8	func_00086B5C
 086b64	8	func_00086B64
@@ -2605,6 +2609,7 @@ address	size	name
 0bd6d8	c	func_000BD6D8
 0bdb00	30	func_000BDB00
 0bdd28	c	func_000BDD28
+0be250	22c	GuiEquipmentPane_onAdd
 0be9ec	c	func_000BE9EC
 0bea60	1c	func_000BEA60
 0bea7c	20	func_000BEA7C
@@ -2779,6 +2784,8 @@ address	size	name
 0ce914	1c	func_000CE914
 0cef44	1c	func_000CEF44
 0cf020	8	func_000CF020
+0cf56c	50	cHud_Message
+0cfb3c	168	func_000CFB3C
 0cfca4	8	func_000CFCA4
 0cff3c	10	func_000CFF3C
 0cff4c	24	func_000CFF4C
@@ -7391,6 +7398,7 @@ address	size	name
 2e37cc	8	func_002E37CC
 2e410c	1c	func_002E410C
 2e43bc	c	func_002E43BC
+2e61c0	7c	GuiManager_LoadWidget
 2e6d78	1c	func_002E6D78
 2e7058	8	func_002E7058
 2e7cb8	c	func_002E7CB8
@@ -7427,7 +7435,10 @@ address	size	name
 2f18b8	8	func_002F18B8
 2f19d4	8	func_002F19D4
 2f1abc	8	func_002F1ABC
+2f1c14	50	cHogFile_ctor
+2f1c64	50	cHogFile_dtor
 2f1fe8	8	func_002F1FE8
+2f2390	154	cHogFile_CloseHog
 2f330c	3c	func_002F330C
 2f4860	8	func_002F4860
 2f4868	8	func_002F4868
@@ -7520,6 +7531,7 @@ address	size	name
 30872c	8	func_0030872C
 308734	8	func_00308734
 30873c	8	func_0030873C
+308b78	dc	func_00308B78
 308c54	34	func_00308C54
 3098e4	8	func_003098E4
 309c08	8	func_00309C08
@@ -8029,14 +8041,17 @@ address	size	name
 3ad1ac	c	func_003AD1AC
 3ade3c	3c	func_003ADE3C
 3ade84	c	func_003ADE84
+3b0298	14	cScriptInterpreter_pushInt
 3b0618	70	cScriptInterpreter_getObjPtr
 3b0688	64	cGroup_Get
 3b09e0	7c	cScriptInterpreter_getEnumValString
+3b20e4	fc	cScriptInterpreter_callFunction
 3b23d4	c8	cScriptInterpreter_ExecClientScripts
 3b249c	114	cScriptInterpreter_ExecInitScript
 3b25b0	50	cScriptInterpreter_StartLevel
 3b26cc	94	cScriptInterpreter_ReloadScript
 3b3294	8	func_003B3294
+3b329c	200	cScriptInterpreter_callScheduledFunction
 3b3be4	8	func_003B3BE4
 3b470c	8	func_003B470C
 3b4714	34	func_003B4714
