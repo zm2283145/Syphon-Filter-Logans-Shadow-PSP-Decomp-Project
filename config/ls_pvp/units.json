@@ -1366,5 +1366,85 @@
   {
     "source": "src/989snd/file_io.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/CosmosLib/face_psp.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_000000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_010000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_030000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_090000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_090000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_0A0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_0A0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_0B0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_0C0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_0E0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_240000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_240000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_270000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_2C0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_2C0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_2D0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_540000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_550000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/unsorted/ls_560000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

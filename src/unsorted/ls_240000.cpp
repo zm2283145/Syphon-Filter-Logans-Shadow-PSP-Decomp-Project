@@ -1,6 +1,7 @@
 /* Functions between 0x240000 and 0x250000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -316,6 +317,61 @@ s32 func_0024E72C(S24E72C *self) {
         var_v0 = 0;
     }
     return var_v0;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S248CE4_2;
+struct S248CE4_1;
+struct S248CE4;
+struct S248CE4_2 { PAD(0, 0x188); s8 unk188; };
+struct S248CE4_1 { PAD(0, 0x188); s8 unk188; };
+struct S248CE4 {
+    S248CE4_1 *unk0;
+    PAD(4, 0x28);
+    s8 unk28;
+    PAD(0x29, 0x50);
+    S248CE4_2 *unk50;
+    s32 unk54;
+};
+s32 func_00248CE4(S248CE4 *self) {
+    s32 result;
+    if (self->unk54) {
+        s32 result2;
+        if (self->unk28 & 0x40) {
+            result2 = (self->unk50->unk188 & 0x10) != 0;
+        } else {
+            result2 = (self->unk50->unk188 & 0x20) != 0;
+        }
+        result = result2;
+    } else {
+        s32 value;
+        if (self->unk28 & 0x40) {
+            value = (self->unk0->unk188 & 0x10) != 0;
+        } else {
+            value = (self->unk0->unk188 & 0x20) != 0;
+        }
+        result = value;
+    }
+    return result;
+}
+
+struct S2476A0;
+struct S24D9EC_2;
+struct S24D9EC_1;
+struct S24D9EC;
+struct S24D9EC_2 { PAD(0, 0x10); };
+struct S24D9EC_1 : Virtuals<S24D9EC_2, 2> { virtual void v3(); };
+struct S24D9EC { PAD(0, 0x10); S24D9EC_1 *unk10; s8 unk14; };
+void func_0024D9AC(S24D9EC *self);
+void func_0024D9EC(void *self, u8 arg1) {
+    func_002476A0((S2476A0 *)self, arg1);
+    func_0024D9AC((S24D9EC *)self);
 }
 
 }

@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "script.h"
+#include "virtual.h"
 
 extern "C" {
 
@@ -131,6 +132,45 @@ void *func_0009BDE0(void) {
         var_s1 = temp_v0;
     }
     return var_s1;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S9BA5C_1;
+struct S9BA5C;
+struct S9BA5C_1 : Virtuals<void, 30> { virtual void v31(s32); virtual void v32(s32); };
+struct S9BA5C { PAD(0, 0x130); S9BA5C_1 *unk130; };
+extern void *D_00628ED4;
+extern S9BA5C *D_00629D18;
+extern void *D_0062B408;
+extern char D_006765E0[];
+void func_00050928(void *, s32, s32);
+void func_0005F0F0(void *, s32);
+s32 func_000A15EC(void *);
+s32 func_000A162C(void *);
+void func_001FCD48(void *);
+void func_001FD62C(void *);
+void func_002EBEAC(void *);
+void func_0009BA5C(void *self) {
+    func_002EBEAC(self);
+    func_00050928(D_006765E0, 1, 0);
+    func_0005F0F0(D_00628ED4, 1);
+    func_001FCD48(D_0062B408);
+    func_001FD62C(D_0062B408);
+    S9BA5C_1 *value = D_00629D18->unk130;
+    if (value) {
+        if (func_000A15EC(value)) {
+            value->v31(0);
+        }
+        if (func_000A162C(value)) {
+            value->v32(0);
+        }
+    }
 }
 
 }

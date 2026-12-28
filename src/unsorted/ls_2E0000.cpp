@@ -1,6 +1,7 @@
 /* Functions between 0x2E0000 and 0x2F0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -859,6 +860,50 @@ void func_002EE76C(S2EE76C *self, f32 fparg0) {
     if (self->unk28 != 0 && self->unk29 != 0) {
         func_004B4AD8(self->unkC);
     }
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2E42D0;
+struct S2E42D0 { PAD(0, 0xB4); s32 unkB4; };
+s32 func_002E37D4(void *);
+s32 func_002E3CA8(void *, s32);
+f32 func_002E3D9C(void *);
+s32 func_002E3E4C(void *, s32, f32);
+s32 func_002E42D0(S2E42D0 *self) {
+    s32 value = func_002E3CA8(self, func_002E37D4(self));
+    if (value) {
+        f32 value2 = func_002E3D9C(self);
+        self->unkB4 = func_002E3E4C(self, value - 1, value2);
+        return 1;
+    }
+    return 0;
+}
+
+struct S2E433C;
+struct S2E433C { PAD(0, 0xB4); s32 unkB4; };
+s32 func_002E433C(S2E433C *self) {
+    s32 value = func_002E37D4(self);
+    s32 value2 = func_002E3CA8(self, value);
+    if (value && value2 != value - 1) {
+        f32 value3 = func_002E3D9C(self);
+        self->unkB4 = func_002E3E4C(self, value2 + 1, value3);
+        return 1;
+    }
+    return 0;
+}
+
+struct S2ED824;
+struct S2ED824 : Virtuals<void, 15> { virtual s32 v16(s32); };
+s32 func_002ED778(void *, void *);
+s32 func_002ED824(S2ED824 *self, s32 arg1) {
+    s32 value = self->v16(arg1);
+    return func_002ED778(self, (void *)value);
 }
 
 }

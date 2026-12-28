@@ -300,3 +300,65 @@ s32 func_00028CE4(S28CE4 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S22D6C;
+struct S22D6C_1;
+struct S22D6C {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+    s32 unkC;
+    s32 unk10;
+    s32 unk14;
+    f32 unk18;
+    f32 unk1C;
+    f32 unk20;
+    void *unk24;
+};
+struct S22D6C_1 { s32 unk0; };
+extern char D_0062A1AC[];
+S22D6C *func_00022D6C(S22D6C *self, s32 arg1, s32 arg2, S22D6C_1 *arg3, s32 arg4, f32 f0, f32 f1) {
+    self->unk24 = D_0062A1AC;
+    self->unk0 = -1;
+    self->unk4 = 0;
+    self->unk8 = 0;
+    self->unk18 = 0.0f;
+    s32 value = arg3->unk0;
+    self->unk14 = arg2;
+    self->unk0 = value;
+    self->unk20 = f0;
+    self->unk10 = arg4;
+    self->unk1C = f1;
+    self->unkC = 0;
+    return self;
+}
+
+struct S2323C_1;
+struct S2323C;
+struct S2323C_1 { PAD(0, 0x60); s32 unk60; };
+struct S2323C { PAD(0, 4); S2323C_1 *unk4; PAD(8, 0x18); f32 unk18; PAD(0x1C, 0x20); f32 unk20; };
+void func_0036E62C(void *, void *);
+void func_0002323C(S2323C *self, void *arg1, f32 f0) {
+    if (self->unk4 && self->unk4->unk60) {
+        func_0036E62C(self->unk4, arg1);
+    }
+    self->unk20 = f0;
+    if (!(f0 <= 0.0f)) {
+        self->unk18 = 0.0f;
+    }
+}
+
+struct S26B50;
+struct S26B50_1;
+struct S26B50 { f32 unk0; f32 unk4; };
+struct S26B50_1 { f32 unk0; f32 unk4; f32 unk8; f32 unkC; };
+bool func_00026B50(S26B50 *self, S26B50_1 *arg1) {
+    return !(self->unk0 < arg1->unk0) && self->unk0 <= arg1->unk0 + arg1->unk8 && !(self->unk4 < arg1->unk4) && self->unk4 <= arg1->unk4 + arg1->unkC;
+}
+
+}

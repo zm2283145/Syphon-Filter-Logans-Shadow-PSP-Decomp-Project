@@ -673,3 +673,56 @@ s32 func_003EFD7C(S3EFD7C *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3ED058;
+struct S3ED174 {
+    s32 unk0;
+    void *unk4;
+    s32 unk8;
+    s32 unkC;
+    s32 unk10;
+    s8 unk14;
+    s8 unk15;
+};
+extern char D_00654CD0[];
+void *func_003ED174(S3ED174 *self, s32 arg1, s32 arg2, u8 arg3, u8 arg4) {
+    (s32)func_003ED058((S3ED058 *)self);
+    self->unk4 = (void *)D_00654CD0;
+    self->unk8 = arg1;
+    self->unkC = arg2;
+    self->unk10 = 0;
+    self->unk14 = (s8)arg3;
+    self->unk15 = (s8)arg4;
+    self->unk0 = 0;
+    return self;
+}
+
+struct S3ED058;
+struct S3ED47C {
+    s32 unk0;
+    void *unk4;
+    s32 unk8;
+    s32 unkC;
+    s32 unk10;
+    s8 unk14;
+    s8 unk15;
+};
+extern char D_00654D48[];
+void *func_003ED47C(S3ED47C *self, s32 arg1, s32 arg2, u8 arg3, u8 arg4) {
+    (s32)func_003ED058((S3ED058 *)self);
+    self->unk4 = (void *)D_00654D48;
+    self->unk8 = arg1;
+    self->unkC = arg1;
+    self->unk10 = arg2;
+    self->unk14 = (s8)arg3;
+    self->unk15 = (s8)arg4;
+    self->unk0 = 0;
+    return self;
+}
+
+}

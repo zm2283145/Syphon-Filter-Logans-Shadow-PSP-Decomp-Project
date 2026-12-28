@@ -63,3 +63,24 @@ void func_002C2518(S2C2518 *self, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2C229C;
+struct S2C229C { s32 unk0; };
+s32 func_002C229C(S2C229C *self) {
+    s32 result = 2;
+    if (!(self->unk0 & 2)) {
+        s32 result2 = 0;
+        if (self->unk0 & 1) {
+            result2 = 1;
+        }
+        result = result2;
+    }
+    return result;
+}
+
+}

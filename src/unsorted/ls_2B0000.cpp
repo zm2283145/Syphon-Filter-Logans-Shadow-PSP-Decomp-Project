@@ -1,6 +1,7 @@
 /* Functions between 0x2B0000 and 0x2C0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "types.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -451,6 +452,152 @@ void func_002BFEB8(void) {
     D_0067C584 = (void *)D_005E2890;
     D_0069FAD8 = func_003AC134(D_005E2890, func_002BFE84, 1, 0);
     D_0069FAD4 = *(s32 *)((char *)func_002BFE58());
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2B2C2C_2;
+struct S2B2C2C_1;
+struct S2B2C2C;
+struct S2B2C2C_2 { s32 unk0; };
+struct S2B2C2C_1 : Virtuals<S2B2C2C_2, 1> { virtual void v2(); };
+struct S2B2C2C { PAD(0, 8); S2B2C2C_1 *unk8; s32 unkC; };
+void func_003844E4(void *);
+void func_002B2C2C(S2B2C2C *self, s32 arg1) {
+    if (self) {
+        S2B2C2C_1 *value = self->unk8;
+        if (value) {
+            s32 value2 = value->unk0 - 1;
+            value->unk0 = value2;
+            if (value2 <= 0) {
+                value->v2();
+            }
+        }
+        self->unk8 = 0;
+        self->unkC = 0;
+        if ((char *)self + 8) {
+            S2B2C2C_1 *value3 = self->unk8;
+            if (value3) {
+                s32 value4 = value3->unk0 - 1;
+                value3->unk0 = value4;
+                if (value4 <= 0) {
+                    value3->v2();
+                }
+            }
+        }
+        if (arg1 & 1) {
+            func_003844E4(self);
+        }
+    }
+}
+
+struct S2B3794_3;
+struct S2B3794_2;
+struct S2B3794_1;
+struct S2B3794;
+struct S2B3794_7;
+struct S2B3794_6;
+struct S2B3794_5;
+struct S2B3794_4;
+struct S2B3794_3 { s32 unk0; };
+struct S2B3794_2 { s32 unk0; S2B3794_3 unk4; };
+struct S2B3794_1 { s32 unk0; S2B3794_2 unk4; };
+struct S2B3794 { s32 unk0; S2B3794_1 unk4; };
+struct S2B3794_7 { s32 unk0; };
+struct S2B3794_6 { s32 unk0; S2B3794_7 unk4; };
+struct S2B3794_5 { s32 unk0; S2B3794_6 unk4; };
+struct S2B3794_4 { s32 unk0; S2B3794_5 unk4; };
+S2B3794 *func_002B3794(S2B3794 *self, S2B3794_4 *arg1) {
+    S2B3794_5 *value2 = &arg1->unk4;
+    self->unk0 = arg1->unk0;
+    S2B3794_1 *value = &self->unk4;
+    S2B3794_6 *value4 = &value2->unk4;
+    value->unk0 = value2->unk0;
+    S2B3794_2 *value3 = &value->unk4;
+    S2B3794_7 *value6 = &value4->unk4;
+    value3->unk0 = value4->unk0;
+    S2B3794_3 *value5 = &value3->unk4;
+    value5->unk0 = value6->unk0;
+    return self;
+}
+
+struct S2B380C_1;
+struct S2B380C_2;
+struct S2B380C_3;
+struct S2B380C;
+struct S2B380C_1 { s32 unk0; };
+struct S2B380C_2 { s32 unk0; };
+struct S2B380C_3 { s32 unk0; };
+struct S2B380C { PAD(0, 4); s32 unk4; };
+void func_002B380C(S2B380C *self, S2B380C_1 *arg1, S2B380C_2 *arg2, S2B380C_3 *arg3) {
+    if (!self->unk4) {
+        arg1->unk0 = 0;
+        arg2->unk0 = 1;
+        arg3->unk0 = 2;
+    } else {
+        if (self->unk4 == 1) {
+            arg1->unk0 = 1;
+            arg2->unk0 = 2;
+            arg3->unk0 = 0;
+        } else {
+            arg1->unk0 = 2;
+            arg2->unk0 = 0;
+            arg3->unk0 = 1;
+        }
+    }
+}
+
+struct S2B3998_3;
+struct S2B3998_2;
+struct S2B3998_1;
+struct S2B3998;
+struct S2B3998_7;
+struct S2B3998_6;
+struct S2B3998_5;
+struct S2B3998_4;
+struct S2B3998_3 { s32 unk0; };
+struct S2B3998_2 { s32 unk0; S2B3998_3 unk4; };
+struct S2B3998_1 { s32 unk0; S2B3998_2 unk4; };
+struct S2B3998 { s32 unk0; S2B3998_1 unk4; };
+struct S2B3998_7 { s32 unk0; };
+struct S2B3998_6 { s32 unk0; S2B3998_7 unk4; };
+struct S2B3998_5 { s32 unk0; S2B3998_6 unk4; };
+struct S2B3998_4 { s32 unk0; S2B3998_5 unk4; };
+S2B3998 *func_002B3998(S2B3998 *self, S2B3998_4 *arg1) {
+    S2B3998_5 *value2 = &arg1->unk4;
+    self->unk0 = arg1->unk0;
+    S2B3998_1 *value = &self->unk4;
+    S2B3998_6 *value4 = &value2->unk4;
+    value->unk0 = value2->unk0;
+    S2B3998_2 *value3 = &value->unk4;
+    S2B3998_7 *value6 = &value4->unk4;
+    value3->unk0 = value4->unk0;
+    S2B3998_3 *value5 = &value3->unk4;
+    value5->unk0 = value6->unk0;
+    return self;
+}
+
+struct S2B5714;
+struct S2B5714 { PAD(0, 0x3C); void *unk3C; };
+extern char D_0064E2DC[];
+void func_002B54AC(void *, s32);
+void func_002B56BC(void *);
+void func_00388DD0(void *, s32);
+void func_002B5714(S2B5714 *self, s32 arg1) {
+    if (self) {
+        self->unk3C = D_0064E2DC;
+        func_002B54AC(self, 1);
+        func_002B56BC(self);
+        func_00388DD0(self, 0);
+        if (arg1 & 1) {
+            func_003844E4(self);
+        }
+    }
 }
 
 }

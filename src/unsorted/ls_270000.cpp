@@ -1,6 +1,7 @@
 /* Functions between 0x270000 and 0x280000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -248,6 +249,36 @@ s32 func_0027FFD0(S27FFD0 *self) {
         var_a1 = 1;
     }
     return var_a1 & 0xFF;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S27F8C0_1;
+struct S27F8C0;
+struct S27F8C0_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S27F8C0 { S27F8C0_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_0027F8C0(S27F8C0 *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+struct S27FD7C_1;
+struct S27FD7C;
+struct S27FD7C_1 : Virtuals<void, 21> { virtual void v22(s32, s32); };
+struct S27FD7C { s32 unk0; S27FD7C_1 *unk4; PAD(8, 0x10); s32 unk10; s8 unk14; };
+void func_0027FD7C(S27FD7C *self) {
+    s32 value = self->unk10;
+    self->unk14 = 0;
+    if (value > 0) {
+        self->unk4->v22(self->unk0, 0);
+    }
 }
 
 }

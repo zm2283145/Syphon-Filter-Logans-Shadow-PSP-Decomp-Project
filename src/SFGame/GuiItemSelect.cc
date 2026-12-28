@@ -391,3 +391,30 @@ s32 func_000A4D68(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SA4254_2;
+struct SA4254_1;
+struct SA4254;
+struct SA4254_2 { char unk0[32]; };
+struct SA4254_1 { s32 unk0; PAD(4, 0x34); };
+struct SA4254 { PAD(0, 0xF0); SA4254_1 unkF0[1]; };
+extern void *D_00606828;
+void func_000A3F74(void *, void *, void *, s32);
+void func_000A4174(void *);
+void func_00439B78(void *, void *, s32);
+void func_000A4254(SA4254 *self) {
+    SA4254_2 local;
+    for (s32 i = 0; (u32)i < 6u; i++) {
+        self->unkF0[i].unk0 = i;
+        func_00439B78(&local, D_00606828, i + 1);
+        func_000A3F74(self, (char *)((char *)self + 0xEC) + i * 0x34, &local, i + 1);
+    }
+    func_000A4174(self);
+}
+
+}

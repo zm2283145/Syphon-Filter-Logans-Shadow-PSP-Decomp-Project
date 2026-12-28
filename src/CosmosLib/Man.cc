@@ -140,3 +140,35 @@ void func_0037E738(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S37E148;
+struct S37E1F4;
+struct S37EEC4 {
+    PAD(0, 4);
+    f32 unk4;
+    f32 unk8;
+};
+void func_0037EEC4(S37EEC4 *self, f32 fparg0) {
+    f32 temp_f12;
+    f32 temp_f13;
+
+    if (func_0037E1F4((S37E1F4 *)self) != 0) {
+        temp_f13 = self->unk4;
+        if (!(temp_f13 <= 0.0f)) {
+            temp_f12 = self->unk8 + fparg0 / temp_f13;
+            self->unk8 = temp_f12;
+            if (!(temp_f12 < 1.0f)) {
+                func_0037E148((S37E148 *)self);
+            }
+        } else {
+            func_0037E148((S37E148 *)self);
+        }
+    }
+}
+
+}

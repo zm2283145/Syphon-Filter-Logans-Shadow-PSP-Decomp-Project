@@ -143,3 +143,25 @@ block_6:
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S36AD14;
+struct S36AD5C {
+    PAD(0, 4);
+    s8 unk4;
+};
+void func_0036AD5C(S36AD5C *self, u8 arg1, s32 arg2) {
+    if (arg1) {
+        if (func_0036AD14((S36AD14 *)(s32)D_00628A6C, (s32)self) != 0) {
+            self->unk4 = 1;
+        }
+    } else {
+        self->unk4 = 0;
+    }
+}
+
+}

@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "types.h"
+#include "virtual.h"
 
 extern "C" {
 
@@ -80,6 +81,44 @@ struct S965E0 {
 };
 s32 func_000965E0(S965E0 *self, s32 arg1) {
     return (self->unk8C & (1 << arg1)) != 0;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S95B64_2;
+struct S95B64_3;
+struct S95B64_1;
+struct S95B64;
+struct S95B64_6;
+struct S95B64_7;
+struct S95B64_5;
+struct S95B64_4;
+struct S95B64_2 { PAD(0, 0x14); };
+struct S95B64_3 : Virtuals<S95B64_2, 0> { virtual void v1(s32); };
+struct S95B64_1 : Virtuals<S95B64_3, 22> { virtual void v24(); };
+struct S95B64 { PAD(0, 0x4C); S95B64_1 *unk4C; };
+struct S95B64_6 { PAD(0, 0xC); };
+struct S95B64_7 : Virtuals<S95B64_6, 0> { virtual void v1(s32); };
+struct S95B64_5 : Virtuals<S95B64_7, 14> { virtual void v16(); };
+struct S95B64_4 { PAD(0, 0x50); S95B64_5 *unk50; };
+void func_000953B4(S95B64 *self);
+void func_002EC060(void *);
+void func_00095B64(S95B64_4 *self) {
+    func_002EC060(self);
+    if (self->unk50) {
+        self->unk50->v16();
+        S95B64_5 *value = self->unk50;
+        if (value) {
+            value->v1(3);
+        }
+        self->unk50 = 0;
+    }
+    func_000953B4((S95B64 *)self);
 }
 
 }

@@ -1691,3 +1691,16 @@ void *func_0030E5AC(S30E5AC *self, S30E5AC_1 *arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S30DBA0;
+void func_0030DBB0(s32 arg0, s32 arg1) {
+    func_0030DBA0((S30DBA0 *)arg0);
+    func_0030DBA0((S30DBA0 *)(arg0 + 0x30));
+}
+
+}

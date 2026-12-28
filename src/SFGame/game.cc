@@ -678,3 +678,34 @@ s32 func_000527D0(S527D0 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S4FAE4;
+struct S4FAE4 { char unk0[128]; };
+extern char D_005C28AC[];
+extern char D_005C28C0[];
+extern char D_005C28C4[];
+extern char D_005C28D0[];
+extern char D_005C28D8[];
+extern char D_00605EDA[];
+extern s32 D_00629E4C;
+s32 func_00369DC0(s32, void *, void *);
+void func_003ED944(void *, s32, void *, ...);
+void func_003EDFA0(void *, void *);
+void func_0004FAE4(s32 arg0, void *arg1) {
+    S4FAE4 local;
+    void *value;
+    if (func_00369DC0(D_00629E4C, D_005C28AC, D_005C28C0)) {
+        value = (void *)D_005C28C4;
+    } else {
+        value = (void *)D_005C28D0;
+    }
+    func_003ED944(&local, 0x80, D_005C28D8, D_00605EDA, value);
+    func_003EDFA0(arg1, &local);
+}
+
+}

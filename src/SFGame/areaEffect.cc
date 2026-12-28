@@ -133,3 +133,24 @@ void func_0000FF14(SFF14 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SFF14;
+struct SFF60_1;
+struct SFF60;
+struct SFF60_1 { s32 unk0[1]; };
+struct SFF60 { SFF60_1 *unk0; PAD(4, 6); u16 unk6; };
+extern SFF60 D_00677FF0;
+void func_002DD56C(void);
+void func_0000FF60(void) {
+    for (s32 i = 0; i < D_00677FF0.unk6; i++) {
+        func_0000FF14((SFF14 *)((void *)D_00677FF0.unk0->unk0[i]));
+    }
+    func_002DD56C();
+}
+
+}

@@ -320,3 +320,21 @@ void func_00001AE4(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S54A118_1;
+struct S54A118;
+struct S54A118_2;
+struct S54A118_1 { f32 unk0; };
+struct S54A118 { PAD(0, 0x1C); f32 unk1C; f32 unk20; };
+struct S54A118_2 { f32 unk0; };
+void func_0054A118(S54A118 *self, S54A118_1 *arg1, S54A118_2 *arg2, f32 f0) {
+    arg1->unk0 = self->unk1C;
+    arg2->unk0 = self->unk20;
+}
+
+}

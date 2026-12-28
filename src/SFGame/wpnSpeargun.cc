@@ -224,3 +224,21 @@ void func_0027F2FC(s32 arg0, S27F2FC *arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S27D9E0_1;
+struct S27D9E0;
+struct S27D9E0_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S27D9E0 { S27D9E0_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_0027D9E0(S27D9E0 *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+}

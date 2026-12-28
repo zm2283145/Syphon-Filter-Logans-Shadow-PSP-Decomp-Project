@@ -19,6 +19,10 @@ sys.path.append(os.path.join(ROOT, 'local', 'py'))
 
 
 AUTO_NAME = re.compile(r'(?:func|D|L|jtbl)_([0-9A-F]{8})$')
+# The linker name of a method contains the name used in the source.
+METHOD_NAME = re.compile(r'__0\w*?(func_[0-9A-F]{8})')
+# func_pvp_00001234 is an address in the module whose "prefix" is "pvp".
+OWN_NAME = re.compile(r'(?:func|D)_([a-z]\w*)_([0-9A-F]{8})$')
 
 
 def path(*parts):
@@ -62,8 +66,14 @@ class Module:
             own = self.cfg.get('c_symbols')
             table = path('config', self.name, own) if own else self.symbols
             self._c = {n: a for a, (n, _) in self.load_symbols(table).items()}
+        m = OWN_NAME.match(name)
+        if m and m[1] == self.cfg.get('prefix'):
+            return int(m[2], 16)
         if name in self._c:
             return self._c[name]
+        m = METHOD_NAME.match(name)
+        if m:
+            return self.c_address(m[1])
         m = AUTO_NAME.match(name)
         return int(m[1], 16) if m and not self.cfg.get('c_symbols') else None
 

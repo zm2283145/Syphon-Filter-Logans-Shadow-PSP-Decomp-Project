@@ -406,3 +406,14 @@ s32 func_002101C0(S2101C0 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+void func_0020CAB8(s32 arg0, s32 arg1) {
+    func_0020C824(*(s32 *)((char *)(s32)func_0020CA80(arg0)), arg1);
+}
+
+}

@@ -419,3 +419,34 @@ s32 func_0026C7A0(S26C7A0 *self, f32 fparg0) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S26A1CC_1;
+struct S26A1CC;
+struct S26A1CC_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S26A1CC { S26A1CC_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_0026A1CC(S26A1CC *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+struct S26A5A8_2;
+struct S26A5A8_1;
+struct S26A5A8;
+struct S26A5A8_2 { PAD(0, 0x100); s32 unk100; };
+struct S26A5A8_1 { PAD(0, 0x100); s32 unk100; };
+struct S26A5A8 { S26A5A8_1 *unk0; PAD(4, 0x50); S26A5A8_2 *unk50; };
+s32 func_0026A5A8(S26A5A8 *self, s32 arg1) {
+    if (arg1) {
+        return self->unk50->unk100;
+    }
+    return self->unk0->unk100;
+}
+
+}

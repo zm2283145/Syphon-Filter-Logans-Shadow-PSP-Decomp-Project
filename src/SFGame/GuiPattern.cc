@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "types.h"
+#include "virtual.h"
 
 extern "C" {
 
@@ -194,6 +195,34 @@ s32 func_000B67B8(void) {
         var_s1 = temp_v0;
     }
     return var_s1;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SB4F98_2;
+struct SB4F98_1;
+struct SB4F98;
+struct SB4F98_4;
+struct SB4F98_3;
+struct SB4F98_2 { PAD(0, 0xC); };
+struct SB4F98_1 : Virtuals<SB4F98_2, 0> { virtual void v1(s32, s32); };
+struct SB4F98 { s32 unk0; s32 unk4; s32 unk8; s32 unkC; SB4F98_1 *unk10; };
+struct SB4F98_4 { s32 unk0; s32 unk4; PAD(8, 0xC); };
+struct SB4F98_3 : Virtuals<SB4F98_4, 2> { virtual void v3(void *); };
+SB4F98 *func_000B4F98(SB4F98 *self, SB4F98_3 *arg1, s32 arg2) {
+    self->unk8 = 0;
+    self->unkC = 0;
+    self->unk10 = (SB4F98_1 *)arg1;
+    self->unk0 = arg1->unk0;
+    self->unk4 = arg1->unk4;
+    arg1->v3(arg1);
+    self->unk10->v1(self->unk8, self->unkC);
+    return self;
 }
 
 }

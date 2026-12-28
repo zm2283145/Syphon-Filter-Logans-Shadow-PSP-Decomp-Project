@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "script.h"
+#include "virtual.h"
 
 extern "C" {
 
@@ -204,6 +205,24 @@ s32 func_0002AB7C(S2AB7C *self) {
         var_v0 = self->unk10->unk0;
     }
     return var_v0;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2B20C_1;
+struct S2B20C;
+struct S2B20C_1 : Virtuals<void, 13> { virtual void v14(s32, f32); };
+struct S2B20C : S2B20C_1 { PAD(4, 0xC); s32 unkC; PAD(0x10, 0x28); s8 unk28; };
+void func_0002B20C(S2B20C *self) {
+    if (self->unk28 & 1) {
+        self->unk28 = self->unk28 & -2;
+        self->v14(self->unkC, 0.0f);
+    }
 }
 
 }

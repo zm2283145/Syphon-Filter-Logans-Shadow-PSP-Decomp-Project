@@ -1,6 +1,7 @@
 /* Functions between 0x2C0000 and 0x2D0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "inline.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -451,6 +452,85 @@ void func_002CB100(S2CB100 *self, f32 fparg0) {
     self->unk44 = fparg0;
     self->unk2 = 1;
     func_002CB078(self);
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2C1E80;
+struct S2C1E80 { char unk0[88]; };
+s32 D_005BD134(s32, void *);
+s32 func_002C1430(void *, void *);
+s32 func_002C1E80(s32 arg0, void *arg1) {
+    S2C1E80 local;
+    s32 value = D_005BD134(arg0, &local);
+    s32 result;
+    if (!value) {
+        result = func_002C1430(arg1, &local);
+    } else {
+        result = value;
+    }
+    return result;
+}
+
+s32 D_005BD174(s32, s32, s32);
+s32 func_002C1EB8(s32 arg0, s32 arg1) {
+    s32 value = 0;
+    if (arg1 & 0x200) {
+        value = 0x2000;
+    }
+    return D_005BD174(arg0, arg1, value);
+}
+
+s32 D_005BD124(s32, s32, s32);
+s32 func_002C1F30(s32 arg0, s32 arg1) {
+    s32 value = 0;
+    if (arg1 & 0x200) {
+        value = 0x2000;
+    }
+    return D_005BD124(arg0, arg1, value);
+}
+
+struct S2C2C9C_1;
+struct S2C2C9C;
+struct S2C2C9C_1 { PAD(0, 0x1A0); s32 unk1A0; };
+struct S2C2C9C { s32 unk0; PAD(4, 0x118); S2C2C9C_1 *unk118; };
+s32 func_002C2C9C(S2C2C9C *self) {
+    if (self->unk0 & 2) {
+        if (equal(self->unk118->unk1A0, 2)) {
+            return 1;
+        }
+        return 0;
+    }
+    if (self->unk0 & 1) {
+        return 1;
+    }
+    return 0;
+}
+
+struct S2C7644_1;
+struct S2C7644;
+struct S2C7644_1 { PAD(0, 0x28); f32 unk28; };
+struct S2C7644 { PAD(0, 0x70); S2C7644_1 unk70; };
+bool func_002C7644(S2C7644 *self) {
+    S2C7644_1 *value2 = &self->unk70;
+    return value2->unk28 != 1.0f;
+}
+
+struct S2CAEA4;
+struct S2CAEA4_1;
+struct S2CAEA4 { PAD(0, 2); s8 unk2; PAD(3, 0x20); f32 unk20; f32 unk24; f32 unk28; };
+struct S2CAEA4_1 { f32 unk0; f32 unk4; f32 unk8; };
+void func_002CAEA4(S2CAEA4 *self, S2CAEA4_1 *arg1) {
+    self->unk20 = arg1->unk0;
+    self->unk24 = arg1->unk4;
+    f32 value = arg1->unk8;
+    self->unk2 = 1;
+    self->unk28 = value;
 }
 
 }

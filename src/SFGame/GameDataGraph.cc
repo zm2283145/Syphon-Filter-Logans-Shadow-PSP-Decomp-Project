@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "script.h"
+#include "inline.h"
 
 extern "C" {
 
@@ -163,6 +164,23 @@ void func_00437838(void *);
 void func_0005EE74(void) {
     func_003EDFA0(D_00605120, D_005C37F4);
     func_00437838(D_0060512C);
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+s32 func_003EE784(void *, void *);
+void *func_003EE7F8(void *);
+void *func_0005CC18(void *self, void *arg1) {
+    void *value = func_003EE7F8(arg1);
+    if (equal(func_003EE784(self, value), 0)) {
+        return self;
+    }
+    return 0;
 }
 
 }

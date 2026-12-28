@@ -150,3 +150,22 @@ void *func_0002D714(S2D714 *self, s32 arg1, s32 arg2, f32 fparg0) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2D6D8;
+struct S2D6D8 { f32 unk0; };
+void func_0002D6D8(s32 arg0, S2D6D8 *arg1, f32 f0) {
+    if (arg1->unk0 < -f0) {
+        arg1->unk0 = -f0;
+    } else {
+        if (!(arg1->unk0 <= f0)) {
+            arg1->unk0 = f0;
+        }
+    }
+}
+
+}

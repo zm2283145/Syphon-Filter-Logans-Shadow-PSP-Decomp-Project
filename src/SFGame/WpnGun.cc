@@ -406,3 +406,47 @@ s32 func_00250CF4(S250CF4 *self, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S24F3BC_1;
+struct S24F3BC;
+struct S24F3BC_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S24F3BC { S24F3BC_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_0024F3BC(S24F3BC *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+struct S24FC64_1;
+struct S24FC64;
+struct S24FC64_1 { PAD(0, 0x188); s8 unk188; };
+struct S24FC64 { S24FC64_1 *unk0; PAD(4, 0x28); s8 unk28; };
+bool func_0024FC64(S24FC64 *self) {
+    if (self->unk28 & 0x40) {
+        return (self->unk0->unk188 & 0x10) != 0;
+    }
+    return (self->unk0->unk188 & 0x20) != 0;
+}
+
+struct S250A68_1;
+struct S250A68;
+struct S250A68_1 { PAD(0, 0xF4); s32 unkF4; };
+struct S250A68 { S250A68_1 *unk0; PAD(4, 0x20); s32 unk20; };
+s32 func_00250A68(S250A68 *self) {
+    if (self->unk20 == 1) {
+        s32 result = 3;
+        if (self->unk0->unkF4 >= 2) {
+            result = self->unk0->unkF4;
+        }
+        return result;
+    }
+    return 1;
+}
+
+}

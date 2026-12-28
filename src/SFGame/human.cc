@@ -1213,3 +1213,65 @@ void *func_000EC798(SEC798 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SE0364;
+struct SE0364_1;
+struct SE0364 { f32 unk0; f32 unk4; f32 unk8; f32 unkC; };
+struct SE0364_1 { f32 unk0; f32 unk4; f32 unk8; };
+SE0364 *func_000E0364(SE0364 *self, SE0364_1 *arg1, f32 f0) {
+    self->unk0 = arg1->unk0;
+    self->unk4 = arg1->unk4;
+    f32 value = arg1->unk8;
+    self->unkC = f0;
+    self->unk8 = value;
+    return self;
+}
+
+struct SE2950_1;
+struct SE2950;
+struct SE2950_1 { s32 unk0; };
+struct SE2950 { PAD(0, 0x5C4); SE2950_1 unk5C4; };
+s32 func_000E2950(SE2950 *self) {
+    SE2950_1 *value = &self->unk5C4;
+    return value->unk0;
+}
+
+struct SE4FAC_1;
+struct SE4FAC;
+struct SE4FAC_1 { s32 unk0; s32 unk4; };
+struct SE4FAC { PAD(0, 0x8AC); SE4FAC_1 *unk8AC; s32 unk8B0; };
+bool func_000E4FAC(SE4FAC *self) {
+    SE4FAC_1 *value = 0;
+    if (self->unk8AC && !((self->unk8AC->unk4 ^ -0x41455022) | self->unk8AC->unk0 ^ self->unk8B0)) {
+        value = self->unk8AC;
+    }
+    return value != 0;
+}
+
+struct SE4FEC_1;
+struct SE4FEC;
+struct SE4FEC_1 { s32 unk0; s32 unk4; };
+struct SE4FEC { PAD(0, 0x8B4); SE4FEC_1 *unk8B4; s32 unk8B8; };
+bool func_000E4FEC(SE4FEC *self) {
+    SE4FEC_1 *value = 0;
+    if (self->unk8B4 && !((self->unk8B4->unk4 ^ -0x41455022) | self->unk8B4->unk0 ^ self->unk8B8)) {
+        value = self->unk8B4;
+    }
+    return value != 0;
+}
+
+void func_000EB190(void *, void *, s32);
+void func_00553BC4(void *self, void *arg1) {
+    func_000EB190(self, arg1, 0);
+}
+
+void func_00553BE0(void *self, void *arg1) {
+    func_000EB190(self, arg1, 1);
+}
+
+}

@@ -543,3 +543,35 @@ void func_0004E808(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S4D898;
+struct S4D898 { s32 *unk0; s32 unk4; s32 unk8; s32 unkC; };
+void func_0004D898(S4D898 *self) {
+    for (s32 i = 0; i < self->unk8; i++) {
+        self->unk0[i] = 0;
+    }
+    self->unkC = 0;
+}
+
+void func_0004D92C(void *);
+void func_00293E2C(void);
+void func_002DD56C(void);
+s32 func_003849FC(s32);
+void func_0004DD3C(void *self, s32 arg1) {
+    func_0004D92C(self);
+    func_002DD56C();
+    func_00293E2C();
+    func_002DD56C();
+    func_00293E2C();
+    s32 value = func_003849FC(arg1);
+    for (s32 i = 0; i < value; i++) {
+        ((void (*)(s32))func_003849FC(arg1))(arg1);
+    }
+}
+
+}

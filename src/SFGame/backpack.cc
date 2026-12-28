@@ -708,3 +708,35 @@ s32 func_00017F0C(S17F0C *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S13384_3;
+struct S13384_2;
+struct S13384_1;
+struct S13384;
+struct S13384_3 { s32 unk0; s32 unk4; f32 unk8; f32 unkC; f32 unk10; };
+struct S13384_2 { s32 unk0; };
+struct S13384_1 { s32 unk0; S13384_2 unk4; };
+struct S13384 { PAD(0, 0xC); S13384_1 *unkC; };
+void func_00013384(S13384 *self, S13384_3 *arg1) {
+    arg1->unk0 = self->unkC->unk0;
+    S13384_2 *value = &self->unkC->unk4;
+    self->unkC = (S13384_1 *)value;
+    arg1->unk4 = value->unk0;
+    S13384_2 *value2 = &self->unkC->unk4;
+    self->unkC = (S13384_1 *)value2;
+    arg1->unk8 = *(f32 *)&value2->unk0;
+    S13384_2 *value3 = &self->unkC->unk4;
+    self->unkC = (S13384_1 *)value3;
+    arg1->unkC = *(f32 *)&value3->unk0;
+    S13384_2 *value4 = &self->unkC->unk4;
+    self->unkC = (S13384_1 *)value4;
+    arg1->unk10 = *(f32 *)&value4->unk0;
+    self->unkC = (S13384_1 *)((char *)self->unkC + 4);
+}
+
+}

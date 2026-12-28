@@ -1,6 +1,8 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "script.h"
+#include "virtual.h"
+#include "inline.h"
 
 extern "C" {
 
@@ -217,6 +219,30 @@ void func_0028516C(S28516C *self, s32 arg1, s32 arg2) {
     if (self->unk8 == 0) {
         self->unk14 = 1;
         func_002844CC(self->unk10, arg1, arg2);
+    }
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S284ADC_2;
+struct S284ADC_3;
+struct S284ADC_1;
+struct S284ADC;
+struct S284ADC_2 { PAD(0, 0x10); };
+struct S284ADC_3 : Virtuals<S284ADC_2, 1> { virtual void v2(); };
+struct S284ADC_1 : S284ADC_3 { s32 unk14; };
+struct S284ADC { PAD(0, 0x10); S284ADC_1 *unk10; s8 unk14; };
+void func_00284ADC(S284ADC *self) {
+    S284ADC_1 *value = self->unk10;
+    if (equal(value->unk14, 1)) {
+        value->v2();
+    } else {
+        self->unk14 = 0;
     }
 }
 

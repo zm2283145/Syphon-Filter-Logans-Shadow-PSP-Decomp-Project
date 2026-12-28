@@ -494,3 +494,88 @@ s32 func_000418A0(S418A0 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3F288;
+struct S3F350;
+struct S3F690;
+struct S3F6B4_2;
+struct S3F6B4_1;
+struct S3F6B4;
+struct S3F6B4_2 {
+    PAD(0, 0x1C);
+    s32 unk1C;
+};
+struct S3F6B4_1 {
+    PAD(0, 0x9C);
+    S3F6B4_2 *unk9C;
+};
+struct S3F6B4 {
+    S3F6B4_1 *unk0;
+};
+s32 func_0003F5E4(void *, void *, void *);
+s32 func_00387A68(void *);
+s32 operator_new_tracked(s32, s32, void *, s32);
+void *func_0003F6B4(S3F6B4 *self) {
+    void *temp_v0;
+    void *temp_v0_2;
+    void *var_s1;
+    void *var_s2;
+
+    func_0003F288((S3F288 *)self);
+    if (func_00387A68((char *)self + 0xC) < 0x1388) {
+        if (func_0003F350((S3F350 *)self->unk0) != 0 || (self->unk0->unk9C->unk1C > 0) & 0xFF) {
+            var_s2 = 0;
+            temp_v0 = (void *)operator_new_tracked(0xC, 0, D_005C1944, 0x142);
+            if (temp_v0 != 0) {
+                func_0003F5E4(temp_v0, self->unk0, self);
+                var_s2 = temp_v0;
+            }
+            return var_s2;
+        }
+        var_s1 = 0;
+        temp_v0_2 = (void *)operator_new_tracked(0x14, 0, D_005C1944, 0x144);
+        if (temp_v0_2 != 0) {
+            (s32)func_0003F690((S3F690 *)temp_v0_2, (s32)self->unk0, (s32)self);
+            var_s1 = temp_v0_2;
+        }
+        return var_s1;
+    }
+    return self;
+}
+
+struct S3F288;
+struct S3F690;
+struct S3FDD4_1;
+struct S3FDD4;
+struct S3FDD4_1 {
+    PAD(0, 0x9C);
+    s32 unk9C;
+};
+struct S3FDD4 {
+    S3FDD4_1 *unk0;
+};
+s32 func_0003EC54(s32);
+s32 func_0003F35C(void *);
+void *func_0003FDD4(S3FDD4 *self) {
+    void *temp_v0;
+    void *var_s1;
+
+    func_0003F288((S3F288 *)self);
+    if (func_0003F35C(self->unk0) != 0 && func_0003EC54(self->unk0->unk9C) != 0) {
+        var_s1 = 0;
+        temp_v0 = (void *)operator_new_tracked(0x14, 0, D_005C1944, 0x242);
+        if (temp_v0 != 0) {
+            (s32)func_0003F690((S3F690 *)temp_v0, (s32)self->unk0, (s32)self);
+            var_s1 = temp_v0;
+        }
+        return var_s1;
+    }
+    return self;
+}
+
+}

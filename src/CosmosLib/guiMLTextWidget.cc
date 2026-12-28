@@ -110,3 +110,38 @@ s32 func_002E7FA0(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2E7DD4_2;
+struct S2E7DD4_1;
+struct S2E7DD4;
+struct S2E7DD4_2 { PAD(0, 4); u16 unk4; u16 unk6; };
+struct S2E7DD4_1 { S2E7DD4_2 *unk0; };
+struct S2E7DD4 { PAD(0, 0x4C); s8 unk4C; PAD(0x4D, 0x50); s32 unk50; s32 unk54; };
+extern s32 D_00614520;
+s32 func_002EBDA4(void *);
+s32 func_002EBF30(void *, void *, s32, s32, void *);
+s32 func_002E7DD4(S2E7DD4 *self) {
+    S2E7DD4_1 local;
+    if (!func_002EBDA4(self)) {
+        return 0;
+    }
+    local.unk0 = 0;
+    if (func_002EBF30(self, self, 4, D_00614520, &local)) {
+        S2E7DD4_2 *value = local.unk0;
+        if (!value) {
+            return 1;
+        }
+        self->unk4C = 1;
+        self->unk50 = value->unk4;
+        self->unk54 = value->unk6;
+        return 1;
+    }
+    return 1;
+}
+
+}

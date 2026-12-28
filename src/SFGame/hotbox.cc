@@ -450,3 +450,57 @@ s32 func_000CA9B4(SCA9B4 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SC7F4C_3;
+struct SC7F4C_2;
+struct SC7F4C_1;
+struct SC7F4C;
+struct SC7F4C_3 {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+    f32 unkC;
+    f32 unk10;
+    f32 unk14;
+    f32 unk18;
+    f32 unk1C;
+    f32 unk20;
+};
+struct SC7F4C_2 { s32 unk0; };
+struct SC7F4C_1 { s32 unk0; SC7F4C_2 unk4; };
+struct SC7F4C { PAD(0, 0xC); SC7F4C_1 *unkC; };
+void func_000C7F4C(SC7F4C *self, SC7F4C_3 *arg1) {
+    arg1->unk0 = self->unkC->unk0;
+    SC7F4C_2 *value = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value;
+    arg1->unk4 = value->unk0;
+    SC7F4C_2 *value2 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value2;
+    arg1->unk8 = value2->unk0;
+    SC7F4C_2 *value3 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value3;
+    arg1->unkC = *(f32 *)&value3->unk0;
+    SC7F4C_2 *value4 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value4;
+    arg1->unk10 = *(f32 *)&value4->unk0;
+    SC7F4C_2 *value5 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value5;
+    arg1->unk14 = *(f32 *)&value5->unk0;
+    SC7F4C_2 *value6 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value6;
+    arg1->unk18 = *(f32 *)&value6->unk0;
+    SC7F4C_2 *value7 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value7;
+    arg1->unk1C = *(f32 *)&value7->unk0;
+    SC7F4C_2 *value8 = &self->unkC->unk4;
+    self->unkC = (SC7F4C_1 *)value8;
+    arg1->unk20 = *(f32 *)&value8->unk0;
+    self->unkC = (SC7F4C_1 *)((char *)self->unkC + 4);
+}
+
+}
