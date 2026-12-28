@@ -315,8 +315,59 @@ class Analysis:
                         r.target = t
                         continue
                 self.lo_unresolved.append(r.site)
+        # SNC keeps addresses in registers that a function in the same source
+        # file does not touch.  Follow what is left through such calls.
+        left, self.lo_unresolved = self.lo_unresolved, []
+        flows = {}
+        for site in left:
+            f, r = self.func_at(site), self.relocs[site]
+            if f is not None and f.start not in flows:
+                flows[f.start] = self._flow(f, True)
+            his = f and flows[f.start].get(site, {}).get(
+                self.words[site >> 2] >> 21 & 31)
+            vals = {(self.words[h >> 2] & 0xFFFF, self.relocs[h].tseg)
+                    for h in his} if his else set()
+            if len(vals) == 1 and next(iter(vals))[1] == r.tseg:
+                hv = next(iter(vals))[0]
+                r.target = self.prx.segbase[r.tseg] + (hv << 16) + \
+                    lo_value(self.words[site >> 2])
+            else:
+                self.lo_unresolved.append(site)
 
-    def _flow(self, f):
+    def _clobbered(self, start):
+        """Registers that a function and the functions it calls may change."""
+        if not hasattr(self, '_clob'):
+            self._clob = {}
+        if start in self._clob:
+            return self._clob[start]
+        out, seen, todo = set(), set(), [start]
+        while todo:
+            a = todo.pop()
+            if a in seen:
+                continue
+            seen.add(a)
+            f = self.func_at(a)
+            if f is None or f.start != a:
+                out = set(CLOBBERED)
+                break
+            for x in range(f.start, f.end, 4):
+                w, r = self.words[x >> 2], self.relocs.get(x)
+                rd = written_reg(w)
+                if rd:
+                    out.add(rd)
+                info = branch_info(w)
+                if info and (info[0] == 'c' or info[0] == 'j'):
+                    if r is None or r.type != R_26:
+                        out |= set(CLOBBERED)
+                    elif not f.start <= r.target < f.end:
+                        todo.append(r.target)
+            if out >= set(CLOBBERED):
+                break
+        out.add(RA)
+        self._clob[start] = out & set(CLOBBERED)
+        return self._clob[start]
+
+    def _flow(self, f, follow_calls=False):
         words, relocs = self.words, self.relocs
         want = {}
         states = {f.start: {}}
@@ -398,7 +449,11 @@ class Analysis:
                 if a + 4 < f.end:
                     step(a + 4, st)
                 if kind == 'c':
-                    for reg in CLOBBERED:
+                    r = relocs.get(a)
+                    lost = CLOBBERED
+                    if follow_calls and r is not None and r.type == R_26:
+                        lost = self._clobbered(r.target)
+                    for reg in lost:
                         st.pop(reg, None)
                     a += 8
                     if a in targets:
