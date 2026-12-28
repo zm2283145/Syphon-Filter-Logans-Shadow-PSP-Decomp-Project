@@ -70,6 +70,27 @@ class Target:
         return out
 
 
+def low_word(cf, off, name):
+    """The LO16 word that names the symbol of its HI16.
+
+    SNC loads a 64-bit value with %hi(x), %lo(x+4), %lo(x): the first LO16 is
+    not the one that the HI16 belongs to."""
+    w = cf.words[off >> 2]
+    later = [o for o, r in cf.rels.items() if o > off and r[1] == name]
+    if w >> 26 == 0x23 and later and cf.rels[min(later)][0] == R_LO16:
+        other = cf.words[min(later) >> 2]
+        if other >> 26 == 0x23 and (other ^ w) >> 21 & 31 == 0 and \
+                lo_value(w) - lo_value(other) == 4 and lo_value(w) & 7 == 4:
+            return other
+    return w
+
+
+def upper_words(cf):
+    """Offsets of the %lo(x+4) loads that low_word() steps over."""
+    return [off for off, (typ, name) in cf.rels.items() if typ == R_LO16 and
+            low_word(cf, off, name) != cf.words[off >> 2]]
+
+
 def object_targets(cf):
     """{offset: addend} with HI16 and LO16 halves joined."""
     out, high, waiting = {}, {}, {}
@@ -82,7 +103,7 @@ def object_targets(cf):
         elif typ == R_LO16:
             out[off] = high.get(name, 0) + lo_value(w)
             for o, h in waiting.pop(name, []):
-                out[o] = h + lo_value(w)
+                out[o] = h + lo_value(low_word(cf, off, name))
         elif typ == R_26:
             out[off] = (w & 0x3FFFFFF) << 2
         else:

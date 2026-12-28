@@ -245,6 +245,7 @@ class Analysis:
                 while a + 8 <= size and words[a >> 2] == 0x1000FFFF and \
                         words[(a >> 2) + 1] == 0 and a not in entries:
                     a += 8
+                a = self._dead_epilogue(a)
                 f.end = min(a, size)
                 self.funcs.append(f)
                 pos = f.end
@@ -258,6 +259,21 @@ class Analysis:
                 self.notes = []
         self.starts = [f.start for f in self.funcs]
         self._entry_list = None
+
+    def _dead_epilogue(self, a):
+        """End of the epilogue at a that an endless loop never reaches.
+
+        SNC still writes it.  Nothing refers to it, and it starts by loading
+        saved registers from a stack frame that was never made there."""
+        x = a
+        while x < self.text.size and x not in self.entries and \
+                self.words[x >> 2] & 0xFFE00000 == 0x8FA00000 and \
+                (self.words[x >> 2] >> 16 & 31 in range(16, 24) or
+                 self.words[x >> 2] >> 16 & 31 in (30, 31)):
+            x += 4                      # lw $sN, x($sp)
+        if x > a and self.words[x >> 2] == 0x03E00008:
+            return x + 8                # jr $ra; addiu $sp, $sp, x
+        return a
 
     def _entry_between(self, lo, hi):
         """True if a known entry lies in (lo, hi]."""

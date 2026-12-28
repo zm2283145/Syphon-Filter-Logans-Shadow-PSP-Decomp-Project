@@ -72,10 +72,11 @@ def c_functions(m, layout, objs):
     The bytes come from the compiler's object, never from the original file.
     Symbols are renamed to the labels that this module's assembly uses.
     """
+    from match import upper_words
     from snc import read_object, unit_object, units
     need = {a: n for n, a in layout['matched'].items()}
     labels = {int(a): n for a, n in layout['labels'].items()}
-    todo, where = [], {}
+    todo, where, upper = [], {}, set()
     for unit in units(m.name) if need else []:
         obj = unit_object(m.name, unit)
         text = ''
@@ -85,6 +86,7 @@ def c_functions(m, layout, objs):
                 continue
             label = need.pop(addr)
             where[addr] = 'c_' + os.path.basename(obj)
+            upper |= {addr + off for off in upper_words(f)}
             text += f'.section .c.{addr:08X},"ax",@progbits\n' \
                     f'.type {label}, @function\n.globl {label}\n{label}:\n'
             for i, w in enumerate(f.words):
@@ -112,6 +114,7 @@ def c_functions(m, layout, objs):
     if layout['matched']:
         print(f'{len(layout["matched"])} functions come from C')
     layout['c_objects'] = where
+    layout['upper_words'] = upper
     return todo
 
 
@@ -255,7 +258,8 @@ def pack(layout, elf):
             tseg = out_seg[sym.name] if sym.name in out_seg else index[sym.shndx]
             site = r.offset + vbase
             # Section symbols come from local labels; only `j` uses them.
-            key = r.sym
+            # %lo(x+4) of a 64-bit load does not belong to the %hi(x).
+            key = r.sym, site in layout['upper_words']
             items.append((site, r.type, key))
             info[site] = struct.pack('<II', r.offset,
                                      r.type | oseg << 8 | tseg << 16)
