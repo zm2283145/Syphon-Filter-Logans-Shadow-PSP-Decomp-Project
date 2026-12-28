@@ -30,6 +30,7 @@ s32 func_0044C23C(void);
 s32 func_0044C278(s32 voice);
 
 /* Switch voices to their second slope when they are quiet enough. */
+/* Not matched yet. */
 void func_00457A98(void)
 {
     s32 ended;
@@ -55,6 +56,7 @@ void func_00457A98(void)
     }
 }
 
+/* Not matched yet. */
 void func_00457B9C(s32 voice, s32 adsr1, s32 adsr2)
 {
     VoiceEnvelope *envelope;

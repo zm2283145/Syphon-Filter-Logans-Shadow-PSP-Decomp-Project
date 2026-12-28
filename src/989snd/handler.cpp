@@ -302,6 +302,7 @@ void func_0044CB60(SoundHandler *handler, s32 children)
 }
 
 /* Stop a sound. A sound that was already stopping is stopped at once. */
+/* Not matched yet. */
 void func_0044CDCC(SoundHandler *handler, s32 children, s32 now, s32 flag)
 {
     SoundHandler *child;
@@ -411,6 +412,7 @@ void func_0044D1C4(s32 groups)
     snd_UnlockMasterTick();
 }
 
+/* Not matched yet. */
 void func_0044D24C(s32 groups)
 {
     SoundHandler *handler = D_00625880;
@@ -436,6 +438,7 @@ void func_0044D2D8(s32 groups)
 }
 
 /* Stop every sound and wait until the active list is empty. */
+/* Not matched yet. */
 void func_0044D360(void)
 {
     SoundHandler *handler = D_00625880;
@@ -457,6 +460,7 @@ void func_0044D360(void)
 }
 
 /* Stop every instance of a sound. */
+/* Not matched yet. */
 void func_0044D458(Sound *sound, s32 now, s32 flag)
 {
     SoundHandler *handler;
@@ -468,6 +472,7 @@ void func_0044D458(Sound *sound, s32 now, s32 flag)
 }
 
 /* Stop the child of `handler` that plays `sound`. */
+/* Not matched yet. */
 s32 func_0044D4D0(SoundHandler *handler, Sound *sound)
 {
     SoundHandler *child;

@@ -5038,7 +5038,6 @@ void func_0043780C(void) {}
 void func_00437814(void) {}
 s32 func_00439BF4(void) { return 0; }
 s32 func_00447FB8(void) { return 0; }
-s32 func_0045BB38(void) { return 0; }
 void func_0045BC08(void) {}
 void func_0045BC10(void) {}
 void func_0045BD00(void) {}

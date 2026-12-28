@@ -37,6 +37,7 @@ s32 func_00454F30(void)
     return 0;
 }
 
+/* Not matched yet. */
 s32 func_00454F58(s32 flags, s32 priority, s32 channel, s32 lfo_ticks)
 {
     s32 value;

@@ -212,6 +212,7 @@ void func_00457780(u32 handle)
 }
 
 /* Stop every sound of a bank. An old bank has records of 0x1C bytes. */
+/* Not matched yet. */
 void func_004577CC(Bank *bank, s32 now)
 {
     s32 i;
@@ -229,6 +230,7 @@ void func_004577CC(Bank *bank, s32 now)
     }
 }
 
+/* Not matched yet. */
 s32 func_004578BC(s32 type, s32 delay, s32 feedback)
 {
     if (D_00626A68 == type) {

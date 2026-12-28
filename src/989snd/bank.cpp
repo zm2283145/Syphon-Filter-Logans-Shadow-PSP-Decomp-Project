@@ -121,6 +121,7 @@ void func_00455B64(AllocateFunction allocate, FreeFunction release)
 }
 
 /* Turn the offsets in a bank into pointers and put it at the end of its list. */
+/* Not matched yet. */
 void func_00455BA4(Bank *bank)
 {
     OldBank *old;
@@ -223,6 +224,7 @@ void func_00455F14(DataBlock *block)
 }
 
 /* Prepare a block of music. */
+/* Not matched yet. */
 s32 func_00455F54(DataBlock *block)
 {
     DataBlock *inner;
@@ -278,6 +280,7 @@ DataBlock *func_004560F0(BankFile *file)
 }
 
 /* Prepare a bank that is in memory. */
+/* Not matched yet. */
 Bank *func_00456150(BankFile *file)
 {
     char *base = (char *)file;
@@ -332,6 +335,7 @@ s32 func_004562A8(Bank *bank)
 }
 
 /* Take a bank off its list and stop its sounds. */
+/* Not matched yet. */
 void func_004562F0(Bank *bank)
 {
     Bank *walk = D_006262A8;
@@ -384,6 +388,7 @@ s32 func_0045642C(OldBank *bank)
 }
 
 /* Stop the sounds that use a data block. */
+/* Not matched yet. */
 void func_00456474(DataBlock *block)
 {
     OldBank *bank;
@@ -436,6 +441,7 @@ void func_00456658(DataBlock *block)
     func_0045655C(block);
 }
 
+/* Not matched yet. */
 void func_00456674(OldBank *bank)
 {
     OldBank *walk = D_006262A4;
@@ -534,6 +540,7 @@ DataBlock *func_0045695C(s32 id)
 }
 
 /* Connect the sounds of old banks to their music. */
+/* Not matched yet. */
 void func_00456988(void)
 {
     OldBank *old;
@@ -615,6 +622,7 @@ s32 func_00456BD8(const char *name)
 }
 
 /* Find a sound by name, in one bank or in all. Returns its number or -1. */
+/* Not matched yet. */
 s32 func_00456C54(Bank *bank, const char *name, Bank **found)
 {
     BankNames *names;

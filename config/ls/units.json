@@ -190,5 +190,13 @@
   {
     "source": "src/989snd/envelope.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/stream.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/file_io.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

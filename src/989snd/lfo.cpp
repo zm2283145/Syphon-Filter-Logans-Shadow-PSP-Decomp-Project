@@ -46,6 +46,7 @@ s32 func_004552D0(Lfo *lfo, s32 phase)
     return value;
 }
 
+/* Not matched yet. */
 s32 func_004552EC(Lfo *lfo, s32 phase)
 {
     s32 value;
@@ -144,6 +145,7 @@ s32 func_00455648(Lfo *lfo)
 }
 
 /* One step of an LFO. Returns 1 if volume or pan changed, 2 if the pitch did. */
+/* Not matched yet. */
 s32 func_004556D4(Lfo *lfo)
 {
     SoundHandler *owner = lfo->owner;
@@ -219,6 +221,7 @@ void func_004558E8(Lfo *lfo)
 }
 
 /* Take an LFO off the active list. */
+/* Not matched yet. */
 void func_004559BC(Lfo *lfo)
 {
     Lfo *walk;

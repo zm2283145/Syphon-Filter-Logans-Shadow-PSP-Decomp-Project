@@ -37,6 +37,9 @@ extern const char D_005F363C[];     /* "    Sound Tick Thread Priority: %d\n" */
 extern const char D_005F3660[];     /* "SCREAM Error: cause %d -> %u, %u, %u, %u\n" */
 
 void func_00457988(s32 left, s32 right);
+void func_004570FC(u32 handle);
+
+#define ABS(x) ((x) < 0 ? -(x) : (x))
 
 Plugin *func_004517E4(s32 id)
 {
@@ -125,6 +128,101 @@ s32 func_00451A04(TimedRecord *record, SoundHandler *handler)
     return 0;
 }
 
+/* Glide the pan of a sound to the angle `target`. Direction 1 or -1 chooses the way round, 0 takes the
+   shorter one. `time` is in ticks; in mode 4 it is the time for half a turn, and in mode 3 the
+   time of a glide that is running is kept in proportion. */
+void func_00451B8C(u32 handle, s32 target, s32 direction, s32 time, s32 mode)
+{
+    SoundHandler *handler;
+    TimedRecord *record;
+    s32 distance;
+    s32 old;
+    s32 shortest = 0;
+    s32 is_new = 0;
+
+    snd_LockMasterTick(0x9A);
+    handler = func_0044C7D8(handle);
+    if (handler == NULL) {
+        snd_UnlockMasterTick();
+        return;
+    }
+    distance = target - func_004574AC(handle);
+    if (direction == 0) {
+        shortest = 1;
+        direction = 1;
+    }
+    if (direction > 0 && distance < 0)
+        distance += 360;
+    if (direction < 0 && distance > 0)
+        distance -= 360;
+    if (shortest) {
+        if (ABS(distance) > 180) {
+            direction = -direction;
+            distance -= 360;
+        }
+    }
+    if (mode == 4)
+        time = time * ABS(distance) / 180;
+    if (time == 0) {
+        func_0044D830(handler, 4);
+        if (distance != 0)
+            func_004571B0(handle, 0x7FFFFFFF, target);
+        snd_UnlockMasterTick();
+        return;
+    }
+    if (distance == 0) {
+        func_0044D830(handler, 4);
+        snd_UnlockMasterTick();
+        return;
+    }
+    record = func_0044D770(handler, 4);
+    if (record != NULL) {
+        record->flags |= 0x80000000;
+        if (mode == 3) {
+            old = target - record->target;
+            if (direction > 0 && old < 0)
+                old += 360;
+            if (direction < 0 && old > 0)
+                old -= 360;
+            if (old == 0) {
+                func_0044D830(handler, 4);
+                func_004571B0(handle, 0x7FFFFFFF, target);
+                snd_UnlockMasterTick();
+                return;
+            }
+            time = ABS((s32)((u32)time * distance) / old);
+            if (time < 1)
+                time = 1;
+        }
+    } else {
+        record = func_0044D860();
+        if (record == NULL) {
+            func_004571B0(handle, 0x7FFFFFFF, target);
+            snd_UnlockMasterTick();
+            return;
+        }
+        record->flags |= 4;
+        record->callback = func_00451A04;
+        is_new = 1;
+    }
+    if (ABS(distance) < time) {
+        record->reload = ABS(time / distance);
+        record->mode = 1;
+        record->ticks = record->reload;
+        record->step = distance < 0 ? -1 : 1;
+    } else {
+        record->step = (distance << 5) / time;
+        record->mode = 0;
+        record->ticks = 0;
+    }
+    record->target = target;
+    if (is_new)
+        func_0044D8A4(handler, record);
+    else
+        record->flags &= 0x7FFFFFFF;
+    snd_UnlockMasterTick();
+}
+
 void func_00451F14(void)
 {
     D_006BB778[0].step = 0;
@@ -157,6 +255,7 @@ void func_00451F28(void)
 }
 
 /* One step of a volume glide. A target of -4 means fade out and stop. */
+/* Not matched yet. */
 s32 func_0045201C(TimedRecord *record, SoundHandler *handler)
 {
     s32 stop = 0;
@@ -189,6 +288,102 @@ s32 func_0045201C(TimedRecord *record, SoundHandler *handler)
     if (stop)
         record->target = -4;
     return 0;
+}
+
+/* snd_AutoVol: glide the volume of a sound to `target`; -4 fades out and stops it. The modes are
+   those of a pan glide. */
+void func_00452168(u32 handle, s32 target, s32 time, s32 mode)
+{
+    SoundHandler *handler;
+    TimedRecord *record;
+    s32 type;
+    s32 current;
+    s32 distance;
+    s32 old;
+    s32 most;
+    s32 stop = 0;
+    s32 is_new = 0;
+
+    snd_LockMasterTick(0xCA);
+    handler = func_0044C7D8(handle);
+    if (handler == NULL) {
+        snd_UnlockMasterTick();
+        return;
+    }
+    type = HANDLE_TYPE(handle);
+    if (target == -4) {
+        target = 0;
+        stop = 1;
+    } else if (type != TYPE_BLOCK_SOUND) {
+        target = target * handler->original_volume >> 10;
+        target = target >= 128 ? 127 : target;
+    }
+    if (type == TYPE_BLOCK_SOUND) {
+        current = handler->applied_volume;
+        most = 0x400;
+    } else {
+        current = handler->volume;
+        most = 127;
+    }
+    distance = target - current;
+    if (mode == 4)
+        time = time * ABS(distance) / most;
+    if (time == 0) {
+        func_0044D830(handler, 2);
+        if (stop == 1)
+            func_004570FC(handle);
+        else
+            func_004571B0(handle, -target, -2);
+        snd_UnlockMasterTick();
+        return;
+    }
+    if (distance == 0) {
+        func_0044D830(handler, 2);
+        snd_UnlockMasterTick();
+        return;
+    }
+    record = func_0044D770(handler, 2);
+    if (record != NULL) {
+        record->flags |= 0x80000000;
+        if (mode == 3) {
+            old = target - record->target;
+            if (old == 0) {
+                func_0044D830(handler, 2);
+                func_004571B0(handle, -target, -2);
+                snd_UnlockMasterTick();
+                return;
+            }
+            time = ABS((s32)((u32)time * distance) / old);
+            if (time < 1)
+                time = 1;
+        }
+    } else {
+        record = func_0044D860();
+        if (record == NULL) {
+            func_004571B0(handle, -target, -2);
+            snd_UnlockMasterTick();
+            return;
+        }
+        record->flags |= 2;
+        record->callback = func_0045201C;
+        is_new = 1;
+    }
+    if (ABS(distance) < time) {
+        record->reload = ABS(time / distance);
+        record->mode = 1;
+        record->ticks = record->reload;
+        record->step = target < current ? -1 : 1;
+    } else {
+        record->step = (distance << 5) / time;
+        record->mode = 0;
+        record->ticks = 0;
+    }
+    record->target = stop == 1 ? -4 : target;
+    if (is_new)
+        func_0044D8A4(handler, record);
+    else
+        record->flags &= 0x7FFFFFFF;
+    snd_UnlockMasterTick();
 }
 
 }

@@ -40,6 +40,7 @@ void func_00457734(u32 handle);
 void func_00457780(u32 handle);
 
 extern "C" {
+/* Not matched yet. */
 static void func_004512C0(void)
 {
     if (D_006BB770 == 0) {
@@ -59,6 +60,7 @@ s32 func_00451368(void)
     return sceKernelUnlockMutex(D_006BB774, 1);
 }
 
+/* Not matched yet. */
 bool func_004513D8(void)
 {
     func_004512C0();

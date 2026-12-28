@@ -131,7 +131,161 @@ void func_0044F73C(s32 which, Ducker *settings)
     }
 }
 
+#define ABS(x) ((x) < 0 ? -(x) : (x))
+
+/* The left and right levels of a voice: four volumes from 0 to 127 and three pan angles.
+   Bit n of `squares` squares volume n. Levels that are negative in `out` stay inverted;
+   behind the listener one side is inverted. */
+/* Not matched yet. */
+void func_0044F828(s32 extra_volume, s32 volume, s32 pan, s32 tone_volume, s32 tone_pan, s32 master, s32 master_pan,
+                   s16 *out, s32 squares)
+{
+    s32 level;
+    s32 left;
+    s32 right;
+
+    if (D_00625E48 != 0)
+        squares = -1;
+    if (squares & 1)
+        extra_volume = extra_volume * extra_volume / 127;
+    if (squares & 2)
+        volume = volume * volume / 127;
+    if (squares & 4)
+        tone_volume = tone_volume * tone_volume / 127;
+    if (squares & 8)
+        master = master * master / 127;
+    level = volume * 0x102;
+    level = level * master / 127;
+    level = level * tone_volume / 127;
+    level = level * extra_volume / 127;
+    if (level == 0) {
+        out[0] = 0;
+        out[1] = 0;
+        return;
+    }
+    if (level >= 0x7FFF)
+        level = 0x7FFE;
+    if (D_00625CF4 == 1) {
+        out[0] = level;
+        out[1] = level;
+        return;
+    }
+    pan += master_pan + tone_pan;
+    while (pan >= 360)
+        pan -= 360;
+    while (pan < 0)
+        pan += 360;
+    if (pan < 270)
+        pan += 90;
+    else
+        pan -= 270;
+    if (pan < 180) {
+        left = level * D_006264B8[pan].left / 16383;
+        right = level * D_006264B8[pan].right / 16383;
+        if (out[0] < 0 && out[1] < 0) {
+            left = -left;
+            right = -right;
+        }
+        if ((out[0] < 0 && out[1] >= 0) || (out[0] >= 0 && out[1] < 0)) {
+            if (ABS(out[0]) > ABS(out[1])) {
+                left *= out[0] / ABS(out[0]);
+                right *= out[0] / ABS(out[0]);
+            } else {
+                left *= out[1] / ABS(out[1]);
+                right *= out[1] / ABS(out[1]);
+            }
+        }
+    } else {
+        pan -= 180;
+        right = level * D_006264B8[pan].left / 16383;
+        left = level * D_006264B8[pan].right / 16383;
+        if (D_00625CF4 == 0) {
+            if (out[0] >= 0 && out[1] >= 0) {
+                if (right < left)
+                    right = -right;
+                else
+                    left = -left;
+            } else if (out[0] < 0 && out[1] < 0) {
+                if (left < right)
+                    right = -right;
+                else
+                    left = -left;
+            } else if (out[0] < 0) {
+                left = -left;
+            } else {
+                right = -right;
+            }
+        }
+    }
+    out[0] = left;
+    out[1] = right;
+}
+
+/* The left and right levels of a volume from 0 to 127 and a pan angle. */
+/* Not matched yet. */
+void func_0044FC2C(s32 volume, s32 pan, s16 *out)
+{
+    s32 level = volume * 0x102;
+    s32 left;
+    s32 right;
+
+    if (D_00625CF4 == 1) {
+        out[0] = level;
+        out[1] = level;
+        return;
+    }
+    while (pan >= 360)
+        pan -= 360;
+    while (pan < 0)
+        pan += 360;
+    if (pan < 270)
+        pan += 90;
+    else
+        pan -= 270;
+    if (pan < 180) {
+        left = level * D_0062678C[pan].left / 16383;
+        right = level * D_0062678C[pan].right / 16383;
+        if (out[0] < 0 && out[1] < 0) {
+            left = -left;
+            right = -right;
+        }
+        if ((out[0] < 0 && out[1] >= 0) || (out[0] >= 0 && out[1] < 0)) {
+            if (ABS(out[0]) > ABS(out[1])) {
+                left *= out[0] / ABS(out[0]);
+                right *= out[0] / ABS(out[0]);
+            } else {
+                left *= out[1] / ABS(out[1]);
+                right *= out[1] / ABS(out[1]);
+            }
+        }
+    } else {
+        pan -= 180;
+        right = level * D_0062678C[pan].left / 16383;
+        left = level * D_0062678C[pan].right / 16383;
+        if (D_00625CF4 == 0) {
+            if (out[0] >= 0 && out[1] >= 0) {
+                if (right < left)
+                    right = -right;
+                else
+                    left = -left;
+            } else if (out[0] < 0 && out[1] < 0) {
+                if (left < right)
+                    right = -right;
+                else
+                    left = -left;
+            } else if (out[0] < 0) {
+                left = -left;
+            } else {
+                right = -right;
+            }
+        }
+    }
+    out[0] = left;
+    out[1] = right;
+}
+
 /* Move the duckers and update the groups that changed. */
+/* Not matched yet. */
 void func_0044FF0C(void)
 {
     s32 level[GROUPS];

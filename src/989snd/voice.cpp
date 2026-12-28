@@ -126,6 +126,7 @@ void func_0044E29C(void)
 
 /* Find a voice for a group. If all are in use, take the one with the lowest priority,
    and among equals the oldest. */
+/* Not matched yet. */
 s32 func_0044E310(s32 group, s32 priority, s32 is_protected)
 {
     s32 first;
@@ -175,6 +176,7 @@ s32 func_0044E310(s32 group, s32 priority, s32 is_protected)
 }
 
 /* Reserve a voice for the caller. */
+/* Not matched yet. */
 s32 func_0044E588(s32 group, s32 priority)
 {
     s32 voice;
@@ -193,6 +195,7 @@ s32 func_0044E5F4(s32 group, s32 priority, s32 is_protected)
 }
 
 /* Work out note and fine tune from a note and a pitch bend. */
+/* Not matched yet. */
 void func_0044E610(Tone *tone, s32 bend, s32 pitch_mod, s32 note, s32 fine, s32 *out_note, s32 *out_fine)
 {
     s32 pitch = (note << 7) + fine + pitch_mod;
@@ -206,6 +209,7 @@ void func_0044E610(Tone *tone, s32 bend, s32 pitch_mod, s32 note, s32 fine, s32 
 }
 
 /* The pitch of a note, 0x1000 = as recorded. */
+/* Not matched yet. */
 s32 func_0044E6A8(s32 center_note, s32 center_fine, s32 note, s32 fine)
 {
     s32 octave;
@@ -252,6 +256,7 @@ s32 func_0044E7A4(s8 center_note, s8 center_fine, u16 note, s16 fine)
 }
 
 /* Put a voice at the end of the list of playing voices. */
+/* Not matched yet. */
 void func_0044E850(s32 number)
 {
     Voice *voice = &D_006BA950[number];
@@ -278,6 +283,7 @@ void func_0044E850(s32 number)
 }
 
 /* Start a voice. */
+/* Not matched yet. */
 void func_0044E928(s32 number, s32 noise)
 {
     Voice *voice;
@@ -310,6 +316,7 @@ void func_0044E928(s32 number, s32 noise)
 }
 
 /* Key on the pending voices. */
+/* Not matched yet. */
 void func_0044EAD8(void)
 {
     s32 i;
@@ -330,6 +337,7 @@ void func_0044EAD8(void)
 }
 
 /* Key off the pending voices. */
+/* Not matched yet. */
 void func_0044EB80(void)
 {
     s32 i;
@@ -348,6 +356,7 @@ void func_0044EB80(void)
 }
 
 /* A released voice has fallen silent. */
+/* Not matched yet. */
 void func_0044EC20(s32 number)
 {
     Voice *voice = &D_006BA950[number];
@@ -368,6 +377,7 @@ s32 func_0044ECC0(s32 number)
 }
 
 /* Key off one voice. */
+/* Not matched yet. */
 void func_0044ECE8(s32 number)
 {
     Voice *voice;
@@ -421,6 +431,7 @@ void func_0044EEB0(void)
     func_0044E29C();
 }
 
+/* Not matched yet. */
 void func_0044EF34(u32 *voices, s32 tell)
 {
     s32 i;
@@ -443,6 +454,7 @@ void func_0044EF34(u32 *voices, s32 tell)
 }
 
 /* Stop the voices that play something from a bank. */
+/* Not matched yet. */
 void func_0044F06C(Bank *bank, s32 tell)
 {
     s32 i;
@@ -477,6 +489,7 @@ void func_0044F1CC(u32 *voices)
     func_0044E29C();
 }
 
+/* Not matched yet. */
 void func_0044F244(SoundHandler *handler)
 {
     u32 voices[2];
@@ -506,6 +519,7 @@ void func_0044F2CC(u32 *voices)
     func_0044E29C();
 }
 
+/* Not matched yet. */
 void func_0044F344(SoundHandler *handler)
 {
     u32 voices[2];

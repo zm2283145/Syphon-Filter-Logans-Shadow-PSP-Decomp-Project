@@ -56,6 +56,7 @@ void snd_LockMasterTick(s32 id)
     D_006258C4++;
 }
 
+/* Not matched yet. */
 void snd_UnlockMasterTick(void)
 {
     if (D_0062594C != D_00625968) {
@@ -77,6 +78,7 @@ void snd_UnlockMasterTick(void)
 }
 
 /* Used by the tick itself. */
+/* Not matched yet. */
 s32 func_0044DC94(void)
 {
     if (D_0062594C != -1 || func_004512B8() == 0x800201AD)
@@ -90,6 +92,7 @@ s32 func_0044DC94(void)
 }
 
 /* The master tick. When somebody holds a lock, the tick is only counted and done later. */
+/* Not matched yet. */
 s32 func_0044DD2C(void)
 {
     Voice *voice;

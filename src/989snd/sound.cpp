@@ -32,6 +32,7 @@ s32 func_004518A4(s32 plugin, s32 function, u32 handle, char *data, SoundHandler
 void func_00457A24(s32 type, s32 depth, s32 delay, s32 feedback);
 
 /* Check the limit on copies of a sound. When one must go, it is returned in `replace`. */
+/* Not matched yet. */
 s32 func_004524D0(Sound *sound, s32 volume, s32 count_branches, SoundHandler **replace)
 {
     s32 copies;
@@ -67,6 +68,7 @@ s32 func_004524D0(Sound *sound, s32 volume, s32 count_branches, SoundHandler **r
 }
 
 /* A free handler for a sound, or NULL. */
+/* Not matched yet. */
 SoundHandler *func_004525FC(Sound *sound, s32 volume, s32 count_branches)
 {
     SoundHandler *replace;
@@ -121,6 +123,7 @@ s32 func_00452688(SoundHandler *handler)
 }
 
 /* Start sound number `index` of a bank. Returns its handle, or 0. */
+/* Not matched yet. */
 u32 func_004527FC(Bank *bank, s32 index, s16 volume, s16 pan, PlayParams *params)
 {
     Sound *sound;
@@ -505,6 +508,7 @@ s32 func_00453254(Bank *bank, Sound *sound)
 }
 
 /* 25: RAND_PLAY. Play one of several groups of grains, but not the last one again. */
+/* Not matched yet. */
 s32 func_0045329C(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     s32 group;
@@ -536,6 +540,7 @@ s32 func_00453384(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* The pitch of a sound changed: update its voices. */
+/* Not matched yet. */
 void func_004533C4(SoundHandler *handler)
 {
     s32 bend;
@@ -726,6 +731,7 @@ s32 func_004539A0(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* 36: GOTO_MARKER */
+/* Not matched yet. */
 s32 func_004539A8(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     s32 i;
@@ -813,6 +819,7 @@ s32 func_00453C24(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* 40: ADD_REGISTER */
+/* Not matched yet. */
 s32 func_00453CD4(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     s8 *args = grain->args;
@@ -1007,6 +1014,7 @@ s32 func_0045413C(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* 10: set the reverb. -1 keeps a value. */
+/* Not matched yet. */
 s32 func_004541AC(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     s32 *data = (s32 *)(handler->bank->grain_data + GRAIN_DATA_OFFSET(grain));
@@ -1051,6 +1059,7 @@ void func_0045428C(u32 handle, s16 pitch_mod)
 }
 
 /* A voice of a sound has ended: release the sound if that was the last thing it did. */
+/* Not matched yet. */
 void func_00454300(s32 voice, SoundHandler *handler, s32 reason)
 {
     s32 word = voice >> 5;
@@ -1119,6 +1128,7 @@ s8 func_00454484(s32 volume, Tone *tone)
 }
 
 /* Set the volume and pan of a sound and its children. */
+/* Not matched yet. */
 void func_00454544(u32 handle, s32 volume, s32 pan, s32 only_this)
 {
     SoundHandler *handler = func_0044C7D8(handle);
@@ -1180,6 +1190,7 @@ void func_00454544(u32 handle, s32 volume, s32 pan, s32 only_this)
 }
 
 /* 1: TONE. Play a sample. */
+/* Not matched yet. */
 s32 func_004547DC(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     Tone *tone;
@@ -1262,6 +1273,7 @@ s32 func_004547DC(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* 5: STARTCHILDSOUND */
+/* Not matched yet. */
 s32 func_00454C30(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     ChildSound *child;
