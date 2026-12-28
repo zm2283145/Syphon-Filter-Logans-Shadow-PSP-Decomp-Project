@@ -75,13 +75,14 @@ def c_functions(m, layout, objs):
     from snc import read_object, unit_object, units
     need = {a: n for n, a in layout['matched'].items()}
     labels = {int(a): n for a, n in layout['labels'].items()}
+    source = m.matched()        # an address can have two sources, one of them wrong here
     todo, where = [], {}
     for unit in units(m.name) if need else []:
         obj = unit_object(m.name, unit)
         text = ''
         for name, f in read_object(obj).items():
             addr = m.c_address(name)
-            if addr not in need:
+            if addr not in need or source.get(addr) != name:
                 continue
             label = need.pop(addr)
             where[addr] = 'c_' + os.path.basename(obj)

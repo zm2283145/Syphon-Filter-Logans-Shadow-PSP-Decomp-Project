@@ -1446,5 +1446,649 @@
   {
     "source": "src/unsorted/ls_560000.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/AdHocGameManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/Beacon.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/BombSite.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/CarryObject.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/CsvTemplate.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/FeedbackHandler_Multiplayer.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GamePlayMode_Factory.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GamePlayMode_Multiplayer.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GamePlayMode_Sabotage.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GobjMan.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModEnviro.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModIGGameType.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModIGInteractList.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModIGMissionReview.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModIGOverviewMap.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModIGSlot.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModMapBuilder.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModSlot.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModTeam.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiMisModTheme.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiOnlineFavorites.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiOnlineMapProfile.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiOnlineMissionList.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/GuiOnlineVoting.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/HeadSetPSP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/ScoringTemplate.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/character.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/collision.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/fluidObj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/gameobj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/gobj.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/gui.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/CosmosLib/guiMLTextWidget.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/BonusSystemPvP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/BufferIO.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/Checkpoint.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/DU_Container.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/Darts.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/DisplayLvlMap.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/Elevator.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GameGOBJ.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GamePlayManager.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GamePlayManagerMultiPlayer.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GamePlayManagerPvP.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiAdHocGameList.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiDudeDisplay.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiEquipmentModify.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiGameScreen.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiKeypad.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiLobbyState.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiOnlineBase.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiOnlineGameBase.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiOnlineHostGame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiOnlineJoinGame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiOnlineSlot.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiPattern.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiReadyScreen.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiReadyScreenCharacter.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiScoresEquip.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiStagingArea.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiSubTitleDisplay.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/GuiTable.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WeatherFXGame.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnDTU.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnGun.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnMedKit.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnMineBB.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnMineClay.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnMineTrip.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnRTL.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnRadarSensor.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnSoundDecoy.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/WpnZipline.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/backpack.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/blastMgr.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/bullet.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/callouts.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/escalator.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/game.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/gameFrontEnd.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/gameGobjController.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/gameSound.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/grenade.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/heavyObject.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/hotbox.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/hud.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/hudTargets.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/human.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/weaponSelect.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/wpnFlameThrower.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/wpnSpeargun.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/SFGame/wpnUberRifle.cc",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_000000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_000000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_010000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_020000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_020000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_030000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_030000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_040000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_040000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_050000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_060000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_060000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_070000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_080000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0A0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0A0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0B0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0B0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0B0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0C0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0C0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0C0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0C0000_4.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0C0000_5.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0D0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0E0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_0F0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_100000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_110000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_130000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_250000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_260000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_260000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_260000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_270000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_290000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_290000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_290000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2A0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2A0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2B0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2B0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2B0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2C0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2C0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2D0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2D0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2D0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2E0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2E0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_2F0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_300000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_300000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_310000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_310000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_320000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_320000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_330000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_330000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_340000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_340000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5A0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5A0000_2.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5A0000_3.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5A0000_4.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5B0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5C0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5D0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
+  },
+  {
+    "source": "src/ls_pvp/unsorted/ls_5F0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1 -Xvfpumatrix=4 -Xvfpuscalar=8"
   }
 ]
