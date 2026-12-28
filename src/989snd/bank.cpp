@@ -34,6 +34,11 @@ typedef struct {
     DataBlock *data;                /* 0x18 */
 } OldSound;
 
+typedef struct {
+    s32 unk00;                      /* 0x00 */
+    char *tones;                    /* 0x04 */
+} OldProgram;
+
 /* A bank without grains */
 typedef struct OldBank {
     u32 magic;                      /* 0x00 */
@@ -45,7 +50,7 @@ typedef struct OldBank {
     s16 program_count;              /* 0x16 */
     s16 tone_count;                 /* 0x18 */
     OldSound *sounds;               /* 0x1C */
-    struct { s32 unk00; char *tones; } *programs;   /* 0x20 */
+    OldProgram *programs;           /* 0x20 */
     Tone *tones;                    /* 0x24 */
     char *samples;                  /* 0x28 */
     PAD(0x2C, 0x30);
@@ -88,7 +93,7 @@ s32 func_0043C210(const char *text);                        /* strlen */
 s32 func_0043C3D8(const char *a, const char *b, s32 count); /* strncmp */
 
 void *func_0044DA08(s32 id);
-void func_00455BA4(Bank *bank);
+s32 func_00455BA4(Bank *bank);
 s32 func_00455F54(DataBlock *block);
 void *func_00456A98(s32 size, s32 use);
 void func_00456ABC(void *memory);
@@ -122,24 +127,25 @@ void func_00455B64(AllocateFunction allocate, FreeFunction release)
 
 /* Turn the offsets in a bank into pointers and put it at the end of its list. */
 /* Not matched yet. */
-void func_00455BA4(Bank *bank)
+s32 func_00455BA4(Bank *bank)
 {
     OldBank *old;
     OldBank *old_walk;
     Bank *walk;
     s32 state;
     s32 i;
+    s32 j;
 
     if (bank->magic == OLD_BANK_MAGIC) {
         old = (OldBank *)bank;
-        *(char **)&old->sounds += (s32)old;
-        *(char **)&old->programs += (s32)old;
-        *(char **)&old->tones += (s32)old;
+        old->sounds = (OldSound *)((s32)old->sounds + (s32)old);
+        old->programs = (OldProgram *)((s32)old->programs + (s32)old);
+        old->tones = (Tone *)((s32)old->tones + (s32)old);
         old->flags |= BANK_LOADED;
         for (i = 0; i < old->tone_count; i++)
-            *(char **)((char *)old->tones + i * sizeof(Tone) + 0x10) += (s32)old->samples;
+            old->tones[i].sample += (s32)old->samples;
         for (i = 0; i < old->program_count; i++)
-            old->programs[i].tones += (s32)old;
+            old->programs[i].tones = (char *)old + (s32)old->programs[i].tones;
         func_00455128(&state);
         old->next = NULL;
         if (D_006262A4 == NULL) {
@@ -152,21 +158,21 @@ void func_00455BA4(Bank *bank)
         }
         func_00455150(state);
     } else {
-        *(char **)&bank->sounds += (s32)bank;
-        *(char **)&bank->grains += (s32)bank;
+        bank->sounds = (Sound *)((s32)bank->sounds + (s32)bank);
+        bank->grains = (Grain *)((s32)bank->grains + (s32)bank);
         bank->flags |= BANK_LOADED;
         bank->grain_data += (s32)bank;
         for (i = 0; i < bank->grain_count; i++) {
             if (bank->grains[i].type == 1)
                 ((Tone *)(bank->grain_data + GRAIN_DATA_OFFSET(&bank->grains[i])))->sample += (s32)bank->samples;
         }
-        for (i = 0; i < bank->sound_count; i++) {
-            bank->sounds[i].grains = (Grain *)((char *)bank->grains + (s32)bank->sounds[i].grains);
-            bank->sounds[i].flags &= ~SOUND_FLAG_PLAYED;
+        for (j = 0; j < bank->sound_count; j++) {
+            bank->sounds[j].grains = (Grain *)((char *)bank->grains + (s32)bank->sounds[j].grains);
+            bank->sounds[j].flags &= ~SOUND_FLAG_PLAYED;
         }
         if (bank->flags & BANK_HAS_NAMES) {
             bank->names = (BankNames *)((char *)bank->names + (s32)bank);
-            *(char **)&bank->names->sounds += (s32)bank->names;
+            bank->names->sounds = (SoundName *)((s32)bank->names->sounds + (s32)bank->names);
             bank->names->unk0C += (s32)bank->names;
             bank->names->unk10 += (s32)bank->names;
             bank->names->unk14 += (s32)bank->names;
@@ -185,6 +191,7 @@ void func_00455BA4(Bank *bank)
         }
         func_00455150(state);
     }
+    return 0;
 }
 
 Bank *func_00455E98(s32 id)
@@ -280,24 +287,25 @@ DataBlock *func_004560F0(BankFile *file)
 }
 
 /* Prepare a bank that is in memory. */
-/* Not matched yet. */
-Bank *func_00456150(BankFile *file)
+Bank *func_00456150(BankFile *memory)
 {
-    char *base = (char *)file;
-    Bank *bank;
+    BankFile *file = memory;
+    OldBank *bank;
+    Bank *grains;
 
     if (file->type == 1 || file->type == 3) {
-        bank = (Bank *)(base + file->bank_offset);
+        bank = (OldBank *)((char *)memory + file->bank_offset);
+        grains = (Bank *)bank;
         if (!(bank->flags & BANK_LOADED)) {
             bank->flags |= BANK_KEEP_MEMORY;
             if (bank->magic == OLD_BANK_MAGIC)
-                ((OldBank *)bank)->samples = base + file->samples_offset;
+                bank->samples = (char *)memory + file->samples_offset;
             else
-                bank->samples = base + file->samples_offset;
-            func_00455BA4(bank);
+                grains->samples = (char *)memory + file->samples_offset;
+            func_00455BA4((Bank *)bank);
             if (file->part_count == 3) {
                 bank->flags |= BANK_HAS_DATA_BLOCK;
-                func_004560F0((BankFile *)(base + file->data_offset));
+                func_004560F0((BankFile *)((char *)memory + file->data_offset));
             } else {
                 bank->flags &= ~BANK_HAS_DATA_BLOCK;
             }
@@ -307,7 +315,7 @@ Bank *func_00456150(BankFile *file)
         D_00626298 = 0x107;
         bank = NULL;
     }
-    return bank;
+    return (Bank *)bank;
 }
 
 Bank *func_0045624C(BankFile *file)

@@ -136,13 +136,12 @@ void func_0044F73C(s32 which, Ducker *settings)
 /* The left and right levels of a voice: four volumes from 0 to 127 and three pan angles.
    Bit n of `squares` squares volume n. Levels that are negative in `out` stay inverted;
    behind the listener one side is inverted. */
-/* Not matched yet. */
 void func_0044F828(s32 extra_volume, s32 volume, s32 pan, s32 tone_volume, s32 tone_pan, s32 master, s32 master_pan,
                    s16 *out, s32 squares)
 {
     s32 level;
-    s32 left;
     s32 right;
+    s32 left;
 
     if (D_00625E48 != 0)
         squares = -1;
@@ -155,22 +154,21 @@ void func_0044F828(s32 extra_volume, s32 volume, s32 pan, s32 tone_volume, s32 t
     if (squares & 8)
         master = master * master / 127;
     level = volume * 0x102;
-    level = level * master / 127;
-    level = level * tone_volume / 127;
-    level = level * extra_volume / 127;
+    level = (s32)((u32)master * level) / 127;
+    level = (s32)((u32)tone_volume * level) / 127;
+    level = (s32)((u32)extra_volume * level) / 127;
     if (level == 0) {
         out[0] = 0;
         out[1] = 0;
         return;
     }
-    if (level >= 0x7FFF)
-        level = 0x7FFE;
+    level = level >= 0x7FFF ? 0x7FFE : level;
     if (D_00625CF4 == 1) {
         out[0] = level;
         out[1] = level;
         return;
     }
-    pan += master_pan + tone_pan;
+    pan = (s32)((u32)tone_pan + master_pan) + pan;
     while (pan >= 360)
         pan -= 360;
     while (pan < 0)

@@ -46,17 +46,15 @@ s32 func_004552D0(Lfo *lfo, s32 phase)
     return value;
 }
 
-/* Not matched yet. */
 s32 func_004552EC(Lfo *lfo, s32 phase)
 {
     s32 value;
 
-    if (phase < 0x200)
-        return phase * 0x7FFF / 512;
-    if (phase < 0x600)
-        value = 0x7FFF - (phase - 0x200) * 0xFFFE / 1024;
-    else
-        value = (phase - 0x600) * 0x7FFF / 512 - 0x7FFF;
+    if (phase < 0x200) {
+        value = phase * 0x7FFF / 512;
+    } else {
+        value = phase < 0x600 ? 0x7FFF - (phase - 0x200) * 0xFFFE / 1024 : (phase - 0x600) * 0x7FFF / 512 - 0x7FFF;
+    }
     return value;
 }
 
@@ -145,14 +143,14 @@ s32 func_00455648(Lfo *lfo)
 }
 
 /* One step of an LFO. Returns 1 if volume or pan changed, 2 if the pitch did. */
-/* Not matched yet. */
 s32 func_004556D4(Lfo *lfo)
 {
-    SoundHandler *owner = lfo->owner;
     Lfo *other;
-    s32 changed = 0;
+    s16 changed = 0;
     s32 level;
+    u32 depth;
     s32 value;
+    SoundHandler *owner = lfo->owner;
 
     switch (lfo->target) {
     case 1:
@@ -196,7 +194,8 @@ s32 func_004556D4(Lfo *lfo)
     case 6:
         other = &owner->lfos[lfo->target_extra];
         level = func_004554CC(lfo, D_00626264);
-        other->depth = other->original_depth + (level * (s32)(other->original_depth * lfo->depth >> 10) >> 15);
+        depth = other->original_depth;
+        other->depth = depth + (level * (s32)(depth * lfo->depth >> 10) >> 15);
         func_00455558(other);
         break;
     }
@@ -221,7 +220,6 @@ void func_004558E8(Lfo *lfo)
 }
 
 /* Take an LFO off the active list. */
-/* Not matched yet. */
 void func_004559BC(Lfo *lfo)
 {
     Lfo *walk;
@@ -230,7 +228,9 @@ void func_004559BC(Lfo *lfo)
     if (D_00626268 == lfo) {
         D_00626268 = lfo->next;
         D_0062626C--;
-    } else {
+        return;
+    }
+    {
         walk = D_00626268;
         while (walk != NULL && walk->next != lfo)
             walk = walk->next;

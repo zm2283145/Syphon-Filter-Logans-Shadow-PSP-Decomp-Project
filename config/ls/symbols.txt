@@ -22,6 +22,7 @@ snd_UnlockMasterTick = 0x44DBCC;
 
 # Imports, named by their identifier (the SHA-1 of the name)
 sceAtracGetNextSample = 0x5BCEDC;
+sceAtracGetBufferInfoForResetting = 0x5BCED4;
 sceAtracGetStreamDataInfo = 0x5BCEEC;
 sceAtracReleaseAtracID = 0x5BCEF4;
 sceAtracResetPlayPosition = 0x5BCEFC;

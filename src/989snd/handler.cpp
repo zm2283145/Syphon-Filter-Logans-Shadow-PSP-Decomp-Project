@@ -472,23 +472,22 @@ void func_0044D458(Sound *sound, s32 now, s32 flag)
 }
 
 /* Stop the child of `handler` that plays `sound`. */
-/* Not matched yet. */
 s32 func_0044D4D0(SoundHandler *handler, Sound *sound)
 {
     SoundHandler *child;
-    SoundHandler *walk;
+    SoundHandler *walk = handler->first_child;
 
-    for (child = handler->first_child; child != NULL; child = child->sibling) {
+    if (walk == NULL)
+        return 0;
+    for (child = walk; child != NULL; child = child->sibling) {
         if (child->sound == sound) {
-            if (child == handler->first_child) {
+            if (child == walk) {
                 handler->first_child = child->sibling;
             } else {
-                for (walk = handler->first_child; walk != NULL; walk = walk->sibling) {
-                    if (walk->sibling == child) {
-                        walk->sibling = child->sibling;
-                        break;
-                    }
-                }
+                while (walk != NULL && walk->sibling != child)
+                    walk = walk->sibling;
+                if (walk != NULL)
+                    walk->sibling = child->sibling;
             }
             child->parent = NULL;
             func_0044CDCC(child, 1, 0, 0);

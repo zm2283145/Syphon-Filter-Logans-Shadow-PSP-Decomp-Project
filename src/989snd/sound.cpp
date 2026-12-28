@@ -1014,12 +1014,11 @@ s32 func_0045413C(SoundHandler *handler, Sound *sound, Grain *grain)
 }
 
 /* 10: set the reverb. -1 keeps a value. */
-/* Not matched yet. */
 s32 func_004541AC(SoundHandler *handler, Sound *sound, Grain *grain)
 {
     s32 *data = (s32 *)(handler->bank->grain_data + GRAIN_DATA_OFFSET(grain));
-    s32 type = data[1];
     s32 depth = data[2];
+    s32 type = data[1];
     s32 delay = data[3];
     s32 feedback = data[4];
 
@@ -1059,9 +1058,9 @@ void func_0045428C(u32 handle, s16 pitch_mod)
 }
 
 /* A voice of a sound has ended: release the sound if that was the last thing it did. */
-/* Not matched yet. */
-void func_00454300(s32 voice, SoundHandler *handler, s32 reason)
+void func_00454300(s32 voice, SoundHandler *owner, s32 reason)
 {
+    SoundHandler *handler = owner;
     s32 word = voice >> 5;
     s32 bit = voice & 31;
     SoundHandler *parent;
@@ -1131,16 +1130,21 @@ s8 func_00454484(s32 volume, Tone *tone)
 /* Not matched yet. */
 void func_00454544(u32 handle, s32 volume, s32 pan, s32 only_this)
 {
-    SoundHandler *handler = func_0044C7D8(handle);
+    SoundHandler *handler;
     Sound *sound;
     SoundHandler *child;
-    s32 changed = 0;
+    s32 changed;
     s32 level;
     s32 angle;
     s32 locked;
-    s32 voice = -1;
+    s32 voice;
+    s32 next;
     s32 tone_pan;
+    s32 current;
+    s32 flags;
 
+    changed = 0;
+    handler = func_0044C7D8(handle);
     if (handler == NULL)
         return;
     sound = handler->sound;
@@ -1175,11 +1179,15 @@ void func_00454544(u32 handle, s32 volume, s32 pan, s32 only_this)
     handler->volume = level;
     handler->pan = angle;
     locked = func_0044E15C(1, 0x1B);
-    while ((voice = func_0044D568(handler, voice + 1)) != -1) {
+    next = 0;
+    while ((voice = func_0044D568(handler, next)) != -1) {
+        next = voice + 1;
+        flags = handler->sound->flags;
+        current = handler->applied_volume;
         tone_pan = D_006BA950[voice].tone_pan;
-        if (handler->sound->flags & SOUND_FLAG_PAN_BY_VOLUME)
-            tone_pan = func_00454410(tone_pan, handler->applied_volume, sound);
-        func_0044F828(handler->applied_volume * 127 >> 10, handler->original_volume, 0, handler->volume,
+        if (flags & SOUND_FLAG_PAN_BY_VOLUME)
+            tone_pan = func_00454410(tone_pan, current, sound);
+        func_0044F828(current * 127 >> 10, handler->original_volume, 0, handler->volume,
                       handler->pan, D_006BA950[voice].tone_volume, tone_pan, &D_006BA950[voice].volume_left, 10);
         if (!(handler->flags & SOUND_PAUSED))
             func_0045085C(voice);

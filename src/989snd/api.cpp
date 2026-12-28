@@ -2,6 +2,7 @@
 #include "989snd/scream.h"
 
 extern "C" {
+void func_003844E4(void *memory);           /* operator delete */
 
 extern s32 D_006BB770;                          /* the mutex exists */
 extern s32 D_006BB774;                          /* mutex "nScream::Mutex" */
@@ -58,6 +59,24 @@ s32 func_00451308(void)
 s32 func_00451368(void)
 {
     return sceKernelUnlockMutex(D_006BB774, 1);
+}
+
+/* The constructor and destructor of an object that holds the lock while it exists. */
+/* Not matched yet. */
+void *func_00451330(void *lock)
+{
+    func_004512C0();
+    func_00451308();
+    return lock;
+}
+
+void func_0045138C(void *lock, s32 flags)
+{
+    if (lock != NULL) {
+        func_00451368();
+        if (flags & 1)
+            func_003844E4(lock);
+    }
 }
 
 /* Not matched yet. */

@@ -78,13 +78,14 @@ void snd_UnlockMasterTick(void)
 }
 
 /* Used by the tick itself. */
-/* Not matched yet. */
 s32 func_0044DC94(void)
 {
     if (D_0062594C != -1 || func_004512B8() == 0x800201AD)
         return 0;
     D_0062594C = D_00625968;
-    if (D_006258C4 < 32)
+    if (D_006258C4 >= 32)
+        ;                               /* the list is full */
+    else
         D_006258C8[D_006258C4] = 0xFFFF;
     D_00625948 = 0xFFFF;
     D_006258C4++;
@@ -92,12 +93,14 @@ s32 func_0044DC94(void)
 }
 
 /* The master tick. When somebody holds a lock, the tick is only counted and done later. */
-/* Not matched yet. */
 s32 func_0044DD2C(void)
 {
     Voice *voice;
     s32 locked;
     u32 ended;
+    s32 number;
+    s32 word;
+    s32 bit;
     s16 i;
 
     if (D_00625950 != 0)
@@ -109,7 +112,7 @@ s32 func_0044DD2C(void)
             func_0044E29C();
         D_0062596C++;
         if (D_0062596C % 480 == 0) {
-            func_00439B18(D_005F31C4, 480);
+            func_00439B18(D_005F31C4);       /* the format wants a number that is not passed */
             func_00439B18(D_005F31F4, D_006258C4);
             func_00439B18(D_005F3158);
             func_00439B18(D_005F3170, D_00625948);
@@ -124,10 +127,13 @@ s32 func_0044DD2C(void)
     voice = D_006259B8;
     ended = func_00450974(0);
     for (; voice != NULL; voice = voice->next) {
-        if (ended & (1 << voice->number)) {
-            if (D_006BA948[voice->number >> 5] & (1 << (voice->number & 31))) {
+        number = voice->number;
+        word = number >> 5;
+        bit = number & 31;
+        if (ended & (1 << number)) {
+            if (D_006BA948[word] & (1 << bit)) {
                 func_0044EC20(voice->number);
-            } else if (D_006BA94C[voice->number >> 5] & (1 << (voice->number & 31))) {
+            } else if (D_006BA94C[word] & (1 << bit)) {
                 D_006BA928[voice->number]--;
                 if (D_006BA928[voice->number] == 0)
                     func_0044ECE8(voice->number);

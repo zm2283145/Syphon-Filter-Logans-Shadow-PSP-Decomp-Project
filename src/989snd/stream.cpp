@@ -11,6 +11,8 @@ typedef char *va_list;
 #define STREAM_FROM_MEMORY 2
 #define STREAM_QUEUE_ONLY 4
 
+typedef long long s64;
+
 typedef struct {
     s16 left, right;
 } Levels;
@@ -20,7 +22,7 @@ typedef struct {
     char name[256];                 /* 0x000 */
     u32 file;                       /* 0x100: -1 when not open */
     s32 position;                   /* 0x104 */
-    s32 offset;                     /* 0x108: offset in the file, or address in memory */
+    u32 offset;                     /* 0x108: offset in the file, or address in memory */
     s32 size;                       /* 0x10C */
     s32 flags;                      /* 0x110 */
     s32 length;                     /* 0x114: in samples */
@@ -81,6 +83,28 @@ typedef struct {
     s32 unk1628;                    /* 0x1628 */
 } Stream;
 
+typedef struct {
+    s32 size;                       /* 0x00 */
+    char name[32];                  /* 0x04 */
+    u32 attr;                       /* 0x24 */
+    s32 initial;                    /* 0x28 */
+    s32 count;                      /* 0x2C */
+    s32 most;                       /* 0x30 */
+    s32 waiting;                    /* 0x34 */
+} SemaInfo;
+
+/* What the decoder wants in its buffer before it can go to another place */
+typedef struct {
+    void *to;                       /* 0x00 */
+    s32 size;                       /* 0x04: free space */
+    s32 least_size;                 /* 0x08 */
+    u32 position;                   /* 0x0C */
+    void *second_to;                /* 0x10 */
+    s32 second_space;               /* 0x14 */
+    s32 second_size;                /* 0x18 */
+    s32 second_position;            /* 0x1C */
+} BufferInfo;
+
 /* How to play a stream */
 typedef struct {
     const char *name;               /* 0x00 */
@@ -118,21 +142,34 @@ typedef struct {
     PAD(0x4C, 0x6C);
 } ThreadInfo;
 
-/* The functions that read files */
+/* The functions that read files, see file_io.cpp */
 typedef struct {
-    void *functions[9];
+    s32 (*wait)(s32 file, s64 *result);
+    s32 (*poll)(s32 file, s64 *result);
+    s32 (*open)(const char *name, s32 *file);
+    s32 (*open_async)(const char *name, s32 *file);
+    s64 (*seek)(s32 file, s64 offset, s32 origin);
+    s32 (*read)(s32 file, void *to, u32 size, s32 *count, s32 unk1, s32 unk2);
+    s32 (*read_async)(s32 file, void *to, u32 size);
+    s32 (*close)(s32 file);
+    s32 (*unk20)(void);
 } FileFunctions;
 
 extern "C" {
 extern s32 D_00627640;              /* number of streams */
 extern Stream *D_00627644;          /* streams */
 extern s32 D_00627648;
+extern s32 D_00625CF0;              /* master volume */
 extern s32 D_0062764C;              /* the stream that plays through the game's own samples */
 extern FileFunctions *D_00627650;
 extern s32 D_00627654;              /* messages up to this level are printed */
 extern HandlerType D_00627658;
+extern const s64 D_005F3AB0;        /* 0 */
+extern const char D_005F39D8[], D_005F3A00[], D_005F3A24[], D_005F3A5C[], D_005F3A84[];
 extern struct { s32 unk0, unk4, unk8; } D_006276BC;
 extern FileFunctions D_006BB9C8;
+extern s32 D_006276C8;              /* priority of reads */
+extern char *D_006276CC, *D_006276D0, *D_006276D4, *D_006276D8, *D_006276DC, *D_006276E0;   /* names */
 extern const char D_005F3850[], D_005F3874[], D_005F389C[], D_005F38E0[];
 extern void *(*D_0062629C)(s32 size, s32 id, s32 unused);
 extern void (*D_006262A0)(void *memory);
@@ -147,6 +184,23 @@ s32 sceKernelSignalSema(s32 sema, s32 count);
 s32 sceKernelWaitSema(s32 sema, s32 count, u32 *timeout);
 s32 sceKernelPollSema(s32 sema, s32 count);
 s32 sceKernelDelayThread(u32 microseconds);
+s32 sceKernelCreateSema(const char *name, u32 attr, s32 count, s32 most, void *option);
+s32 sceKernelDeleteSema(s32 sema);
+s32 sceKernelCreateThread(const char *name, s32 (*entry)(u32, void *), s32 priority, s32 stack, u32 attr, void *option);
+s32 sceKernelStartThread(s32 thread, u32 size, void *argument);
+s32 sceKernelTerminateThread(s32 thread);
+s32 sceKernelDeleteThread(s32 thread);
+void func_0044AC98(s32 channel, s32 unk);
+void func_0045B774(FileFunctions *functions);
+s32 func_0045A020(u32 size, void *argument);
+s32 func_0045A4B8(u32 size, void *argument);
+s32 sceKernelReferSemaStatus(s32 sema, SemaInfo *info);
+s32 sceAtracResetPlayPosition(s32 atrac, u32 sample, u32 bytes, u32 second_bytes);
+s32 sceAtracGetBufferInfoForResetting(s32 atrac, u32 sample, BufferInfo *info);
+void func_0044AAD4(s32 channel, s32 count);     /* Sony's wave audio library */
+void func_0044AB44(s32 channel, s32 left, s32 right);
+void func_0044ABAC(s32 channel, s32 left, s32 right, void *samples);
+void snd_AudioWriteBlocking(s32 left, s32 right, s32 count, void *samples);
 s32 sceAtracGetNextSample(s32 atrac, s32 *count);
 void func_0044D8E0(HandlerType *type);
 void func_0044D990(HandlerType *type);
@@ -156,21 +210,20 @@ void func_0045138C(s32 *lock, s32 flags);
 void func_0045178C(s32 volume, s32 pan, s16 *out);
 s16 func_004517A8(s16 volume, s32 group);
 void snd_StopSound(u32 handle);
-s32 func_004580DC(s32 count, s32 buffer_size, StreamConfig *config);
 void func_004595A8(void);
 s32 func_004597F0(s32 count, StreamConfig *config);
 
 /* Fill in the usual settings. */
-/* Not matched yet. */
 s32 func_00457E98(StreamConfig *config)
 {
-    s32 size;
+    s32 size = config->size;
+    s32 kept;
 
-    if (config->size != 0x1C)
+    if (size != 0x1C)
         return -7;
-    size = config->size;
+    kept = size;
     func_0043C018(config, 0, size);
-    config->size = size;
+    config->size = kept;
     config->priorities[0] = 17;
     config->priorities[1] = 18;
     config->channel = 1;
@@ -224,6 +277,91 @@ void func_00457FD0(void)
         D_00627644 = NULL;
     }
     D_00627640 = 0;
+}
+
+/* Allocate the streams. Each has a buffer for two parts of a file and one for samples. */
+s32 func_004580DC(s32 count, s32 buffer_size, StreamConfig *config)
+{
+    s32 i;
+    s32 k;
+    s32 j;
+    s32 memory;
+    s32 *samples;
+
+    D_00627640 = count;
+    D_00627644 = (Stream *)D_0062629C(count * sizeof(Stream), 0x200, 0);
+    if (D_00627644 == NULL)
+        return 0;
+    if (buffer_size & 63) {
+        func_00457F58(3, D_005F38E0);
+        buffer_size = (buffer_size + 63) & ~63;
+    }
+    D_00627648 = config->channel;
+    for (i = 0; i < count; i++) {
+        D_00627644[i].file_memory = D_0062629C(buffer_size * 2 + 64, 0x201, 0);
+        if (D_00627644[i].file_memory == NULL) {
+            func_00457FD0();
+            return 0;
+        }
+        D_00627644[i].sample_memory = D_0062629C(0x2000 * 4 + 64, 0x202, 0);
+        if (D_00627644[i].sample_memory == NULL) {
+            func_00457FD0();
+            return 0;
+        }
+        memory = ((s32)D_00627644[i].file_memory + 63) & ~63;
+        D_00627644[i].buffers[0] = (char *)memory;
+        D_00627644[i].buffers[1] = (char *)((u32)memory + buffer_size);
+        D_00627644[i].unk7C = 0;
+        D_00627644[i].unk7D = 0;
+        D_00627644[i].samples = (s32 *)(((s32)D_00627644[i].sample_memory + 63) & ~63);
+        D_00627644[i].buffer_size = buffer_size;
+        D_00627644[i].sample_count = 0x2000;
+        D_00627644[i].read_sema = -1;
+        D_00627644[i].decode_thread = -1;
+        D_00627644[i].atrac = -1;
+        D_00627644[i].status = 0;
+        D_00627644[i].options = 0;
+        D_00627644[i].stopping = 0;
+        D_00627644[i].unk60 = 0;
+        D_00627644[i].unk64 = 0;
+        if (config->use_game_samples != 0 && i == count - 1) {
+            D_00627644[i].channel = -1;
+            D_0062764C = i;
+        } else {
+            D_00627644[i].channel = config->channel + i;
+        }
+        D_00627644[i].unk8C = -1;
+        D_00627644[i].unk90 = 0;
+        for (j = 0; j < MAX_FILES; j++) {
+            D_00627644[i].files[j].file = -1;
+            D_00627644[i].files[j].position = 0;
+            D_00627644[i].files[j].offset = 0;
+            D_00627644[i].files[j].size = 0;
+            D_00627644[i].files[j].name[0] = 0;
+            D_00627644[i].files[j].flags = 0;
+            D_00627644[i].files[j].length = 0;
+            D_00627644[i].files[j].played = 0;
+            D_00627644[i].files[j].loop_start = -1;
+            D_00627644[i].files[j].loop_end = -1;
+            D_00627644[i].files[j].loops_done = 0;
+            D_00627644[i].files[j].unk134 = 0;
+            D_00627644[i].files[j].unk138 = 0;
+            D_00627644[i].files[j].unk13C = 0;
+            D_00627644[i].files[j].loops = 0;
+            D_00627644[i].files[j].loops_left = 0;
+            D_00627644[i].files[j].start_time = 0;
+            D_00627644[i].files[j].in_use = 0;
+        }
+        D_00627644[i].write_file = 0;
+        D_00627644[i].read_file = 0;
+        D_00627644[i].play_file = 0;
+        samples = D_00627644[i].samples;
+        for (k = 0; k < 0x2000; k++)
+            samples[k] = 0xBABA;
+    }
+    func_0044C538((SoundHandler *)D_00627644, count, TYPE_STREAM, sizeof(Stream));
+    func_0044D8E0(&D_00627658);
+    return 1;
 }
 
 /* Start the stream system. Returns 0 or a negative error. */
@@ -676,6 +814,251 @@ s32 func_0045954C(u32 handle)
     else
         count = stream->write_file - first + MAX_FILES;
     return count > 0 ? count - 1 : 0;
+}
+
+/* Release the threads and semaphores of all streams. */
+void func_004595A8(void)
+{
+    StreamFile *file;
+    s32 i;
+
+    for (i = 0; i < D_00627640; i++) {
+        if (D_00627644[i].decode_thread > 0) {
+            func_004587A8(i);
+            sceKernelTerminateThread(D_00627644[i].decode_thread);
+            sceKernelDeleteThread(D_00627644[i].decode_thread);
+            D_00627644[i].decode_thread = -1;
+            sceKernelTerminateThread(D_00627644[i].read_thread);
+            sceKernelDeleteThread(D_00627644[i].read_thread);
+            D_00627644[i].read_thread = -1;
+            while (D_00627644[i].read_file != D_00627644[i].write_file) {
+                file = &D_00627644[i].files[D_00627644[i].read_file];
+                if (file->file != -1) {
+                    if (!(file->flags & STREAM_FROM_MEMORY))
+                        D_00627650->close(file->file);
+                    file->file = -1;
+                    file->unk13C = 0;
+                }
+                D_00627644[i].read_file++;
+                if (D_00627644[i].read_file >= MAX_FILES)
+                    D_00627644[i].read_file = 0;
+            }
+        }
+        if (D_00627644[i].read_sema > 0) {
+            sceKernelDeleteSema(D_00627644[i].read_sema);
+            D_00627644[i].read_sema = -1;
+        }
+        if (D_00627644[i].decode_sema > 0) {
+            sceKernelDeleteSema(D_00627644[i].decode_sema);
+            D_00627644[i].decode_sema = -1;
+        }
+        if (D_00627644[i].lock_sema > 0) {
+            sceKernelDeleteSema(D_00627644[i].lock_sema);
+            D_00627644[i].lock_sema = -1;
+        }
+        if (D_00627644[i].pause_sema > 0) {
+            sceKernelDeleteSema(D_00627644[i].pause_sema);
+            D_00627644[i].pause_sema = -1;
+        }
+    }
+}
+
+/* Create the threads and semaphores of all streams. Each name ends in the number of its stream. */
+s32 func_004597F0(s32 count, StreamConfig *config)
+{
+    s32 i;
+
+    D_006276C8 = config->priorities[2];
+    func_0045B774(&D_006BB9C8);
+    for (i = 0; i < count; i++) {
+        D_006276CC[26] = '0' + i;
+        D_00627644[i].decode_thread = sceKernelCreateThread(D_006276CC, func_0045A020, config->priorities[0], 0x8000, 0x200000, NULL);
+        if (D_00627644[i].decode_thread < 1) {
+            func_004595A8();
+            return 0;
+        }
+        D_006276D0[25] = '0' + i;
+        D_00627644[i].read_thread = sceKernelCreateThread(D_006276D0, func_0045A4B8, config->priorities[1], 0x8000, 0x200000, NULL);
+        if (D_00627644[i].read_thread < 1) {
+            func_004595A8();
+            return 0;
+        }
+        D_006276D4[18] = '0' + i;
+        D_00627644[i].read_sema = sceKernelCreateSema(D_006276D4, 0x100, 0, MAX_FILES, NULL);
+        if (D_00627644[i].read_sema < 1) {
+            func_004595A8();
+            return 0;
+        }
+        D_006276D8[28] = '0' + i;
+        D_00627644[i].decode_sema = sceKernelCreateSema(D_006276D8, 0x100, 0, D_00627644[i].sample_count, NULL);
+        if (D_00627644[i].decode_sema < 1) {
+            func_004595A8();
+            return 0;
+        }
+        D_006276DC[28] = '0' + i;
+        D_00627644[i].lock_sema = sceKernelCreateSema(D_006276DC, 0x100, 1, 1, NULL);
+        if (D_00627644[i].lock_sema < 1) {
+            func_004595A8();
+            return 0;
+        }
+        D_006276E0[23] = '0' + i;
+        D_00627644[i].pause_sema = sceKernelCreateSema(D_006276E0, 0x100, 0, 1, NULL);
+        if (D_00627644[i].pause_sema < 1) {
+            func_004595A8();
+            return 0;
+        }
+        if (D_00627644[i].channel >= 0)
+            func_0044AC98(D_00627644[i].channel, 0);
+        sceKernelStartThread(D_00627644[i].decode_thread, 4, &i);
+        sceKernelStartThread(D_00627644[i].read_thread, 4, &i);
+    }
+    return 1;
+}
+
+/* Go to the start time of a file. Returns 0 on an error. */
+/* Not matched yet. */
+s32 func_00459C3C(Stream *stream, StreamFile *file)
+{
+    u32 sample = (u32)(file->start_time * 44100.0f);
+    s32 count;
+    BufferInfo info;
+    s32 error;
+
+    if (sample >= file->length)
+        sample = file->length - 1;
+    file->played = sample;
+    if (file->flags & STREAM_FROM_MEMORY) {
+        error = sceAtracResetPlayPosition(stream->atrac, sample, 0, 0);
+        if (error < 0) {
+            func_00457F58(2, D_005F39D8, error);
+            return 0;
+        }
+    } else {
+        error = sceAtracGetBufferInfoForResetting(stream->atrac, sample, &info);
+        if (error < 0) {
+            func_00457F58(2, D_005F3A00, error);
+            return 0;
+        }
+        if (info.second_size != 0) {
+            func_00457F58(2, D_005F3A24);
+            return 0;
+        }
+        if (info.least_size != 0) {
+            if (D_00627650->seek(file->file, file->offset + info.position, 0) < D_005F3AB0) {
+                func_00457F58(2, D_005F3A84);
+                return 0;
+            }
+            file->position = info.position;
+            if (D_00627650->read(file->file, info.to, info.size, &count, 0, 0) < 0) {
+                func_00457F58(2, D_005F3A5C);
+                return 0;
+            }
+            file->position += count;
+            error = sceAtracResetPlayPosition(stream->atrac, sample, count, 0);
+            if (error < 0) {
+                func_00457F58(2, D_005F39D8, error);
+                return 0;
+            }
+        } else {
+            error = sceAtracResetPlayPosition(stream->atrac, sample, 0, 0);
+            if (error < 0) {
+                func_00457F58(2, D_005F39D8, error);
+                return 0;
+            }
+        }
+    }
+    return 1;
+}
+
+/* The thread that plays the decoded samples of one stream. */
+/* Not matched yet. */
+s32 func_0045A020(u32 size, void *argument)
+{
+    Stream *stream = &D_00627644[*(s32 *)argument];
+    SemaInfo sema;
+    s32 lock;
+    s32 count;
+    s32 start;
+    s32 played;
+    s32 looped;
+    s32 next;
+
+    while (1) {
+        do {
+            if (stream->channel < 0) {
+                sceKernelWaitSema(stream->decode_sema, 256, NULL);
+                count = 256;
+                sema.size = sizeof(sema);
+                sceKernelReferSemaStatus(stream->decode_sema, &sema);
+                sema.count &= ~255;
+                if (sema.count != 0) {
+                    sema.count = sema.count > 0xB00 ? 0xB00 : sema.count;
+                    if (sceKernelPollSema(stream->decode_sema, sema.count) == 0)
+                        count += sema.count;
+                }
+            } else {
+                sceKernelWaitSema(stream->decode_sema, 64, NULL);
+                count = 64;
+                sema.size = sizeof(sema);
+                sceKernelReferSemaStatus(stream->decode_sema, &sema);
+                sema.count &= ~63;
+                if (sema.count != 0) {
+                    sema.count = sema.count > 0xBC0 ? 0xBC0 : sema.count;
+                    if (sceKernelPollSema(stream->decode_sema, sema.count) == 0)
+                        count += sema.count;
+                }
+            }
+            if (stream->flags & SOUND_PAUSED) {
+                if (stream->channel >= 0)
+                    func_0044AB44(stream->channel, 0, 0);
+                sceKernelWaitSema(stream->pause_sema, 1, NULL);
+            }
+            sceKernelWaitSema(stream->lock_sema, 1, NULL);
+            start = stream->unk1624;
+            stream->unk1624 += count;
+            sceKernelSignalSema(stream->lock_sema, 1);
+            if (stream->channel < 0) {
+                func_00451330(&lock);
+                snd_AudioWriteBlocking(stream->levels.left * D_00625CF0 / 1024,
+                                       stream->levels.right * D_00625CF0 / 1024, count, stream->samples + start);
+                func_0045138C(&lock, 2);
+            } else {
+                func_0044AAD4(stream->channel, count);
+                func_0044ABAC(stream->channel, stream->levels.left * D_00625CF0 / 1024,
+                              stream->levels.right * D_00625CF0 / 1024, stream->samples + start);
+            }
+            stream->unk1628 = start;
+            played = stream->files[stream->play_file].played + count;
+            looped = 0;
+            if (stream->files[stream->play_file].loop_end >= 0 && stream->files[stream->play_file].loop_start >= 0 &&
+                stream->files[stream->play_file].loop_end < played) {
+                while (played >= stream->files[stream->play_file].loop_end &&
+                       stream->files[stream->play_file].loops_done != 0) {
+                    played -= stream->files[stream->play_file].loop_end - stream->files[stream->play_file].loop_start;
+                    stream->files[stream->play_file].loops_done--;
+                    looped = 1;
+                }
+                if (looped)
+                    stream->files[stream->play_file].played = played;
+            }
+        } while (looped);
+        if (stream->files[stream->play_file].length < played) {
+            next = stream->play_file;
+            count -= stream->files[next].length - stream->files[next].played;
+            stream->files[next].played = stream->files[next].length;
+            next++;
+            if (next >= MAX_FILES)
+                next = 0;
+            if (next != stream->read_file || next != stream->write_file) {
+                stream->files[stream->play_file].in_use = 0;
+                stream->files[next].played += count;
+                stream->play_file = next;
+            }
+        } else {
+            stream->files[stream->play_file].played = played;
+        }
+    }
+    return 0;
 }
 
 /* Make room for the next decoded samples. Returns how many samples come next. */

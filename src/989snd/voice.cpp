@@ -126,18 +126,17 @@ void func_0044E29C(void)
 
 /* Find a voice for a group. If all are in use, take the one with the lowest priority,
    and among equals the oldest. */
-/* Not matched yet. */
 s32 func_0044E310(s32 group, s32 priority, s32 is_protected)
 {
     s32 first;
     s32 end;
     s32 i;
     s32 pick;
+    s32 allowed = group >= 16 ? 15 : group;
 
-    if (group >= 16)
-        group = 15;
-    first = D_00625978[group].first;
-    end = D_00625978[group].last + 1;
+    group = allowed;
+    first = D_00625978[allowed].first;
+    end = D_00625978[allowed].last + 1;
     for (i = first; i < end; i++) {
         if (D_006BA950[i].status == VOICE_FREE) {
             D_006BA950[i].status = VOICE_ALLOCATED;
@@ -176,9 +175,9 @@ s32 func_0044E310(s32 group, s32 priority, s32 is_protected)
 }
 
 /* Reserve a voice for the caller. */
-/* Not matched yet. */
-s32 func_0044E588(s32 group, s32 priority)
+s32 func_0044E588(s32 group, s32 wanted)
 {
+    s32 priority = wanted;
     s32 voice;
 
     voice = func_0044E310(group >= 16 ? 15 : group, priority, 0);
@@ -195,17 +194,20 @@ s32 func_0044E5F4(s32 group, s32 priority, s32 is_protected)
 }
 
 /* Work out note and fine tune from a note and a pitch bend. */
-/* Not matched yet. */
 void func_0044E610(Tone *tone, s32 bend, s32 pitch_mod, s32 note, s32 fine, s32 *out_note, s32 *out_fine)
 {
-    s32 pitch = (note << 7) + fine + pitch_mod;
+    u32 pitch = (note << 7) + fine + pitch_mod;
+    s32 change;
 
-    if (bend < 0)
-        pitch += -((tone->bend_down * bend << 7) / -32768);
-    else
-        pitch += (tone->bend_up * bend << 7) / 32767;
-    *out_note = pitch / 128;
-    *out_fine = pitch % 128;
+    if (bend < 0) {
+        change = (tone->bend_down * bend << 7) / -32768;
+        change = -change;
+    } else {
+        change = (tone->bend_up * bend << 7) / 32767;
+    }
+    pitch += change;
+    *out_note = (s32)pitch / 128;
+    *out_fine = (s32)pitch % 128;
 }
 
 /* The pitch of a note, 0x1000 = as recorded. */
@@ -256,7 +258,6 @@ s32 func_0044E7A4(s8 center_note, s8 center_fine, u16 note, s16 fine)
 }
 
 /* Put a voice at the end of the list of playing voices. */
-/* Not matched yet. */
 void func_0044E850(s32 number)
 {
     Voice *voice = &D_006BA950[number];
@@ -271,14 +272,15 @@ void func_0044E850(s32 number)
         walk = D_006259B8;
         if (voice == walk) {
             func_00451814(0x52, 0, 0, 0, 0);
-        } else {
-            while (walk->next != NULL && walk->next != voice)
-                walk = walk->next;
-            if (walk->next == voice)
-                func_00451814(0x52, 0, 0, 0, 0);
-            else
-                walk->next = voice;
+            return;
         }
+        while (walk->next != NULL && walk->next != voice)
+            walk = walk->next;
+        if (walk->next == voice) {
+            func_00451814(0x52, 0, 0, 0, 0);
+            return;
+        }
+        walk->next = voice;
     }
 }
 
@@ -356,7 +358,6 @@ void func_0044EB80(void)
 }
 
 /* A released voice has fallen silent. */
-/* Not matched yet. */
 void func_0044EC20(s32 number)
 {
     Voice *voice = &D_006BA950[number];
@@ -367,7 +368,7 @@ void func_0044EC20(s32 number)
     }
     if (voice->priority != 127)
         func_0044E014(number);
-    voice->callback = NULL;
+    D_006BA950[number].callback = NULL;
     D_006BA948[0] &= ~(1 << number);
 }
 

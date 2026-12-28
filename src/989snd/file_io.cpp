@@ -105,10 +105,10 @@ s32 func_0045B914(const char *name, s32 *file)
     return 0;
 }
 
-/* Not matched yet. */
 s64 func_0045B960(s32 file, s64 offset, s32 origin)
 {
-    s64 position = -1;
+    s64 failed = D_005F3D28;
+    s64 position = failed;
 
     switch (origin) {
     case 0:
@@ -121,9 +121,7 @@ s64 func_0045B960(s32 file, s64 offset, s32 origin)
         position = sceIoLseek(file, offset, 2);
         break;
     }
-    if (position < 0)
-        position = -1;
-    return position;
+    return position < D_005F3D30 ? failed : position;
 }
 
 s32 func_0045BA54(s32 file, void *to, u32 size, s32 *count)
