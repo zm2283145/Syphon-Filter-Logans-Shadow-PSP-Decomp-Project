@@ -1276,22 +1276,6 @@
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
   {
-    "source": "src/unsorted/ls_450000_2.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/ls_450000_3.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/ls_450000_4.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
-    "source": "src/unsorted/ls_450000_5.cpp",
-    "flags": "-O2 -Xreg=2 -Xretpts=1"
-  },
-  {
     "source": "src/unsorted/ls_460000.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   },
@@ -1321,6 +1305,66 @@
   },
   {
     "source": "src/unsorted/ls_4B0000.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/handler.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/tick.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/voice.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/volume.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/hardware.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/api.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/glide.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/sound.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/system.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/lfo.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/bank.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/control.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/envelope.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/stream.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/file_io.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

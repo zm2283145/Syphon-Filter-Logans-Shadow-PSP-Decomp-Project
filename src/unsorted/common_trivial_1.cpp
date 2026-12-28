@@ -2313,18 +2313,6 @@ void func_0043780C(void) {}
 void func_00437814(void) {}
 s32 func_00439BF4(void) { return 0; }
 s32 func_00447FB8(void) { return 0; }
-s32 func_004512B8(void) { return 0; }
-s32 func_00452FAC(void) { return 0; }
-s32 func_00452FB4(void) { return 0; }
-s32 func_00452FBC(void) { return 0; }
-s32 func_00453104(void) { return 0; }
-s32 func_0045310C(void) { return 0; }
-s32 func_0045324C(void) { return -1; }
-s32 func_004539A0(void) { return 0; }
-s32 func_00454F28(void) { return 0xF0; }
-s32 func_00455264(void) { return 0; }
-void func_00455B5C(void) {}
-s32 func_0045BB38(void) { return 0; }
 void func_0045BC08(void) {}
 void func_0045BC10(void) {}
 void func_0045BD00(void) {}

@@ -131,13 +131,13 @@ extern char D_005E2938[];
 void func_002C1524(S2C1524 *);
 s32 func_003841C4(void *, s32);
 s32 func_003841F4(s32);
-s32 func_005BD11C(s32);
+s32 sceIoClose(s32);
 void func_002C1678(S2C1678 *self) {
     s32 temp_a0;
 
     temp_a0 = self->unk0;
     if (temp_a0 >= 0) {
-        func_005BD11C(temp_a0);
+        sceIoClose(temp_a0);
         if (self->unk10 != 0 && self->unk94 != 0) {
             func_003841C4(D_005E2938, 0x34D);
             func_003841F4(self->unk98);

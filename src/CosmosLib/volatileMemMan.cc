@@ -54,10 +54,10 @@ struct S3F694C {
     s32 unk8;
     s32 unkC;
 };
-s32 func_005BD25C(s32);
+s32 sceKernelWakeupThread(s32);
 s32 func_005BD324(s32);
 void func_003F694C(s32 arg0, S3F694C *arg1) {
-    func_005BD25C(arg1->unk8);
+    sceKernelWakeupThread(arg1->unk8);
     func_005BD324(arg1->unkC);
 }
 

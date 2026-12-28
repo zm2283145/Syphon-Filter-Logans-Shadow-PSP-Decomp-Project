@@ -244,12 +244,12 @@ struct S839E8 {
     PAD(0, 0x48);
     s32 unk48;
 };
-void func_004515F8(void);
+void snd_StopAllSounds(void);
 void func_000839E8(s32 arg0) {
     s32 var_a1;
     S839E8 *var_a0;
 
-    func_004515F8();
+    snd_StopAllSounds();
     var_a1 = 0;
     var_a0 = (S839E8 *)((arg0 + 0x40));
     do {
@@ -259,9 +259,9 @@ void func_000839E8(s32 arg0) {
     } while (var_a1 < 0x32);
 }
 
-void func_004514B4(s32);
+void snd_SetPlaybackMode(s32);
 void func_00083A28(s32 arg0, s32 arg1) {
-    func_004514B4(arg1);
+    snd_SetPlaybackMode(arg1);
 }
 
 struct S84244_1;

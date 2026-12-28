@@ -1,0 +1,111 @@
+# Logan's Shadow (LS.PRX) and the PS2 driver 989NOMID of Omega Strain, found by comparing constants, calls and order.
+# high: two or more shared unusual constants or paired calls. medium: one. low: only size and position in the file.
+ls	ls_size	ps2	ps2_name	ps2_size	confidence	shared_constants	calls_that_agree	matched_in_ls
+44c590	60	0d6a8	func_0D6A8	4c	low		0/0	yes
+44c5f0	68	0d6f4	func_0D6F4	5c	high	0x40	1/1	yes
+44c658	cc	0d750	func_0D750	dc	low		0/0	yes
+44c724	b4	0d9dc	func_0D9DC	a4	medium	0x80000000	0/0	yes
+44c7d8	12c	0de2c	snd_FindHandler	120	high	0x65 0x64 0xff 0x40	0/0	yes
+44ca0c	154	0df4c	func_0DF4C	84	medium	0xff	0/0	yes
+44d060	b0	0dfd0	func_0DFD0	6c	high		2/2	yes
+44d110	b4	0e03c	func_0E03C	6c	medium		1/1	yes
+44d1c4	88	0e0a8	snd_PauseAllSoundsInGroup	cc	high	0x4b	3/3	yes
+44d24c	8c	0e174	snd_StopAllSoundsInGroup	a0	high	0x4c 0x80000000	3/3	no
+44d2d8	88	0e214	snd_ContinueAllSoundsInGroup	cc	high	0x4d	3/3	yes
+44d360	f8	0e2e0	snd_StopAllSounds	104	high	0x4e 0x80e8 0x80000000	2/3	no
+44d458	78	0e5d4	func_0E5D4	7c	low		0/0	no
+44d4d0	98	0e650	func_0E650	58	low		0/0	no
+44d568	54	0e6a8	func_0E6A8	78	low		0/0	yes
+44d5bc	a8	0e720	snd_print_handlers	b0	low		0/1	yes
+44d664	10c	0e7d0	snd_tick_handlers	e0	medium		1/2	yes
+44d770	2c	0e990	func_0E990	34	low		0/0	yes
+44d830	30	0e9c4	func_0E9C4	38	low		0/1	yes
+44d860	44	0e9fc	func_0E9FC	48	medium	0x40	0/0	yes
+44d8a4	3c	0ea44	func_0EA44	48	low		0/0	yes
+44d8e0	b0	0ea8c	func_0EA8C	b0	low		0/0	yes
+44da7c	150	0f59c	snd_LockMasterTick	168	medium	0x20	0/0	yes
+44dbcc	c8	0f704	snd_UnlockMasterTick	e0	high	0x7b 0x24 0x20	0/0	no
+44dc94	98	0f7e4	snd_TryLockMasterTick	a0	high	0xffff 0x20	0/0	no
+44dd2c	2dc	0f884	func_0F884	3c8	high	0x1e0 0x20	5/7	no
+44e310	278	18a58	func_18A58	308	high	0x7e 0xf	0/0	no
+44e610	98	1948c	func_1948C	e8	medium	0x7f	0/0	no
+44f06c	160	198f8	func_198F8	19c	medium	0x7f	0/1	no
+44f244	88	19b80	func_19B80	12c	medium	0x7a	0/1	no
+44f400	50	1a3b8	func_1A3B8	50	high	0x10000 0xf	0/0	yes
+44f57c	d4	1a408	snd_SetMasterVolume	120	high	0x53 0xf 0x400	0/0	yes
+44f828	404	1a884	func_1A884	350	high	0x10e 0x3fff 0xb4 0x168 0x7f	0/0	no
+44fc2c	2e0	1abd4	func_1ABD4	2b4	high	0x10e 0x3fff 0xb4 0x168	0/0	no
+44ff0c	22c	1b148	func_1B148	270	high	0x8b 0x10000 0xf	0/1	no
+451b8c	388	02bbc	snd989_export41	334	high	0x9a 0xb4 0x7fffffff 0x80000000	8/9	no
+45201c	14c	02ef0	func_02EF0	1ac	medium		1/1	no
+452168	368	03b1c	snd_AutoVol	300	high	0xca 0xfffffffc 0xfffffffe 0x7fffffff 0x80000000	9/9	no
+4527fc	390	03fa8	func_03FA8	3d8	high	0x1a 0x3c 0x7fffffff 0x400 0x40	4/4	no
+452b8c	58	04380	func_04380	4c	high	0x3c	1/1	yes
+452be4	30	045c0	snd_GetSharedRegister	2c	low		0/1	yes
+452c14	74	04618	func_04618	6c	high	0x1c	3/3	yes
+452c88	80	04684	func_04684	74	high	0x1d	3/3	yes
+452d08	c4	04774	func_04774	c4	low		0/0	yes
+452e2c	180	04838	func_04838	158	high	0x13	2/3	yes
+452fac	8	04a00	grain00_NULL	8	low		0/0	yes
+452fb4	8	04f00	grain02_XREF_ID	8	low		0/0	yes
+452fbc	8	04f08	grain03_XREF_NUM	8	low		0/0	yes
+452fc4	140	04f10	grain04_LFO_SETTINGS	128	high	0x7ff 0xffffff	1/3	yes
+453104	8	05038	grain20_CONTROL_NULL	8	low		0/0	yes
+45310c	8	05040	grain21_LOOP_START	8	low		0/0	yes
+453114	a0	05048	grain22_LOOP_END	90	medium	0x15	0/0	yes
+4531b4	98	050d8	grain23_LOOP_CONTINUE	9c	high	0x9 0x16	0/0	yes
+45324c	8	05174	grain24_STOP	8	low		0/0	yes
+453254	48	0517c	func_0517C	44	low		0/0	yes
+45329c	e8	051c0	grain25_RAND_PLAY	110	high	0xa	2/2	no
+453384	40	052d0	grain26_RAND_DELAY	4c	high	0xffffff	1/1	yes
+45360c	9c	0531c	grain27_RAND_PB	c8	high	0x64 0xffff 0x7fff	1/1	yes
+4536a8	68	053e4	grain28_PB	78	medium	0x7f	0/0	yes
+453710	68	0545c	grain29_ADD_PB	84	high	0xffff8000 0x7fff 0x7f	0/0	yes
+453778	38	054e0	grain30_SET_REGISTER	3c	low		0/0	yes
+4537b0	84	0551c	grain31_SET_REGISTER_RAND	94	medium		1/1	yes
+453834	58	055b0	grain32_INC_REGISTER	70	high	0x80 0x7f	0/0	yes
+45388c	58	05620	grain33_DEC_REGISTER	70	medium	0xffffff80	0/0	yes
+4538e4	bc	05690	grain34_TEST_REGISTER	c4	low		0/0	yes
+4539a0	8	05754	grain35_MARKER	8	low		0/0	yes
+4539a8	f8	0575c	grain36_GOTO_MARKER	a8	high	0x23 0xb	0/0	no
+453aa0	13c	05804	grain37_GOTO_RANDOM_MARKER	fc	high	0x23 0xc	1/1	yes
+453bdc	48	05900	grain38_WAIT_FOR_ALL_VOICES	3c	low		0/0	yes
+453c24	b0	0593c	grain39_PLAY_CYCLE	cc	medium	0xd	0/0	yes
+453cd4	78	05a08	grain40_ADD_REGISTER	64	high	0xffffff80 0x80 0x7f	0/0	no
+453d70	38	05a6c	grain41_KEY_OFF_VOICES	38	medium		1/1	yes
+453da8	14	05adc	grain43_ON_STOP_MARKER	20	low		0/0	yes
+453dbc	5c	05afc	grain44_COPY_REGISTER	64	low		0/0	yes
+453e18	50	05b60	grain07_PLUGIN_MESSAGE	58	medium	0xffffff	0/0	yes
+453e68	1c8	05bb8	grain08_BRANCH	1f8	medium	0xffffff	0/1	yes
+454030	10c	060c0	grain06_STOPCHILDSOUND	124	high	0xffffff	3/3	yes
+45425c	30	061e4	grain10_UNKNOWN	30	medium	0x5f	0/0	yes
+45428c	74	06764	func_06764	7c	high		2/2	yes
+454300	110	06ad4	func_06AD4	154	high		2/2	no
+454410	74	06c28	func_06C28	94	high	0x2ac 0x356 0x168	0/0	yes
+454484	c0	06cbc	func_06CBC	cc	high	0x3b6 0x3b7 0x6	0/0	yes
+454f58	1d0	071e0	snd_StartSoundSystemEx	234	high	0x5f5e100 0x3e7 0xf 0x400 0xa	4/6	no
+4552d0	1c	021c4	lfo_wave_square	20	high	0xffff8001 0x7fff	0/0	yes
+4552ec	9c	021e4	lfo_wave_triangle	7c	high	0x600 0xfffe 0x200 0x7fff	0/0	no
+455388	50	02260	func_02260	58	high	0x3ff 0x400	0/0	yes
+4553d8	f4	022b8	lfo_wave_random	98	high	0x7fff 0x400	1/1	yes
+4558e8	d4	02350	lfo_start	98	high	0x7fff 0x100	1/3	yes
+455a68	b8	029ac	lfo_tick	9c	high	0xfffffffe 0x7fffffff	0/0	yes
+455ba4	2f4	097e0	func_097E0	2a8	high	0x32764253 0xffffff 0x200 0x100	0/0	no
+455f54	19c	09fa4	func_09FA4	11c	high	0x2044494d 0x5b	1/3	no
+456474	e8	0a250	func_0A250	e0	high	0x200	3/3	no
+456adc	6c	0ba74	func_0BA74	68	high	0xf9 0x93	0/0	yes
+456dcc	114	0bb84	func_0BB84	198	medium	0x6b6c4253	0/0	yes
+456ee0	ec	0bd1c	snd989_export105	138	medium	0x6b6c4253	0/1	yes
+456fcc	130	0be54	snd_PlaySoundByNameVolPanPMPB	1b0	medium	0x6b6c4253	0/1	yes
+4570fc	50	0c060	snd_StopSound	50	high	0x500	3/3	yes
+45714c	64	0c0b0	snd989_export25	4c	medium		1/1	yes
+4571b0	a8	0c1d4	snd989_export32	94	high	0x501	2/2	yes
+457380	12c	0c268	snd_SetSoundParams	108	high	0x1e 0xfffffffe 0x7fffffff	3/3	yes
+4574ac	90	0c490	snd989_export37	90	high	0x503	3/3	yes
+45753c	a8	0c664	snd989_export115	74	high	0x507	3/3	yes
+4575e4	a8	0c6d8	snd989_export116	74	high	0x508	3/3	yes
+45768c	a8	0c7ac	snd989_export39	8c	high	0x50a	3/3	yes
+457734	4c	0c838	snd989_export27	a0	high	0x50b	4/4	yes
+457780	4c	0c8d8	snd989_export28	a0	high	0x50c	4/4	yes
+4577cc	f0	0c978	snd989_export30	ec	high	0x50d 0x6b6c4253	3/3	no
+457b9c	2fc	0b960	func_0B960	114	high	0x4000 0x8000	0/0	no

@@ -39,11 +39,10 @@ def main():
         if '--verify' in sys.argv:
             here = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                 'match.py')
-            r = subprocess.run([sys.executable, here, module],
+            r = subprocess.run([sys.executable, here, module, '--check'],
                                capture_output=True, text=True)
-            print('  ' + r.stdout.strip().replace('\n', '\n  '))
-            if r.returncode or f'{len(done)} match ({size} bytes), 0 do not' \
-                    not in r.stdout:
+            print('  ' + '\n  '.join(r.stdout.strip().split('\n')[-2:]))
+            if r.returncode:
                 failed = True
                 print('  the committed list does not agree', r.stderr[-300:])
     sys.exit(failed)

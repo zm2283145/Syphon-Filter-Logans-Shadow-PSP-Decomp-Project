@@ -164,9 +164,9 @@ void func_003749DC(void) {
 extern char D_005E896C[];
 extern char func_00374AD4[];
 s32 func_005BD1BC(s32);
-s32 func_005BD274(void *, void *, s32);
+s32 sceKernelCreateCallback(void *, void *, s32);
 void func_00374B1C(s32 arg0) {
-    func_005BD1BC(func_005BD274(D_005E896C, func_00374AD4, 0));
+    func_005BD1BC(sceKernelCreateCallback(D_005E896C, func_00374AD4, 0));
 }
 
 extern char D_00676A40[];

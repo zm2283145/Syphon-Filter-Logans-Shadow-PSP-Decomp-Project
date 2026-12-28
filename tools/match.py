@@ -5,6 +5,7 @@
     python3 tools/match.py ls --show 228A24   print one side by side
     python3 tools/match.py ls --flags "-O2"   try other flags
     python3 tools/match.py ls --save          write config/ls/matched.tsv
+    python3 tools/match.py ls --check         fail if matched.tsv is out of date
     python3 tools/match.py ls --object x.o    compare any ELF32 MIPS object
 
 A function matches only if its size and every word agree, every relocation has
@@ -120,10 +121,11 @@ def main():
     ap.add_argument('--show')
     ap.add_argument('--flags')
     ap.add_argument('--save', action='store_true')
+    ap.add_argument('--check', action='store_true')
     ap.add_argument('--object', action='append')
     args = ap.parse_args()
-    if args.save and (args.flags or args.object):
-        ap.error('--save only works with the sources and flags in units.json')
+    if (args.save or args.check) and (args.flags or args.object):
+        ap.error('--save and --check only work with the sources and flags in units.json')
     t = Target(args.module)
     objects = args.object or [unit_object(args.module, u, args.flags)
                               for u in units(args.module)]
@@ -147,12 +149,17 @@ def main():
                 show(t, addr, cf)
     size = sum(t.by_addr[a].end - a for a in good)
     print(f'{args.module}: {len(good)} match ({size} bytes), {bad} do not')
+    table = path('config', args.module, 'matched.tsv')
+    text = 'address\tsize\tname\n' + ''.join(
+        f'{a:06x}\t{t.by_addr[a].end - a:x}\t{good[a]}\n' for a in sorted(good))
     if args.save:
-        with open(path('config', args.module, 'matched.tsv'), 'w',
-                  newline='\n') as fh:
-            fh.write('address\tsize\tname\n')
-            for a in sorted(good):
-                fh.write(f'{a:06x}\t{t.by_addr[a].end - a:x}\t{good[a]}\n')
+        with open(table, 'w', newline='\n') as fh:
+            fh.write(text)
+    if args.check:
+        with open(table) as fh:
+            same = fh.read() == text
+        print('matched.tsv is ' + ('up to date' if same else 'out of date'))
+        sys.exit(not same)
     sys.exit(bool(bad))
 
 

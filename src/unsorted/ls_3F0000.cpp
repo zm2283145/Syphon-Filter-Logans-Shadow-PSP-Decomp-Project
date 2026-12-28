@@ -153,14 +153,14 @@ extern char D_00664B78[];
 extern char D_00664B88[];
 extern char func_003F79C4[];
 s32 func_005BD0D4(s32, s32);
-s32 func_005BD274(void *, void *, s32);
+s32 sceKernelCreateCallback(void *, void *, s32);
 void *func_003F7A24(S3F7A24 *self) {
     s32 temp_v0;
 
     self->unk0 = (void *)D_00664B78;
     D_00628EE4 = self;
     self->unk0 = (void *)D_00664B88;
-    temp_v0 = func_005BD274(D_005ECE64, func_003F79C4, 0);
+    temp_v0 = sceKernelCreateCallback(D_005ECE64, func_003F79C4, 0);
     self->unk14 = temp_v0;
     self->unk8 = func_005BD0D4(-1, temp_v0);
     self->unk20 = 1;

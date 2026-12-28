@@ -33,7 +33,7 @@ void func_0013A0F8(void);
 void func_0013A11C(void) { func_0013A0F8(); }
 
 void func_0013A830(void) {}
-void func_0013AB24(void) {}
+void cMachine_ShowLoadingMessage(void) {}
 
 void func_0013AF48(void *);
 struct S13AF68 { void *unk0; };

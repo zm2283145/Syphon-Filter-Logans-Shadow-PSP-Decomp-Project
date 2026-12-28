@@ -181,11 +181,12 @@ u16 func_003B5084(S3B5084 *self) { return ((S3B5084_0 *)func_003B4B7C(self->unk0
 void func_003B45B0(void *, void *);
 void func_003B50D8(void *self) { func_003B45B0(D_00628A7C, self); }
 
+struct cScriptInterpreter;
+void cScriptInterpreter_ExecuteInitCode(cScriptInterpreter *self);
 void *func_003B4754(void *);
-void func_003B0134(void *);
 struct S3B51C8 { void *unk0; };
 s32 func_003B51C8(S3B51C8 *self) {
-    func_003B0134(func_003B4754(self->unk0));
+    cScriptInterpreter_ExecuteInitCode((cScriptInterpreter *)func_003B4754(self->unk0));
     return 0;
 }
 
@@ -216,7 +217,6 @@ cGOBJ *nGobjManager_LookupGOBJ(const cObjectId &id);
 void *cScriptInterpreter_findContext(cScriptInterpreter *self, const char *path);
 void cScriptInterpreter_scriptFileName(cScriptInterpreter *self, char *path, const char *name, const char *extension, s32);
 u8 cScriptInterpreter_LoadScript(cScriptInterpreter *self, const char *name, bool client);
-void cScriptInterpreter_ExecuteInitCode(cScriptInterpreter *self);
 s32 cScriptInterpreter_CallFunction(cScriptInterpreter *self, const char *name, s32 count, ...);
 u8 cScriptInterpreter_CheckAllReferences(cScriptInterpreter *self);
 u8 SymbolTable_loadScript(void *self, void *hog, const char *path);

@@ -5,7 +5,7 @@ Logan's Shadow shows. Addresses are in `LS.PRX`.
 
 ## What matches
 
-SNC 1.2.7503.0 with `-O2 -Xreg=2 -Xretpts=1` reproduces all 15,635 functions in
+SNC 1.2.7503.0 with `-O2 -Xreg=2 -Xretpts=1` reproduces all 15,776 functions in
 `config/ls/matched.tsv`. Nearly all are under 100 bytes, so they say little
 about larger code. The next section shows that this is probably **not** the
 exact original build.

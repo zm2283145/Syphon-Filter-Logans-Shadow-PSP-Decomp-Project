@@ -67,12 +67,12 @@ struct S3A72E8 {
     s32 unk1C;
     s32 unk20;
 };
-s32 func_005BD2CC(s32, s32);
-s32 func_005BD2E4(s32, s32, s32);
+s32 sceKernelSignalSema(s32, s32);
+s32 sceKernelWaitSema(s32, s32, s32);
 s32 func_003A72E8(S3A72E8 *self) {
-    func_005BD2E4(self->unk0, 1, 0);
+    sceKernelWaitSema(self->unk0, 1, 0);
     self->unk1C = self->unk1C + 1;
-    func_005BD2CC(self->unk0, 1);
+    sceKernelSignalSema(self->unk0, 1);
     self->unk14 = (self->unk14 + 1) % self->unk20;
     return 0;
 }
@@ -81,9 +81,9 @@ struct S3A7358 {
     PAD(0, 4);
     s32 unk4;
 };
-s32 func_005BD264(s32, s32);
+s32 sceKernelSetEventFlag(s32, s32);
 s32 func_003A7358(S3A7358 *self) {
-    func_005BD264(self->unk4, 3);
+    sceKernelSetEventFlag(self->unk4, 3);
     return 0;
 }
 
@@ -92,7 +92,7 @@ struct S3A73EC {
     s32 unk4;
 };
 void func_003A73EC(S3A73EC *self) {
-    func_005BD264(self->unk4, 1);
+    sceKernelSetEventFlag(self->unk4, 1);
 }
 
 }

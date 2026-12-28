@@ -465,17 +465,17 @@ void func_003A4CD8(void *);
 struct S3A52EC { void *unk0; };
 void func_003A52EC(S3A52EC *self) { func_003A4CD8(self->unk0); }
 
-void func_005BD11C(void *);
+void sceIoClose(void *);
 struct S3A7994 { void *unk0; };
-void func_003A7994(S3A7994 *self) { func_005BD11C(self->unk0); }
+void func_003A7994(S3A7994 *self) { sceIoClose(self->unk0); }
 
-void func_005BD104(void *);
+void sceIoRead(void *);
 struct S3A7A18 { void *unk0; };
-void func_003A7A18(S3A7A18 *self) { func_005BD104(self->unk0); }
+void func_003A7A18(S3A7A18 *self) { sceIoRead(self->unk0); }
 
-void func_005BD17C(void *);
+void sceIoLseek(void *);
 struct S3A7A34 { void *unk0; };
-void func_003A7A34(S3A7A34 *self) { func_005BD17C(self->unk0); }
+void func_003A7A34(S3A7A34 *self) { sceIoLseek(self->unk0); }
 
 void func_0042A344(void *);
 struct S3E6E70 { PAD(0, 0x380); void *unk380; };

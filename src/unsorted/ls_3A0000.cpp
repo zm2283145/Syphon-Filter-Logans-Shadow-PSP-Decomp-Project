@@ -317,11 +317,11 @@ struct S3A70B0 {
 };
 extern s32 D_0066D114;
 extern s32 D_0066D118;
-s32 func_005BD304(s32, s32);
+s32 sceKernelClearEventFlag(s32, s32);
 s32 func_003A70B0(S3A70B0 *self) {
     D_0066D114 = 0;
     D_0066D118 = 0;
-    func_005BD304(self->unk4, 0);
+    sceKernelClearEventFlag(self->unk4, 0);
     self->unk14 = 0;
     self->unk18 = 0;
     self->unk1C = 0;

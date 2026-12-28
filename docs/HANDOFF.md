@@ -10,8 +10,8 @@ Written 2026-12-27.
 
 | Module | Functions | Bytes |
 |---|---:|---:|
-| `ls` | 15,635 of 28,848 | 508,140 of 5,955,228 (8.53%) |
-| `ls_pvp` | 6,808 of 31,405 | 192,812 of 6,179,676 (3.12%) |
+| `ls` | 15,776 of 28,848 | 534,512 of 5,955,228 (8.98%) |
+| `ls_pvp` | 6,950 of 31,405 | 219,224 of 6,179,676 (3.55%) |
 
 - Most matches are very small functions. A script proposed their C from a few
   shapes. Parameter and return types are guesses wherever the code does not

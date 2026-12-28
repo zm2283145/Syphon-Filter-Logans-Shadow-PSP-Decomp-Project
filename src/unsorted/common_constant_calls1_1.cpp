@@ -40,10 +40,4 @@ void func_00439438(void) {
     func_00437990((void *)2);
 }
 
-extern char D_005F3790[];
-void func_00439B18(void *);
-void func_00456ABC(void) {
-    func_00439B18(D_005F3790);
-}
-
 }

@@ -61,16 +61,16 @@ struct S3A5CF8 {
     s32 unk1C;
     s32 unk20;
 };
-s32 func_005BD2CC(s32, s32, s32);
-s32 func_005BD2E4(s32, s32, s32);
+s32 sceKernelSignalSema(s32, s32, s32);
+s32 sceKernelWaitSema(s32, s32, s32);
 s32 func_003A5CF8(S3A5CF8 *self, s32 arg1) {
     s32 temp_hi;
 
-    func_005BD2E4(self->unk4, 1, 0);
+    sceKernelWaitSema(self->unk4, 1, 0);
     temp_hi = (self->unk14 + 1) % self->unk20;
     self->unk1C = self->unk1C + 1;
     self->unk14 = temp_hi;
-    func_005BD2CC(self->unk4, 1, temp_hi);
+    sceKernelSignalSema(self->unk4, 1, temp_hi);
     return 0;
 }
 

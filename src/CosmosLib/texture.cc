@@ -23,8 +23,8 @@ void func_003F4D9C(S3F4D9C *self, s32 flags) {
     }
 }
 
-void func_005BD2BC(void);
-void func_003F4E78(void) { func_005BD2BC(); }
+void sceKernelGetSystemTimeLow(void);
+void func_003F4E78(void) { sceKernelGetSystemTimeLow(); }
 
 extern s32 D_00624594;
 s32 func_003F4FBC(void) { return D_00624594; }

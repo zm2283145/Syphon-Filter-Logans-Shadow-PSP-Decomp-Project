@@ -99,10 +99,10 @@ bool func_00025FB8(void *self) {
 }
 
 /* 0x028EB0 */
-void func_002DD4E4(void *);
+void nGobjManager_AddGOBJ(void *);
 void func_00028EB0(void *self, u8 enable) {
     if (enable) {
-        func_002DD4E4(self);
+        nGobjManager_AddGOBJ(self);
     }
 }
 
