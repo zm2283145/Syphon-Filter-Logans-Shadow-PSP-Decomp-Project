@@ -10,12 +10,18 @@ Written 2026-12-27.
 
 | Module | Functions | Bytes |
 |---|---:|---:|
-| `ls` | 11,645 of 28,848 | 270,616 of 5,955,228 (4.54%) |
-| `ls_pvp` | 4,839 of 31,405 | 81,524 of 6,179,676 (1.32%) |
+| `ls` | 15,776 of 28,848 | 534,512 of 5,955,228 (8.98%) |
+| `ls_pvp` | 6,950 of 31,405 | 219,224 of 6,179,676 (3.55%) |
 
-- Most matches are very small functions in `src/unsorted/common_*.cpp`. A
-  script proposed their C from a few shapes. Parameter and return types are
-  guesses wherever the code does not show them.
+- Most matches are very small functions. A script proposed their C from a few
+  shapes. Parameter and return types are guesses wherever the code does not
+  show them.
+- 4,878 of them are in 164 files with original names, such as
+  `src/SFGame/npc.cc`, because error messages in the game place that part of
+  the code there ([report-units.md](report-units.md)). The rest are in
+  `src/unsorted/`.
+- Omega Strain, an older game on the same engine, gives method names and logic:
+  [tos-comparison.md](tos-comparison.md).
 - Class names, virtual functions, script function names and object file
   boundaries are recovered: [classes.md](classes.md),
   [functions.md](functions.md).
@@ -45,6 +51,11 @@ python3 tools/progress.py --verify
 
 ## Next steps
 
+0. Settle the compiler build. 744 or more functions (268 KB) in `LS.PRX` have
+   unused stack slots that SNC 1.2.7503.0 always removes:
+   [compiler-evidence.md](compiler-evidence.md). Choose functions without such
+   slots until then.
+
 1. Find the cause of the unreachable `b .`. See
    [compiler-evidence.md](compiler-evidence.md).
 2. Support C++ names in `match.py`, so that real classes and destructors can be
@@ -52,14 +63,16 @@ python3 tools/progress.py --verify
 3. Rebuild whole source files. `config/ls/objects.tsv` lists the functions of
    each original object. Functions that only match together with their callers
    need this.
-4. Move functions from `src/unsorted/` into files named after their classes.
+4. Find out how the engine's list iterators were written. What was tried
+   on `cHogList::Get` is in [tos-comparison.md](tos-comparison.md).
 5. Support constants and strings that the compiler places in its own data
    section.
-6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,171 of
-   the 16,637 names used in `src/`.
+6. Carry more matches to `ls_pvp`: `carry.py` finds an address for only 7,101 of
+   the 16,128 names used in `src/`.
 
 ## Open decisions
 
-- The exact SNC build and flags. The Dark Mirror project tracks this.
+- The exact SNC build. 1.2.7503.0 is probably not it. The Dark Mirror project
+  tracks this.
 - Whether original class and script names may be used as function names where
   only the class and slot are known.
