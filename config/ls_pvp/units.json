@@ -138,5 +138,57 @@
   {
     "source": "src/unsorted/common_virtual_calls.cpp",
     "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/handler.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/tick.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/voice.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/volume.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/hardware.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/api.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/glide.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/sound.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/system.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/lfo.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/bank.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/control.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
+  },
+  {
+    "source": "src/989snd/envelope.cpp",
+    "flags": "-O2 -Xreg=2 -Xretpts=1"
   }
 ]

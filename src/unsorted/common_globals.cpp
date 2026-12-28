@@ -550,8 +550,6 @@ s32 func_003F458C(void) { return D_00624594; }
 s32 func_003F4FBC(void) { return D_00624594; }
 
 extern s32 D_006258C0;
-s32 func_0044E008(void) { return D_006258C0; }
-
 extern s32 D_00625094;
 s32 func_0051F7EC(void) { return D_00625094; }
 
