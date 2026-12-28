@@ -1,6 +1,7 @@
 /* Functions between 0x060000 and 0x070000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -465,6 +466,39 @@ void func_0006FFC8(S6FFC8 *self) {
     temp_a0 = self->unk40;
     entry = &temp_a0->unkC[16];
     ((void (*)(void *))entry->func)((char *)temp_a0 + entry->adjust);
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S616B0_1;
+struct S616B0;
+struct S616B0_2;
+struct S616B0_1 : Virtuals<void, 30> {
+    virtual void v31();
+    virtual void v32();
+    virtual void v33(void *, s32);
+    virtual void v34(void *, s32);
+};
+struct S616B0 { PAD(0, 0x1200); void *unk1200; };
+struct S616B0_2 { PAD(0, 4); u8 unk4; PAD(5, 7); u8 unk7; };
+extern S616B0 D_00676A40;
+S616B0_1 *func_002DE1D8(void);
+void func_003FB770(void *);
+void func_003FE7A0(void *, f32);
+void func_003FF18C(void *);
+void func_000616B0(S616B0_2 *self) {
+    if (self->unk4 || self->unk7) {
+        S616B0_1 *value = func_002DE1D8();
+        value->v31();
+        func_003FF18C(&D_00676A40);
+        func_003FE7A0(&D_00676A40, -1.0f);
+        func_003FB770((char *)&D_00676A40 + 0x10);
+    }
 }
 
 }

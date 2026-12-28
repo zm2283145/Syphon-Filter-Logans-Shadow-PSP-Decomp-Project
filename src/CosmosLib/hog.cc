@@ -159,3 +159,36 @@ void func_002F32B8(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+extern void *D_00628A68;
+void *func_002F3150(void *, void *);
+s32 func_002F3348(void *, void *, void *);
+s32 func_002F35A0(void *, void *, void *, s32, s32);
+s32 func_0043C49C(void *, s32);
+s32 func_002F3210(void *self, void *arg1, s32 arg2, s32 arg3) {
+    void *value3 = func_002F3150(self, arg1);
+    s32 result;
+    if (value3) {
+        s32 value6 = func_0043C49C(arg1, 0x5C);
+        void *value;
+        if (value6) {
+            s32 value2 = value6 + 1;
+            value = (void *)value2;
+        } else {
+            value = arg1;
+        }
+        s32 value4 = func_002F3348(D_00628A68, value, value3);
+        result = value4;
+    } else {
+        s32 value5 = func_002F35A0(D_00628A68, arg1, 0, arg2, arg3);
+        result = value5;
+    }
+    return result;
+}
+
+}

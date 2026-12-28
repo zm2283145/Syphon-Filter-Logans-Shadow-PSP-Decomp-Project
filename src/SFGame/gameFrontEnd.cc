@@ -351,3 +351,165 @@ s32 func_00063B00(S63B00 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S5EFF0;
+struct S5EFF0 {
+    void *unk0;
+    s8 unk4;
+    s8 unk5;
+    PAD(6, 7);
+    s8 unk7;
+    s8 unk8;
+    s8 unk9;
+    s8 unkA;
+    s8 unkB;
+    s8 unkC;
+    s8 unkD;
+    s8 unkE;
+    s8 unkF;
+    s8 unk10;
+    s8 unk11;
+    PAD(0x12, 0x18);
+    s32 unk18;
+    s32 unk1C;
+    s8 unk20;
+    PAD(0x21, 0x24);
+    s32 unk24;
+    s32 unk28;
+    s32 unk2C;
+    s32 unk30;
+    PAD(0x34, 0x44);
+    s32 unk44;
+    PAD(0x48, 0x24A);
+    s8 unk24A;
+    PAD(0x24B, 0x24C);
+    s32 unk24C;
+    s32 unk250;
+    s32 unk254;
+    s8 unk258;
+    PAD(0x259, 0x25C);
+    s32 unk25C;
+    s32 unk260;
+    s32 unk264;
+    s8 unk268;
+    PAD(0x269, 0x26C);
+    s32 unk26C;
+    PAD(0x270, 0x48C);
+    s32 unk48C;
+    s8 unk490;
+};
+extern char D_005C3950[];
+extern char D_0062F9F4[];
+extern void *D_0062FA20;
+void cHogFile_ctor(void *);
+void func_0005EFD4(void *);
+void func_0022C040(void *, void *, void *);
+S5EFF0 *func_0005EFF0(S5EFF0 *self) {
+    self->unk0 = D_0065DA60;
+    D_00628ED4 = self;
+    self->unk0 = D_0062F9F4;
+    self->unk4 = 0;
+    self->unk5 = 0;
+    self->unk7 = 0;
+    self->unk8 = 0;
+    self->unk9 = 0;
+    self->unkA = 0;
+    self->unkB = 0;
+    self->unkC = 0;
+    self->unkD = 0;
+    self->unkE = 0;
+    self->unkF = 0;
+    self->unk10 = 0;
+    self->unk11 = 0;
+    self->unk18 = 4;
+    self->unk1C = 9;
+    self->unk20 = 0;
+    self->unk2C = 0;
+    self->unk28 = 0;
+    self->unk24 = 0;
+    self->unk30 = 1;
+    func_0005EFD4((char *)self + 0x34);
+    self->unk44 = 0;
+    self->unk24A = 0;
+    self->unk24C = 0;
+    self->unk250 = -1;
+    self->unk254 = 0;
+    self->unk258 = 0;
+    self->unk25C = 0;
+    self->unk260 = 0;
+    self->unk264 = 0;
+    self->unk268 = 0;
+    self->unk26C = 0;
+    cHogFile_ctor((char *)self + 0x2B0);
+    self->unk48C = 0;
+    self->unk490 = 0;
+    func_0022C040(D_0062FA20, D_005C3950, 0);
+    return self;
+}
+
+struct S5F1A4;
+struct S5F1A4_1;
+struct S5F1A4 { PAD(0, 0x1200); void *unk1200; };
+struct S5F1A4_1 { PAD(0, 0x268); u8 unk268; PAD(0x269, 0x26C); s32 unk26C; s32 unk270[1]; };
+extern S5F1A4 D_00676A40;
+void func_003F23EC(void *, s32, s32);
+s32 func_0005F1A4(S5F1A4_1 *self) {
+    if (!self->unk268) {
+        return 0;
+    }
+    for (s32 i = 0; i < self->unk26C; i++) {
+        func_003F23EC(D_00676A40.unk1200, self->unk270[i], 0);
+        self->unk270[i] = -1;
+    }
+    self->unk268 = 0;
+    self->unk26C = 0;
+    return 1;
+}
+
+struct S62C60_1;
+struct S62C60;
+struct S62C60_1 { char unk0[4]; };
+struct S62C60 { PAD(0, 0x254); s32 unk254; };
+void func_00451330(void *);
+void func_0045138C(void *, s32);
+void func_004515A4(s32);
+void func_004515C0(s32);
+void func_00062C60(S62C60 *self, u8 arg1) {
+    S62C60_1 local;
+    if (self->unk254) {
+        func_00451330(&local);
+        s32 value = self->unk254;
+        if (arg1) {
+            func_004515A4(value);
+        } else {
+            func_004515C0(value);
+        }
+        func_0045138C(&local, 2);
+    }
+}
+
+struct S63388_1;
+struct S63388;
+struct S63388_1 { s8 unk0; };
+struct S63388 { PAD(0, 0x84); S63388_1 unk84; };
+extern char D_005C3BFC[];
+extern S63388 *D_00628EC8;
+void func_002EAC50(void *, void *);
+void func_002EACF0(void *, void *, s32);
+void func_00063388(void *self) {
+    if (self) {
+        S63388_1 *value = &D_00628EC8->unk84;
+        if (value && value->unk0) {
+            func_002EACF0(self, value, 0);
+        } else {
+            func_002EAC50(self, D_005C3BFC);
+        }
+    }
+}
+
+}

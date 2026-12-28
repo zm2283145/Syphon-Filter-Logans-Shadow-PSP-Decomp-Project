@@ -122,3 +122,33 @@ s32 func_00282430(s32 arg0, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S281EB0_1;
+struct S281EB0;
+struct S281EB0_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S281EB0 { S281EB0_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_00281EB0(S281EB0 *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+struct S282448;
+struct S282448 { char unk0[16]; };
+extern char D_005E1514[];
+extern char D_00613388[];
+void func_002D712C(void *);
+void func_003ED944(void *, s32, void *, ...);
+void func_00282448(s32 arg0, s32 arg1) {
+    S282448 local;
+    func_003ED944(&local, 0x10, D_005E1514, arg1 * 6 + (s32)((char *)D_00613388 - 6));
+    func_002D712C(&local);
+}
+
+}

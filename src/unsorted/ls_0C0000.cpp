@@ -1,6 +1,7 @@
 /* Functions between 0x0C0000 and 0x0D0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -528,6 +529,32 @@ void func_000CF028(SCF028 *self) {
         func_0036FB1C(temp_a0);
     }
     func_000CEED8((SCEED8 *)self);
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SC99FC;
+struct SC99FC_3;
+struct SC99FC_2;
+struct SC99FC_1;
+struct SC99FC { s32 unk0; };
+struct SC99FC_3 { PAD(0, 8); u8 unk8; PAD(9, 0x14); };
+struct SC99FC_2 : Virtuals<SC99FC_3, 64> { virtual void v65(void *); };
+struct SC99FC_1 { PAD(0, 0x1C); SC99FC_2 *unk1C; };
+extern s32 D_0067A184;
+void func_000C9998(SC99FC_1 *self);
+SC99FC *func_00384D34(void *);
+s32 func_000C99FC(s32 self, void *arg1) {
+    if (func_00384D34(arg1)->unk0 == D_0067A184) {
+        func_000C9998((SC99FC_1 *)self);
+        return 1;
+    }
+    return 0;
 }
 
 }

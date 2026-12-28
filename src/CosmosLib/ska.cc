@@ -1721,3 +1721,63 @@ void func_003DA3E4(s32 arg0) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3C35F4;
+struct S3C36A4 {
+    s32 unk0;
+};
+s32 operator_new_tracked(s32, s32, void *, s32);
+void func_003C36A4(s32 arg0, S3C36A4 *arg1, s32 arg2, s32 arg3, u8 arg4) {
+    s32 temp_s3;
+    s32 temp_v0;
+    s32 var_s3;
+
+    temp_s3 = arg4;
+    if (func_00384A50(arg2) != 0) {
+        if (temp_s3 == 0 || (var_s3 = arg1->unk0, var_s3 == 0)) {
+            var_s3 = 0;
+            temp_v0 = operator_new_tracked(0xC, 0, D_005EC38C, 0xAA2);
+            if (temp_v0 != 0) {
+                (s32)func_003C35F4((S3C35F4 *)temp_v0);
+                var_s3 = temp_v0;
+            }
+            arg1->unk0 = var_s3;
+        }
+        if (var_s3 != 0) {
+            func_003C3658(var_s3, arg2, arg3);
+        }
+    } else if (temp_s3 == 0) {
+        arg1->unk0 = 0;
+    }
+}
+
+struct S3CEDEC;
+struct S3CEE90 {
+    s32 unk0;
+};
+void *func_003CEE90(S3CEE90 *self) {
+    self->unk0 = 0;
+    (s32)func_003CEDEC((S3CEDEC *)((char *)self + 4));
+    return self;
+}
+
+struct S3D0E50;
+struct S3D0EA8 {
+    PAD(0, 4);
+    void *unk4;
+    f32 unk8;
+};
+extern char D_00653D20[];
+void *func_003D0EA8(S3D0EA8 *self, s32 arg1, s32 arg2, f32 fparg0) {
+    (s32)func_003D0E50((S3D0E50 *)self, 1);
+    self->unk4 = (void *)D_00653D20;
+    self->unk8 = fparg0;
+    return self;
+}
+
+}

@@ -1,6 +1,8 @@
 /* Functions between 0x2A0000 and 0x2B0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
+#include "inline.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -330,6 +332,73 @@ void func_002AFD88(S2AFD88 *self, s32 arg1) {
             ((s32 (*)(void *, void *, s32, s32))entry->func)((char *)((S2AFD88_1 *)D_006794E0) + entry->adjust, self, 8, 0x1D);
         }
     }
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+void func_002A3CF8(void *, f32);
+void func_002A3DB0(void *, f32);
+void func_002A3F28(void *, f32);
+void func_002A3FF8(void *);
+void func_002A42D8(void *self, f32 f0, f32 f1) {
+    func_002A3CF8(self, f1);
+    func_002A3DB0(self, f1);
+    func_002A3F28(self, f1);
+    func_002A3FF8(self);
+}
+
+struct S2A49D0_1;
+struct S2A49D0;
+struct S2A49D0_1 { s32 unk0; u8 unk4; PAD(5, 0x54); };
+struct S2A49D0 : Virtuals<S2A49D0_1, 5> {
+    virtual void v6(f32);
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+};
+void func_002A49D0(S2A49D0 *self, u8 arg1) {
+    if (notEqual(self->unk0 & 0x20, 0) && !self->unk4) {
+        self->v6(0.0f);
+    }
+    if (arg1) {
+        self->v11();
+        self->v12();
+    }
+    self->unk4 = 0;
+}
+
+struct S2A4A94_1;
+struct S2A4A94;
+struct S2A4A94_1 { s32 unk0; PAD(4, 0x54); };
+struct S2A4A94 : Virtuals<S2A4A94_1, 1> { virtual void v2(s32); };
+void func_002A4A94(S2A4A94 *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1 + 0x20);
+    }
+}
+
+struct S2A4AE8_1;
+struct S2A4AE8;
+struct S2A4AE8_1 { s32 unk0; PAD(4, 0x54); };
+struct S2A4AE8 : Virtuals<S2A4AE8_1, 1> { virtual void v2(s32); };
+void func_002A4AE8(S2A4AE8 *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1);
+    }
+}
+
+struct S2A7DA8;
+struct S2A7DA8 { PAD(0, 4); f32 unk4; f32 unk8; };
+void func_002A7DA8(S2A7DA8 *self, f32 f0) {
+    self->unk4 = self->unk4 + (f0 - self->unk8);
 }
 
 }

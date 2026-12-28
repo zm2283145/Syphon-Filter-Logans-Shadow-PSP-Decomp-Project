@@ -1,6 +1,7 @@
 /* Functions between 0x250000 and 0x260000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "virtual.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -514,6 +515,54 @@ s32 func_0025B2C4(S25B2C4 *self) {
         return (self->unk28_s8 & 8) != 0;
     }
     return 0;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S254ABC_1;
+struct S254ABC;
+struct S254ABC_1 { PAD(0, 0xB8); s32 unkB8; };
+struct S254ABC { S254ABC_1 *unk0; };
+void func_002476A0(void *, s32);
+void func_00254ABC(S254ABC *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0(self, arg1);
+    }
+}
+
+struct S2569F0_2;
+struct S2569F0_1;
+struct S2569F0_3;
+struct S2569F0_4;
+struct S2569F0_5;
+struct S2569F0;
+struct S2569F0_2 { PAD(0, 0x1C); s32 unk1C; };
+struct S2569F0_1 { PAD(0, 0xA14); S2569F0_2 *unkA14; };
+struct S2569F0_3 { PAD(0, 0xC); };
+struct S2569F0_4 : Virtuals<S2569F0_3, 40> { virtual void v41(s32); };
+struct S2569F0_5 : Virtuals<S2569F0_4, 26> { virtual void v68(s32); };
+struct S2569F0 : S2569F0_5 { S2569F0_1 *unk10; };
+void func_002569F0(S2569F0 *self, u8 arg1) {
+    func_002476A0(self, arg1);
+    if (self->unk10->unkA14->unk1C == 3) {
+        self->v68(0);
+        self->v41(1);
+    }
+}
+
+struct S256A68_1;
+struct S256A68;
+struct S256A68_1 : Virtuals<void, 21> { virtual void v22(s32, s32); };
+struct S256A68 { s32 unk0; S256A68_1 *unk4; PAD(8, 0x1C); s32 unk1C; };
+void func_00256A68(S256A68 *self) {
+    if (self->unk1C > 0) {
+        self->unk4->v22(self->unk0, 0);
+    }
 }
 
 }

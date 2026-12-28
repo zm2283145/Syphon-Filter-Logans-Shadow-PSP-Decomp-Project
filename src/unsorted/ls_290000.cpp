@@ -1,6 +1,8 @@
 /* Functions between 0x290000 and 0x2A0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "types.h"
+#include "virtual.h"
+#include "inline.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -207,6 +209,152 @@ void *func_0029F2E4(S29F2E4 *self, S29F2E4_1 *arg1) {
     } while (var_a2 < 1);
     self->unk8 = -1.0f;
     return self;
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S290EF8_1;
+struct S290EF8;
+struct S290EF8_1 { PAD(0, 0x18); };
+struct S290EF8 : Virtuals<S290EF8_1, 2> { virtual void v3(s32, s32); };
+void func_00290EF8(S290EF8 *self, s32 arg1) {
+    self->v3(arg1, arg1);
+}
+
+struct S299C70;
+struct S299C70 { s32 unk0; PAD(4, 8); f32 unk8; f32 unkC; };
+void func_00299C70(S299C70 *self) {
+    if (notEqual(self->unk0 & 2, 0)) {
+        self->unkC = self->unk8;
+    }
+}
+
+struct S29C6B0_1;
+struct S29C6B0;
+struct S29C6B0_1 { s32 unk0; u8 unk4; PAD(5, 0x1C); };
+struct S29C6B0 : Virtuals<S29C6B0_1, 5> {
+    virtual void v6(f32);
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+};
+void func_0029C6B0(S29C6B0 *self, u8 arg1) {
+    if (notEqual(self->unk0 & 0x20, 0) && !self->unk4) {
+        self->v6(0.0f);
+    }
+    if (arg1) {
+        self->v11();
+        self->v12();
+    }
+    self->unk4 = 0;
+}
+
+struct S29C754_1;
+struct S29C754;
+struct S29C754_1 { s32 unk0; u8 unk4; PAD(5, 0x54); };
+struct S29C754 : Virtuals<S29C754_1, 5> {
+    virtual void v6(f32);
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+};
+void func_0029C754(S29C754 *self, u8 arg1) {
+    if (notEqual(self->unk0 & 0x20, 0) && !self->unk4) {
+        self->v6(0.0f);
+    }
+    if (arg1) {
+        self->v11();
+        self->v12();
+    }
+    self->unk4 = 0;
+}
+
+struct S29F264;
+struct S29F264_2;
+struct S29F264_1;
+struct S29F264 {
+    PAD(0, 0x1130);
+    void *unk1130;
+    PAD(0x1134, 0x1140);
+    void *unk1140;
+    s32 unk1144;
+    void *unk1148;
+};
+struct S29F264_2 { PAD(0, 4); void *unk4; };
+struct S29F264_1 { S29F264_2 *unk0; };
+extern char D_00660340[];
+extern char D_00660370[];
+void func_0029E5B8(void *, void *);
+S29F264 *func_0029F264(S29F264 *self, S29F264_1 *arg1) {
+    func_0029E5B8(self, arg1);
+    self->unk1130 = D_00660340;
+    self->unk1148 = 0;
+    self->unk1144 = 0;
+    self->unk1140 = arg1;
+    if (arg1) {
+        S29F264_2 *value = arg1->unk0;
+        if (value) {
+            self->unk1148 = value;
+            value->unk4 = (char *)self + 0x1140;
+            arg1->unk0 = (S29F264_2 *)((char *)self + 0x1140);
+        } else {
+            arg1->unk0 = (S29F264_2 *)((char *)self + 0x1140);
+        }
+        self->unk1140 = arg1;
+    }
+    self->unk1130 = D_00660370;
+    return self;
+}
+
+struct S29F478_1;
+struct S29F478;
+struct S29F478_1 { s32 unk0; PAD(4, 0x1C); };
+struct S29F478 : Virtuals<S29F478_1, 1> { virtual void v2(s32); };
+void func_0029F478(S29F478 *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1 + 0xC);
+    }
+}
+
+struct S29F4CC_1;
+struct S29F4CC;
+struct S29F4CC_1 { s32 unk0; PAD(4, 0x1C); };
+struct S29F4CC : Virtuals<S29F4CC_1, 1> { virtual void v2(s32); };
+void func_0029F4CC(S29F4CC *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1);
+    }
+}
+
+struct S29F6E8_1;
+struct S29F6E8;
+struct S29F6E8_1 { s32 unk0; PAD(4, 0x54); };
+struct S29F6E8 : Virtuals<S29F6E8_1, 1> { virtual void v2(s32); };
+void func_0029F6E8(S29F6E8 *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1 + 0x20);
+    }
+}
+
+struct S29F73C_1;
+struct S29F73C;
+struct S29F73C_1 { s32 unk0; PAD(4, 0x54); };
+struct S29F73C : Virtuals<S29F73C_1, 1> { virtual void v2(s32); };
+void func_0029F73C(S29F73C *self, s32 arg1) {
+    if (notEqual(self->unk0 & 4, 0)) {
+        self->v2(arg1);
+    }
 }
 
 }

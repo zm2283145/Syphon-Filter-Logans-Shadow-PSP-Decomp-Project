@@ -513,3 +513,32 @@ void func_000AFD24(s32 arg0, f32 fparg0) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SAB7C0;
+struct SAB7C0 { PAD(0, 0x50); u8 unk50; };
+void func_000AB718(SAB7C0 *);
+bool func_000AB7C0(SAB7C0 *self, void *arg, s32 a, s32 b) {
+    if (a == 0x23 && b == 1) {
+        func_000AB718(self);
+    }
+    return true;
+}
+
+struct SAC4A0;
+struct SAC4A0 { s32 unk0; PAD(4, 0x1C); };
+extern SAC4A0 D_00608048[];
+SAC4A0 *func_000AC4A0(void *self, s32 key) {
+    for (SAC4A0 *p = D_00608048; p->unk0 != -1; p++) {
+        if (p->unk0 == key) {
+            return p;
+        }
+    }
+    return 0;
+}
+
+}

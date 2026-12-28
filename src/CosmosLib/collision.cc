@@ -1,6 +1,7 @@
 /* Functions placed here because error messages in the game name this file.
    See docs/report-units.md for how certain that is. */
 #include "script.h"
+#include "virtual.h"
 
 /* Havok frees an object through its memory manager's virtual table. */
 class HkMemory {
@@ -433,6 +434,44 @@ extern char D_00622CF0[];
 s32 func_003AC588(void *, void *, void *);
 void func_002B24C4(void) {
     D_00613B40 = func_003AC588(D_005E2360, D_00613B44, D_00622CF0);
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2AE110_2;
+struct S2AE110_1;
+struct S2AE110;
+struct S2AE110_2 { s32 unk0; };
+struct S2AE110_1 { s32 unk0; S2AE110_2 unk4; };
+struct S2AE110 { s32 unk0; S2AE110_1 unk4; };
+extern S2AE110 *D_00613B20;
+extern s32 D_00613B24;
+extern s32 D_00613DE8;
+void func_002AE110(s32 arg0) {
+    S2AE110 *value = D_00613B20;
+    value->unk0 = value->unk0 | arg0;
+    S2AE110_1 *value2 = &value->unk4;
+    value2->unk0 = ((u32)D_00613B24 >> 8 & 0x3F0000) | 0x10000000;
+    S2AE110_2 *value3 = &value2->unk4;
+    value3->unk0 = (D_00613B24 & 0xFFFFFF) | 0x8000000;
+    D_00613DE8 = D_00613B24 | 0x40000000;
+}
+
+struct S2AE850_1;
+struct S2AE850;
+struct S2AE850_1 { PAD(0, 4); };
+struct S2AE850 : Virtuals<S2AE850_1, 2> { virtual s32 v3(); virtual void v4(); };
+void func_002AE5EC(void *, void *, void *, s32);
+void func_002AE850(void *self, void *arg1, S2AE850 *arg2, s32 arg3) {
+    if (arg2->v3()) {
+        func_002AE5EC(self, arg1, arg2, arg3);
+    }
+    arg2->v4();
 }
 
 }

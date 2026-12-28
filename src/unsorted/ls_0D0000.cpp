@@ -1,6 +1,7 @@
 /* Functions between 0x0D0000 and 0x0E0000 whose original file is not known,
    or that do not fit in it yet. */
 #include "script.h"
+#include "inline.h"
 
 /* Written from the PSP code with the help of m2c. Argument and variable names
    are not original. */
@@ -378,6 +379,78 @@ void func_000DC720(SDC720 *self, s32 arg1) {
         if (arg1 & 1) {
             func_003844E4(self);
         }
+    }
+}
+
+}
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SD0AE8_2;
+struct SD0AE8;
+struct SD0AE8_1;
+struct SD0AE8_2 { s32 unk0; };
+struct SD0AE8 {
+    s8 unk0;
+    PAD(1, 4);
+    s32 unk4;
+    s8 unk8;
+    PAD(9, 0xC);
+    f32 unkC;
+    f32 unk10;
+    f32 unk14;
+    f32 unk18;
+    f32 unk1C;
+    f32 unk20;
+    void *unk24;
+    void *unk28;
+};
+struct SD0AE8_1 {
+    u8 unk0;
+    PAD(1, 4);
+    s32 unk4;
+    u8 unk8;
+    PAD(9, 0xC);
+    f32 unkC;
+    f32 unk10;
+    f32 unk14;
+    f32 unk18;
+    f32 unk1C;
+    f32 unk20;
+    void *unk24;
+    void *unk28;
+};
+extern char D_005CE470[];
+s32 func_002D8290(void *);
+void func_0036E62C(void *, void *);
+void func_0036EB04(void *, void *);
+void func_000D0AE8(SD0AE8 *self, SD0AE8_1 *arg1) {
+    SD0AE8_2 local;
+    if (arg1) {
+        self->unk0 = arg1->unk0;
+        self->unk4 = arg1->unk4;
+        self->unk8 = arg1->unk8;
+        self->unkC = arg1->unkC;
+        self->unk10 = arg1->unk10;
+        self->unk14 = arg1->unk14;
+        self->unk18 = arg1->unk18;
+        void *value = self->unk24;
+        self->unk1C = arg1->unk1C;
+        self->unk20 = arg1->unk20;
+        func_0036EB04(value, arg1->unk24);
+        void *value3 = self->unk24;
+        void *value2;
+        if (notEqual(self->unk4 + 1, 0)) {
+            local.unk0 = self->unk4;
+            value2 = (void *)func_002D8290(&local);
+        } else {
+            value2 = (void *)D_005CE470;
+        }
+        func_0036E62C(value3, value2);
+        func_0036EB04(self->unk28, arg1->unk28);
     }
 }
 

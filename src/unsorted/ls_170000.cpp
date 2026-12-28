@@ -1266,3 +1266,32 @@ s32 func_0017FB6C(s32 arg0, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S172F34;
+struct S173338 {
+    PAD(0, 4);
+    s32 unk4;
+};
+void func_00173338(S173338 *self) {
+    s32 temp_a0;
+    s32 var_a2;
+    S173338 *var_a1;
+
+    var_a2 = 0;
+    var_a1 = self;
+    do {
+        temp_a0 = var_a1->unk4;
+        if (temp_a0 != 0) {
+            func_00172F34((S172F34 *)temp_a0);
+        }
+        var_a2 += 1;
+        var_a1 = (S173338 *)((char *)var_a1 + 4);
+    } while (var_a2 < 0x1C);
+}
+
+}

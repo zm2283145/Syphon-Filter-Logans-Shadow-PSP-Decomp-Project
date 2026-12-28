@@ -3,8 +3,10 @@
 
     python3 tools/carry.py ls ls_pvp
 
-Writes config/ls_pvp/c_symbols.txt.  This only proposes addresses.  A function
-counts as matched in the second module after tools/match.py has compared it.
+Writes config/ls_pvp/c_symbols.txt.  config/ls_pvp/pairs.tsv may add addresses
+that comparing the two modules leaves undecided.  This only proposes addresses.
+A function counts as matched in the second module after tools/match.py has
+compared it.
 """
 import collections
 import os
@@ -111,6 +113,12 @@ def main():
         sys.exit(__doc__)
     one, two = Side(sys.argv[1]), Side(sys.argv[2])
     pairs = pair(one, two)
+    extra = path('config', two.m.name, 'pairs.tsv')
+    if os.path.exists(extra):
+        with open(extra) as fh:
+            for line in fh.read().splitlines()[1:]:
+                a, b = (int(x, 16) for x in line.split('\t'))
+                pairs.setdefault(a, b)
     print(f'{sum(x in one.funcs for x in pairs)} of {len(one.funcs)} functions '
           f'and {sum(x not in one.funcs for x in pairs)} data addresses paired')
     known = {n: a for a, (n, _) in one.m.load_symbols().items()}

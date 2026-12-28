@@ -1466,3 +1466,60 @@ f32 func_0018B91C(S18B91C *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S17F848;
+struct S180A48;
+struct S180A48_1;
+struct S180A48 {
+    PAD(0, 4);
+    void *unk4;
+    PAD(8, 0x14);
+    s32 unk14;
+};
+struct S180A48_1 {
+    PAD(0, 0x24);
+    VEntry *unk24;
+};
+extern char D_0063F148[];
+void *func_00180A48(S180A48 *self, s32 arg1, S180A48_1 *arg2) {
+    VEntry *entry;
+
+    (s32)func_0017F848((S17F848 *)self, arg1);
+    self->unk4 = (void *)D_0063F148;
+    entry = &arg2->unk24[3];
+    self->unk14 = ((s32 (*)(void *))entry->func)((char *)arg2 + entry->adjust);
+    return self;
+}
+
+struct S17F848;
+struct S186B5C {
+    PAD(0, 4);
+    void *unk4;
+};
+void func_00186ACC(void *, s32, s32);
+void *func_00186B5C(S186B5C *self, s32 arg1, s32 arg2) {
+    (s32)func_0017F848((S17F848 *)self, arg2);
+    self->unk4 = (void *)D_0063E920;
+    func_00186ACC(self, arg1, arg2);
+    return self;
+}
+
+struct S17F848;
+struct S188834;
+struct S188894 {
+    PAD(0, 4);
+    void *unk4;
+};
+void *func_00188894(S188894 *self, s32 arg1, s32 arg2) {
+    (s32)func_0017F848((S17F848 *)self, arg2);
+    self->unk4 = (void *)D_0063EA78;
+    func_00188834((S188834 *)self, arg1, arg2);
+    return self;
+}
+
+}

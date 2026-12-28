@@ -66,3 +66,32 @@ s32 func_002BD124(S2BD124 *self, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2BCB08;
+struct S2BCB08 { char unk0[128]; };
+extern char D_005E2674[];
+extern char D_0067A170[];
+s32 func_002BC978(s32, void *, void *, void *);
+void func_003ED944(void *, s32, void *, ...);
+s32 func_002BCB08(s32 arg0, void *arg1, s32 arg2) {
+    S2BCB08 local;
+    func_003ED944(&local, 0x7F, D_005E2674, arg2, arg1);
+    return func_002BC978(arg0, &local, arg1, D_0067A170);
+}
+
+struct S2BCB68;
+struct S2BCB68 { char unk0[128]; };
+extern char D_005E2658[];
+extern char D_00678900[];
+s32 func_002BCB68(s32 arg0, void *arg1) {
+    S2BCB68 local;
+    func_003ED944(&local, 0x7F, D_005E2658, arg1);
+    return func_002BC978(arg0, &local, arg1, D_00678900);
+}
+
+}

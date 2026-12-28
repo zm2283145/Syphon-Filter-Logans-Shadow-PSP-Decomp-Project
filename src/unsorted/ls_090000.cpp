@@ -565,3 +565,20 @@ void func_0009F804(S9F804 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S92178;
+struct S92178 { PAD(0, 0x4C); void (*unk4C)(void); };
+void func_002ECF48(S92178 *);
+void func_00092178(S92178 *self) {
+    func_002ECF48(self);
+    if (self->unk4C) {
+        self->unk4C();
+    }
+}
+
+}

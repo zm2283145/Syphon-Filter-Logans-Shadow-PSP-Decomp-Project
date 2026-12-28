@@ -256,3 +256,46 @@ s32 func_0024F348(S24F348 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S24E794;
+struct S24E794_2;
+struct S24E794_1;
+struct S24E794 { PAD(0, 8); u8 unk8; };
+struct S24E794_2 { PAD(0, 0xB8); s32 unkB8; };
+struct S24E794_1 { S24E794_2 *unk0; };
+void func_002476A0(S24E794 *self, u8 arg1);
+void func_0024E794(S24E794_1 *self, u8 arg1) {
+    if (self->unk0 && self->unk0->unkB8) {
+        func_002476A0((S24E794 *)self, arg1);
+    }
+}
+
+struct S24EBB8;
+struct S24EBB8 { PAD(0, 0x10); s32 unk10; };
+extern char D_005DFDD8[];
+void func_00439B78(s32, void *, s32);
+void func_0024EBB8(S24EBB8 *self, s32 arg1) {
+    func_00439B78(arg1, D_005DFDD8, self->unk10);
+}
+
+struct S24EBE4;
+struct S24EBE4 { char unk0[32]; };
+extern char D_005DFDDC[];
+extern s32 D_0062B404;
+extern char D_0069CB24[];
+void func_0038E57C(s32, void *, void *);
+void func_0043BF44(void *, void *, s32);
+void func_0024EBE4(void) {
+    S24EBE4 local;
+    func_0043BF44(&local, D_005DFDDC, 0x10);
+    for (s32 i = 0; i < 1; i++) {
+        func_0038E57C(D_0062B404, &local, (char *)(0 + (s32)D_0069CB24) + i * 4);
+    }
+}
+
+}

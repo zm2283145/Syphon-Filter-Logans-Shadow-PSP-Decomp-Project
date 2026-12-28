@@ -43,3 +43,40 @@ s32 func_002D7488(s32 arg0) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2D70E4_1;
+struct S2D70E4;
+struct S2D70E4_1 { s32 unk0[1]; };
+struct S2D70E4 { S2D70E4_1 *unk0; PAD(4, 6); u16 unk6; };
+extern S2D70E4 D_0061433C;
+s32 func_002D70E4(s32 arg0) {
+    if (arg0 >= D_0061433C.unk6) {
+        return 0;
+    }
+    s32 result = 0;
+    if (arg0 >= 0) {
+        s32 value = D_0061433C.unk0->unk0[arg0];
+        result = value;
+    }
+    return result;
+}
+
+extern s16 D_0066B658[];
+extern s16 D_0066BB66;
+extern s16 D_0066BB68;
+extern s8 D_0066BB6A;
+void func_002D7604(void) {
+    for (s32 i = 0; i < 0x287; i++) {
+        D_0066B658[i] = 0x7FFF;
+    }
+    D_0066BB66 = 0;
+    D_0066BB68 = 0;
+    D_0066BB6A = 1;
+}
+
+}

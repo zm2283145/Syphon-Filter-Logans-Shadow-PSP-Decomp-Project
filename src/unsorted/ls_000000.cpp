@@ -462,3 +462,29 @@ s32 func_0000F954(SF954 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S6684;
+struct S6684_1;
+struct S6684 { s32 unk0[1]; };
+struct S6684_1 { char unk0[12]; };
+extern char D_005BE82C[];
+s32 func_00006668(s32 arg0, void *arg1, s32 arg2);
+S6684 *func_001FAFC4(void);
+void func_003ED944(void *, s32, void *, ...);
+void func_00006684(s32 arg0) {
+    S6684_1 local;
+    S6684 *value = func_001FAFC4();
+    if (value) {
+        for (s32 i = 0; (u32)i < 0x20u; i++) {
+            func_003ED944(&local, 9, D_005BE82C, i);
+            value->unk0[i] = func_00006668(arg0, &local, 0);
+        }
+    }
+}
+
+}

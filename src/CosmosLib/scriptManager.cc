@@ -597,3 +597,22 @@ void func_003B5194(S3B5194 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3B02F0;
+struct S3B2A3C {
+    s32 unk0;
+};
+s32 func_003B29E0(s32, void *);
+s32 func_003B2A3C(s32 arg0, s32 arg1) {
+    S3B2A3C sp0;
+
+    sp0.unk0 = func_003B02F0((s32)D_00628A7C, (S3B02F0 *)arg1);
+    return func_003B29E0(arg0, &sp0);
+}
+
+}

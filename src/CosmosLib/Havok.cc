@@ -108,3 +108,56 @@ void func_002EE350(S2EE350 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2EE264;
+struct S2EE27C;
+struct S2EE294_1;
+struct S2EE294;
+struct S2EE294_2;
+struct S2EE294_3;
+struct S2EE294_1 {
+    s32 unk0;
+    s32 unk4;
+    s32 unk8;
+    s32 unkC;
+};
+struct S2EE294 {
+    PAD(0, 0x38);
+    S2EE294_1 *unk38;
+};
+struct S2EE294_2 {
+    s32 unk0;
+};
+struct S2EE294_3 {
+    PAD(0, 0x138);
+    s32 unk138;
+};
+void func_002EE294(S2EE294 *self, S2EE294_1 *arg1) {
+    S2EE294_2 *temp_v0_2;
+    s32 var_a0;
+    s32 var_a0_2;
+    S2EE294_3 *temp_v0;
+
+    temp_v0 = (S2EE294_3 *)func_002EE264((S2EE264 *)self);
+    arg1->unk8 = 0;
+    arg1->unk4 = 0x4000080;
+    var_a0 = 0;
+    if (temp_v0 != 0) {
+        var_a0 = temp_v0->unk138;
+    }
+    arg1->unk0 = var_a0;
+    temp_v0_2 = (S2EE294_2 *)func_002EE27C((S2EE27C *)self);
+    var_a0_2 = -1;
+    if (temp_v0_2 != 0) {
+        var_a0_2 = temp_v0_2->unk0;
+    }
+    arg1->unkC = var_a0_2;
+    self->unk38 = arg1;
+}
+
+}

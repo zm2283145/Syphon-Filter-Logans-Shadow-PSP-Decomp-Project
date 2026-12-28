@@ -494,3 +494,42 @@ s32 func_00086C14(S86C14 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S83AE0;
+struct S83AE0 { char unk0[4]; };
+void func_00451330(void *);
+void func_0045138C(void *, s32);
+void snd_ContinueAllSoundsInGroup(s32);
+void snd_PauseAllSoundsInGroup(s32);
+void func_00083AE0(s32 arg0, u8 arg1, s32 arg2) {
+    S83AE0 local;
+    func_00451330(&local);
+    if (arg1) {
+        snd_PauseAllSoundsInGroup(arg2);
+    } else {
+        snd_ContinueAllSoundsInGroup(arg2);
+    }
+    func_0045138C(&local, 2);
+}
+
+struct S841A0_1;
+struct S841A0;
+struct S841A0_1 { char unk0[4]; };
+struct S841A0 { PAD(0, 0x10); u8 unk10; };
+void func_000841A0(S841A0 *self) {
+    S841A0_1 local;
+    func_00451330(&local);
+    if (self->unk10) {
+        snd_PauseAllSoundsInGroup(2);
+    } else {
+        snd_ContinueAllSoundsInGroup(2);
+    }
+    func_0045138C(&local, 2);
+}
+
+}

@@ -545,3 +545,34 @@ void func_00147080(S147080 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S142B14;
+struct S142C0C_1;
+struct S142C0C;
+struct S142C0C_1 {
+    PAD(0, 4);
+    u8 unk4;
+};
+struct S142C0C {
+    PAD(0, 0x4C);
+    s32 unk4C;
+    PAD(0x50, 0x68);
+    S142C0C_1 *unk68;
+    PAD(0x6C, 0x118);
+    u8 unk118;
+};
+void func_00142B58(void *);
+void func_00142C0C(S142C0C *self) {
+    func_00142B14((S142B14 *)self);
+    self->unk118 = self->unk68->unk4;
+    if (self->unk4C == 0) {
+        func_00142B58(self);
+    }
+}
+
+}

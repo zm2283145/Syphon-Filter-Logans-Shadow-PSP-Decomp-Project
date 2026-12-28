@@ -506,3 +506,52 @@ void func_002DD4B0(S2DD4B0 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S2D1174;
+struct S2D1174_1;
+struct S2D1174 { s32 unk0; s32 unk4; s32 unk8; s8 unkC; };
+struct S2D1174_1 { PAD(0, 4); s32 unk4; s32 unk8; };
+s32 func_002D0DFC(S2D1174 *self);
+s32 func_002D1174(S2D1174_1 *self) {
+    self->unk4 = 0;
+    s32 value = 0;
+    if (self->unk8) {
+        s32 value2 = self->unk8 + 0x108;
+        value = value2;
+    }
+    func_002D0DFC((S2D1174 *)value);
+    return 1;
+}
+
+struct S2D1DDC_1;
+struct S2D1DDC;
+struct S2D1DDC_1 { PAD(0, 0xC); u8 unkC; };
+struct S2D1DDC { PAD(0, 0x108); S2D1DDC_1 unk108; };
+s32 func_002D1DDC(s32 arg0, S2D1DDC *arg1) {
+    S2D1DDC_1 *value = &arg1->unk108;
+    s32 result = 0;
+    if (value->unkC) {
+        result = 1;
+    }
+    return result;
+}
+
+struct S2D6954_1;
+struct S2D6954;
+struct S2D6954_1 { char unk0[1]; };
+struct S2D6954 { PAD(0, 4); S2D6954_1 unk4; };
+s32 func_002D68BC(void *);
+void func_004018B4(void *, void *, s32);
+void *func_004018EC(void *, void *);
+void func_002D6954(void *self) {
+    S2D6954 local;
+    func_004018B4(&local.unk4, self, 1);
+    func_002D68BC(func_004018EC(&local, &local.unk4));
+}
+
+}

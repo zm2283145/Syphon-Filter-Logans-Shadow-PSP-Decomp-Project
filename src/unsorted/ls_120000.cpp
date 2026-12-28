@@ -737,3 +737,22 @@ s32 func_0012EA80(S12EA80 *self) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S12AA3C;
+s32 func_0043AC68(s32);
+s32 func_0012AA6C(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
+    s32 temp_v0;
+
+    temp_v0 = func_0012AA3C((S12AA3C *)arg0, arg1, 0);
+    if (temp_v0 != 0) {
+        return func_0043AC68(temp_v0);
+    }
+    return arg2;
+}
+
+}

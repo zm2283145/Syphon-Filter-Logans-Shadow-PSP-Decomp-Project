@@ -746,3 +746,39 @@ void *func_000BF130(void) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct SB8CAC_1;
+struct SB8CAC;
+struct SB8CAC_1 { char unk0[20]; };
+struct SB8CAC { PAD(0, 0x50); s32 unk50[1]; };
+extern char D_005CC48C[];
+void func_002EBDA4(void *);
+void func_00439B78(void *, void *, ...);
+void func_000B8CAC(SB8CAC *self) {
+    SB8CAC_1 local;
+    for (s32 i = 0; i < 4; i++) {
+        func_00439B78(&local, D_005CC48C, i);
+        self->unk50[i] = func_002ED778((s32)self, (s32)(&local));
+    }
+    func_002EBDA4(self);
+}
+
+struct SBC584;
+struct SBC584 { PAD(0, 8); s32 unk8; PAD(0xC, 0x50); s32 unk50[1]; };
+s32 func_002ED9A8(SBC584 *);
+s32 func_000BC584(SBC584 *self) {
+    s32 index = self->unk8;
+    if (index != -1) {
+        s32 value = self->unk50[index];
+        self->unk8 = -1;
+        return value;
+    }
+    return func_002ED9A8(self);
+}
+
+}

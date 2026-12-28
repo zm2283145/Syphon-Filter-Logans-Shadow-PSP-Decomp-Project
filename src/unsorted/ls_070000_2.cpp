@@ -139,3 +139,110 @@ s32 func_00077628(s32 arg0, s32 arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S7461C;
+struct S7461C_1;
+struct S7461C {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+struct S7461C_1 {
+    PAD(0, 0x20E0);
+    s32 unk20E0;
+    s32 unk20E4;
+};
+s32 func_002D91C8(s32);
+void func_0007461C(S7461C *self, s32 arg1, s32 arg2) {
+    s32 var_a0;
+    S7461C_1 *temp_s1;
+
+    var_a0 = 0;
+    if (arg2 != 0) {
+        var_a0 = func_002D91C8(arg2);
+    }
+    temp_s1 = (S7461C_1 *)((self->unk3F8 + var_a0 * 0x2100));
+    if (arg1 == 0) {
+        temp_s1->unk20E0 = temp_s1->unk20E0 + 1;
+        return;
+    }
+    temp_s1->unk20E4 = temp_s1->unk20E4 + 1;
+}
+
+struct S75754 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_00075754(S75754 *self, s32 arg1) {
+    s32 temp_v0;
+
+    if (arg1 != 0) {
+        temp_v0 = func_002D91C8(arg1);
+        return (s32)*(u16 *)((char *)(self->unk3F8 + temp_v0 * 0x2100) + 0x20BE);
+    }
+    return 0;
+}
+
+struct S757E8 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_000757E8(S757E8 *self, s32 arg1) {
+    return *(s32 *)((char *)(self->unk3F8 + arg1 * 0x2100) + 0x20C4);
+}
+
+struct S75850 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_00075850(S75850 *self, s32 arg1) {
+    s32 temp_v0;
+
+    if (arg1 != 0) {
+        temp_v0 = func_002D91C8(arg1);
+        return (s32)*(u16 *)((char *)(self->unk3F8 + temp_v0 * 0x2100) + 0x62);
+    }
+    return 0;
+}
+
+struct S758C4 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_000758C4(S758C4 *self, s32 arg1) {
+    s32 temp_v0;
+
+    if (arg1 != 0) {
+        temp_v0 = func_002D91C8(arg1);
+        return (s32)*(u16 *)((char *)(self->unk3F8 + temp_v0 * 0x2100) + 0x60);
+    }
+    return 0;
+}
+
+struct S75938 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_00075938(S75938 *self, s32 arg1) {
+    s32 temp_v0;
+
+    if (arg1 != 0) {
+        temp_v0 = func_002D91C8(arg1);
+        return *(s32 *)((char *)(self->unk3F8 + temp_v0 * 0x2100) + 0x20C8);
+    }
+    return 0;
+}
+
+struct S75AB0 {
+    PAD(0, 0x3F8);
+    s32 unk3F8;
+};
+s32 func_00075AB0(S75AB0 *self, s32 arg1) {
+    return *(s32 *)((char *)(self->unk3F8 + arg1 * 0x2100) + 0x20F0);
+}
+
+}

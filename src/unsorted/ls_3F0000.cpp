@@ -487,3 +487,41 @@ void func_003FDD1C(s32 arg0, S3FDD1C *arg1) {
 }
 
 }
+
+/* Written from the PSP code with the help of m2c. Argument and variable names
+   are not original. */
+
+extern "C" {
+
+struct S3F8FD4;
+struct S3F9E2C {
+    PAD(0, 8);
+    void *unk8;
+};
+s32 func_00381B20(void *, s32);
+void func_003F91BC(void *);
+void func_003F9E2C(S3F9E2C *self, s32 arg1) {
+    if (func_003F8FD4((S3F8FD4 *)self) != 0) {
+        func_00381B20(self->unk8, arg1);
+        func_003F91BC(self);
+        return;
+    }
+    func_00381B20((char *)self + 0x10, arg1);
+}
+
+struct S3F8FD4;
+struct S3F9ED0 {
+    PAD(0, 8);
+    s32 unk8;
+};
+s32 func_003F9ED0(S3F9ED0 *self) {
+    s32 var_a2;
+
+    var_a2 = 0;
+    if (func_003F8FD4((S3F8FD4 *)self) != 0) {
+        var_a2 = self->unk8 + 0x40;
+    }
+    return var_a2;
+}
+
+}
